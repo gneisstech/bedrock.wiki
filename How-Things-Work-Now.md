@@ -62,13 +62,13 @@ kubectl apply -f ./release/kubernetes-manifests.yaml
 
 kubectl get pods 
 
-* Access the web frontend in a browser using the frontend’s EXTERNAL_IP, http://<ip> 
+* Access the web frontend in a browser using the frontend’s EXTERNAL_IP, http://\<ip\> 
 
 kubectl get service frontend-external | awk '{print $4}' 
 
 EXTERNAL-IP 
 
-<ip> 
+\<ip\> 
 
 * Undeploy the sample app
 
