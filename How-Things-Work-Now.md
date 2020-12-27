@@ -3,7 +3,15 @@
 ## Environments
 ## Helm Charts 
 # Recipes
-## Deploy BR_Development 
+## Deploy BR_Development
+1. Deploy Resource Groups
+
+1. Deploy Networking
+
+1. Deploy Services
+
+1. Deploy 
+
 ## Deploy BR_CI
 # Get started
 ## 1. Install Dependencies
