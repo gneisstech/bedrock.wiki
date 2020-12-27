@@ -4,6 +4,10 @@
 ## Helm Charts 
 # Recipes
 ## Deploy BR_Development 
-# Get started 
+## Deploy BR_CI
+# Get started
+## Install Dependencies  
+## Repository
+## Changes
 # Roadmap
 1. Backlog - https://github.com/gneisstech/bedrock/issues
