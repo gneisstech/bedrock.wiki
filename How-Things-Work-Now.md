@@ -49,6 +49,31 @@ Name your application, Configure Subscription & Tenant identifiers
 ./recipes/deploy_environment_cluster.sh BR_Development 
 
 ## 6. Running Apps
+1. **Sample Microservices Demo**
+
+* Clone sample repository 
+1. git clone https://github.com/GoogleCloudPlatform/microservices-demo.git  
+1. cd microservices-demo 
+* Deploy the sample app to the cluster 
+
+kubectl apply -f ./release/kubernetes-manifests.yaml 
+
+* Wait for the Pods to be ready 
+
+kubectl get pods 
+
+* Access the web frontend in a browser using the frontend’s EXTERNAL_IP, http://<ip> 
+
+kubectl get service frontend-external | awk '{print $4}' 
+
+EXTERNAL-IP 
+
+<ip> 
+
+* Undeploy the sample app
+
+kubectl delete -f ./release/kubernetes-manifests.yaml 
+
 
 ## 7. Delete Cluster
 ./recipes/purge_environment_cluster.sh BR_Development 
