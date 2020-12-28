@@ -5,6 +5,7 @@ group create --name "$(rg_name)" --location "$(rg_location)"
 
 ## Network
 az network public-ip show --name  "$(public_ip_name)" --resource-group "$(public_ip_resource_group)"
+
 network public-ip create \
         --name "$(public_ip_name)" \
         --resource-group "$(ip_attr 'resource_group')" \
