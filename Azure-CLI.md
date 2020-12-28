@@ -18,4 +18,19 @@ network public-ip create \
 
 \#        --zone "$(ip_attr 'zone')"
 
+az network dns zone show \
+    --name "$(dns_zone_name)" \
+    --resource-group "$(dns_zone_attr 'resource_group')" \
+    --subscription "$(dns_zone_attr 'subscription')"
+
+network dns zone update \
+    --name "$(dns_zone_name)" \
+    --resource-group "$(dns_zone_attr 'resource_group')" \
+    --subscription "$(dns_zone_attr 'subscription')"
+
+dns zone create \
+    --name "$(dns_zone_name)" \
+    --resource-group "$(dns_zone_attr 'resource_group')" \
+    --subscription "$(dns_zone_attr 'subscription')"
+
 ## 
