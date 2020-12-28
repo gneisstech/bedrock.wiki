@@ -74,6 +74,18 @@ network vnet subnet create \
         --resource-group "$(vnet_resource_group)" \
         --address-prefixes "$(subnet_cidr "${index}")"
 
-## 
+## Services
+
+az keyvault show --name "$(keyvault_name)" --resource-group "$(get_keyvault_rg)"
+
+keyvault create \
+        --name "$(keyvault_name)" \
+        --resource-group "$(get_keyvault_rg)" \
+        --enabled-for-template-deployment
+
+keyvault set-policy \
+            --name "$(keyvault_name)" \
+            --spn "$(get_azure_pipeline_app_id)" \
+            --secret-permissions get list set
 
 keyvault purge --name 
