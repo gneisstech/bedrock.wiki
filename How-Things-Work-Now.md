@@ -1,6 +1,16 @@
 # Configuration 
 ## Deployments
+1. “BR_**Development**” 
+1. “BR_**CI**” 
+
+**File:** bedrock/configuration/deployments/br_deployments.yaml
+
 ## Environments
+
+**File:** bedrock/configuration/environments/br_k8s_dev.yaml
+
+**File:** bedrock/configuration/environments/br_k8s_ci.yaml 
+
 ## Helm Charts 
 # Recipes
 ## Deploy BR_Development
