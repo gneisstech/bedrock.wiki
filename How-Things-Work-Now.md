@@ -37,3 +37,7 @@
 
 **File:** bedrock/configuration/environments/br_k8s_ci.yaml 
 
+| **Keys**                   |                            | **Values**                |    
+| -------------------------- | -------------------------- |-------------------------- |
+| app                        |                            |                           |
+
