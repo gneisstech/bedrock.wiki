@@ -37,7 +37,8 @@
 
 **File:** bedrock/configuration/environments/br_k8s_ci.yaml 
 
-## Helm Charts 
+## Helm Charts
+
 # Recipes
 ## Deploy BR_Development
 1. Deploy Resource Groups
