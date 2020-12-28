@@ -102,10 +102,37 @@ For yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 
 ## 2. Clone Repository
 git clone https://github.com/gneisstech/bedrock.git 
+
 cd bedrock
  
 ## 3. Changes
 Name your application, Configure Subscription & Tenant identifiers 
+
+1. configuration/deployments/br_deployments.yaml
+
+\- app: ``'br'``
+\+ app: ``'<My App>'``
+
+2. configuration/environments/br_k8s_dev.yaml 
+
+\- app: ``'br'`` 
+\+ app: ``'<My App>'`` -> Use the same name as above  
+
+\- default_azure_subscription: &defaultAzureSubscription ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
+
+\- tls_cert_subscription: &subscription_tls ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
+
+\- dns_subscription: &subscription_dns ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
+
+\+ default_azure_subscription: &defaultAzureSubscription ``' '``  # subscription id 
+
+\+ tls_cert_subscription: &subscription_tls ``' '``  # subscription id 
+
+\+ dns_subscription: &subscription_dns ``' '``  # subscription id 
+
+\- tenant: &brDefaultTenant ``'caadbe96-024e-4f67-82ec-fb28ff53d16d'``  # sponsored by Acuity Brands, Inc. 
+
+\+ tenant: &brDefaultTenant ``' '``  # tenant id  
 
 ## 4. Create New Cluster
 ./recipes/deploy_environment_cluster.sh BR_Development 
