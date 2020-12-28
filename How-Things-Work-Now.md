@@ -37,8 +37,6 @@
 
 **File:** bedrock/configuration/environments/br_k8s_ci.yaml 
 
-## Helm Charts
-
 # Get started
 ## 1. Install Dependencies
 **macOS:** 
