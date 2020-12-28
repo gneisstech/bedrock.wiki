@@ -39,6 +39,40 @@ dns zone create \
     --resource-group "$(dns_zone_attr 'resource_group')" \
     --subscription "$(dns_zone_attr 'subscription')"
 
+az network dns record-set a show \
+        --name "$(dns_a_record_host)" \
+        --resource-group "$(dns_a_record_resource_group)" \
+        --zone-name "$(dns_a_record_zone)" \
+        --subscription "$(dns_a_record_subscription)"
+
+network dns record-set a update \
+        --name "$(dns_a_record_host)" \
+        --resource-group "$(dns_a_record_resource_group)" \
+        --zone-name "$(dns_a_record_zone)" \
+        --subscription "$(dns_a_record_subscription)" \
+        --target-resource "$(dns_target_resource)"
+
+network dns record-set a create \
+        --name "$(dns_a_record_host)" \
+        --resource-group "$(dns_a_record_resource_group)" \
+        --zone-name "$(dns_a_record_zone)" \
+        --subscription "$(dns_a_record_subscription)" \
+        --target-resource "$(dns_target_resource)" \
+        --if-none-match \
+        --ttl "$(dns_a_record_ttl)"
+
+az network vnet show --name "$(vnet_name)" --resource-group "$(vnet_resource_group)"
+
+network vnet create \
+        --name "$(vnet_name)" \
+        --resource-group "$(vnet_resource_group)" \
+        --address-prefixes "$(vnet_cidr)"
+
+network vnet subnet create \
+        --name "$(subnet_name "${index}")" \
+        --vnet-name "$(vnet_name)" \
+        --resource-group "$(vnet_resource_group)" \
+        --address-prefixes "$(subnet_cidr "${index}")"
 
 ## 
 
