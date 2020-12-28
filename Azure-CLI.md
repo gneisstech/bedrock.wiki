@@ -33,4 +33,5 @@ dns zone create \
     --resource-group "$(dns_zone_attr 'resource_group')" \
     --subscription "$(dns_zone_attr 'subscription')"
 
+
 ## 
