@@ -5,6 +5,17 @@
 
 **File:** bedrock/configuration/deployments/br_deployments.yaml
 
+| 'BR_Development' |                            |                            |                           |    
+| ---------------- | -------------------------- | -------------------------- |-------------------------- |
+|                  | Keys                       |                            | Values                    | 
+|                  |                            |                            |                           |
+|                  |                            |                            |                           |
+|                  |                            |                            |                           |
+|                  |                            |                            |                           |
+|                  |                            |                            |                           |
+|                  |                            |                            |                           |
+|                  |                            |                            |                           |
+
 ## Environments
 
 **File:** bedrock/configuration/environments/br_k8s_dev.yaml
