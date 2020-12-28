@@ -71,12 +71,4 @@ Name your application, Configure Subscription & Tenant identifiers
 ## 6. Delete Cluster
 ./recipes/purge_environment_cluster.sh BR_Development 
 
-\# retry a second time to remove cyclic dependencies in the resource group graph 
-
-group delete --yes --name 
-
-group delete --yes --name 
-
-keyvault purge --name 
-
 [[ note: by design, this does not necessarily purge keyvaults and other persistent data, depending on the metadata provided in the configuration files ]] 
