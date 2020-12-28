@@ -23,3 +23,7 @@ EXTERNAL-IP
 
 kubectl delete -f ./release/kubernetes-manifests.yaml 
 
+2. **Sample Bedrock Demo**
+
+TODO
+
