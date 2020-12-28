@@ -15,6 +15,7 @@ network public-ip create \
         --version "$(ip_attr 'version')"
 
 \# microsoft states "coming soon..."
+
 \#        --zone "$(ip_attr 'zone')"
 
 ## 
