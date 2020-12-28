@@ -147,5 +147,3 @@ keyvault purge --name
 
 [[ note: by design, this does not necessarily purge keyvaults and other persistent data, depending on the metadata provided in the configuration files ]] 
 
-# Roadmap
-1. Backlog - https://github.com/gneisstech/bedrock/issues
