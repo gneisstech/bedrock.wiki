@@ -40,4 +40,8 @@
 | **Keys**                   |                            | **Values**                |    
 | -------------------------- | -------------------------- |-------------------------- |
 | app                        |                            |                           |
+| env                        | 'dev' or 'ci'              |                           |
+| metadata                   |                            |                           |
+|                            | default_azure_location: <br> default_azure_subscription: <br> tls_cert_subscription: <br> dns_subscription: <br> k8s_namespace: <br> tags:                            |                           |
+
 
