@@ -89,3 +89,36 @@ keyvault set-policy \
             --secret-permissions get list set
 
 keyvault purge --name 
+
+az acr show \
+        --name "$(container_registry_name)" \
+        --resource-group "$(container_registry_resource_group)"
+
+acr create \
+        --name "$(container_registry_name)" \
+        --resource-group "$(container_registry_resource_group)" \
+        --sku "$(acr_attr 'sku')" \
+        --admin-enabled  "$(acr_attr 'admin_enabled')"
+
+az storage account check-name \
+        --name "$(jq -r -e '.name' <<< "${sa_name_json}" )" \
+    | jq -r -e '.nameAvailable'
+
+storage account update \
+        --name "$(jq -r -e '.name' <<< "${sa_name_json}" )" \
+        --resource-group "$(jq -r -e '.resource_group' <<< "${sa_name_json}" )" \
+        --encryption-services "$(jq -r -e '.encryption_services' <<< "${sa_name_json}" )" \
+        --https-only "$(jq -r -e '.https_only' <<< "${sa_name_json}" )" \
+        --sku "$(jq -r -e '.sku' <<< "${sa_name_json}" )" \
+        --tags $(jq -r -e '.tags' <<< "${sa_name_json}" )
+
+storage account create \
+        --name "$(jq -r -e '.name' <<< "${sa_name_json}" )" \
+        --resource-group "$(jq -r -e '.resource_group' <<< "${sa_name_json}" )" \
+        --location "$(jq -r -e '.location' <<< "${sa_name_json}" )" \
+        --encryption-services "$(jq -r -e '.encryption_services' <<< "${sa_name_json}" )" \
+        --https-only "$(jq -r -e '.https_only' <<< "${sa_name_json}" )" \
+        --kind "$(jq -r -e '.kind' <<< "${sa_name_json}" )" \
+        --sku "$(jq -r -e '.sku' <<< "${sa_name_json}" )" \
+        --tags $(jq -r -e '.tags' <<< "${sa_name_json}" )
+
