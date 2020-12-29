@@ -44,32 +44,7 @@
 | metadata                   |                            |                           |
 |                            | default_azure_location: <br> default_azure_subscription: <br> tls_cert_subscription: <br> dns_subscription: <br> k8s_namespace: <br> tags:                            |                           |
 | iaas                       |                            |                           |
-|                            | resource_groups:           |For app:'sandbox', env: 'dev' "resource_groups": [
-    {
-      "name": "Waf-sandboxdev",
-      "action": "create"
-    },
-    {
-      "name": "Data-sandboxdev",
-      "action": "create"
-    },
-    {
-      "name": "Kv-sandboxdev",
-      "action": "create"
-    },
-    {
-      "name": "Acr-sandboxdev",
-      "action": "create"
-    },
-    {
-      "name": "K8S-sandboxdev",
-      "action": "create"
-    },
-    {
-      "name": "AuditLog-Eh-sandboxdev",
-      "action": "create"
-    }
-  ] | 
+|                            | resource_groups:           | 'Waf-##appenv##' <br> 'Data-##appenv##' <br> 'Kv-##appenv##' <br> 'Acr-##appenv##' <br> 'K8S-##appenv##' <br> 'AuditLog-Eh-##appenv##' |
 | paas                       |                            |                           |
 | k8s                        |                            |                           |
 | saas                       |                            |                           |
