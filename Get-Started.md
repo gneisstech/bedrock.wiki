@@ -29,9 +29,11 @@ For yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 6. <> 
 
 ## 2. Clone Repository
-git clone https://github.com/gneisstech/bedrock.git 
 
-cd bedrock
+```
+$ git clone https://github.com/gneisstech/bedrock.git 
+$ cd bedrock
+```
  
 ## 3. Configuration
 **1. Name your application**
