@@ -44,7 +44,7 @@
 | metadata                   |                            |                           |
 |                            | default_azure_location: <br> default_azure_subscription: <br> tls_cert_subscription: <br> dns_subscription: <br> k8s_namespace: <br> tags:                            |                           |
 | iaas                       |                            |                           |
-|                            | resource_groups: <br> <br> <br> <br> <br> networking: <br>           | Template: <br> 1.'Waf-##appenv##' <br> 2.'Data-##appenv##' <br> 3.'Kv-##appenv##' <br> 4.'Acr-##appenv##' <br> 5.'K8S-##appenv##' <br> 6.'AuditLog-Eh-##appenv##'       |
+|                            | resource_groups: <br> <br> <br> <br> <br> <br> <br> networking: <br>           | Template: <br> 1.'Waf-##appenv##' <br> 2.'Data-##appenv##' <br> 3.'Kv-##appenv##' <br> 4.'Acr-##appenv##' <br> 5.'K8S-##appenv##' <br> 6.'AuditLog-Eh-##appenv##'       |
 | paas                       |                            |                           |
 | k8s                        |                            |                           |
 | saas                       |                            |                           |
