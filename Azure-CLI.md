@@ -26,34 +26,33 @@ network public-ip create \
 #        --zone "$(ip_attr 'zone')"
 ```
 
+```
 az network dns zone show \
     --name "$(dns_zone_name)" \
     --resource-group "$(dns_zone_attr 'resource_group')" \
     --subscription "$(dns_zone_attr 'subscription')"
-
 network dns zone update \
     --name "$(dns_zone_name)" \
     --resource-group "$(dns_zone_attr 'resource_group')" \
     --subscription "$(dns_zone_attr 'subscription')"
-
 dns zone create \
     --name "$(dns_zone_name)" \
     --resource-group "$(dns_zone_attr 'resource_group')" \
     --subscription "$(dns_zone_attr 'subscription')"
+```
 
+```
 az network dns record-set a show \
         --name "$(dns_a_record_host)" \
         --resource-group "$(dns_a_record_resource_group)" \
         --zone-name "$(dns_a_record_zone)" \
         --subscription "$(dns_a_record_subscription)"
-
 network dns record-set a update \
         --name "$(dns_a_record_host)" \
         --resource-group "$(dns_a_record_resource_group)" \
         --zone-name "$(dns_a_record_zone)" \
         --subscription "$(dns_a_record_subscription)" \
         --target-resource "$(dns_target_resource)"
-
 network dns record-set a create \
         --name "$(dns_a_record_host)" \
         --resource-group "$(dns_a_record_resource_group)" \
@@ -62,50 +61,51 @@ network dns record-set a create \
         --target-resource "$(dns_target_resource)" \
         --if-none-match \
         --ttl "$(dns_a_record_ttl)"
+```
 
+```
 az network vnet show --name "$(vnet_name)" --resource-group "$(vnet_resource_group)"
-
 network vnet create \
         --name "$(vnet_name)" \
         --resource-group "$(vnet_resource_group)" \
         --address-prefixes "$(vnet_cidr)"
-
 network vnet subnet create \
         --name "$(subnet_name "${index}")" \
         --vnet-name "$(vnet_name)" \
         --resource-group "$(vnet_resource_group)" \
         --address-prefixes "$(subnet_cidr "${index}")"
+```
 
 ## Services
 
+```
 az keyvault show --name "$(keyvault_name)" --resource-group "$(get_keyvault_rg)"
-
 keyvault create \
         --name "$(keyvault_name)" \
         --resource-group "$(get_keyvault_rg)" \
         --enabled-for-template-deployment
-
 keyvault set-policy \
             --name "$(keyvault_name)" \
             --spn "$(get_azure_pipeline_app_id)" \
             --secret-permissions get list set
-
 keyvault purge --name 
+```
 
+```
 az acr show \
         --name "$(container_registry_name)" \
         --resource-group "$(container_registry_resource_group)"
-
 acr create \
         --name "$(container_registry_name)" \
         --resource-group "$(container_registry_resource_group)" \
         --sku "$(acr_attr 'sku')" \
         --admin-enabled  "$(acr_attr 'admin_enabled')"
+```
 
+```
 az storage account check-name \
         --name "$(jq -r -e '.name' <<< "${sa_name_json}" )" \
     | jq -r -e '.nameAvailable'
-
 storage account update \
         --name "$(jq -r -e '.name' <<< "${sa_name_json}" )" \
         --resource-group "$(jq -r -e '.resource_group' <<< "${sa_name_json}" )" \
@@ -113,7 +113,6 @@ storage account update \
         --https-only "$(jq -r -e '.https_only' <<< "${sa_name_json}" )" \
         --sku "$(jq -r -e '.sku' <<< "${sa_name_json}" )" \
         --tags $(jq -r -e '.tags' <<< "${sa_name_json}" )
-
 storage account create \
         --name "$(jq -r -e '.name' <<< "${sa_name_json}" )" \
         --resource-group "$(jq -r -e '.resource_group' <<< "${sa_name_json}" )" \
@@ -123,36 +122,36 @@ storage account create \
         --kind "$(jq -r -e '.kind' <<< "${sa_name_json}" )" \
         --sku "$(jq -r -e '.sku' <<< "${sa_name_json}" )" \
         --tags $(jq -r -e '.tags' <<< "${sa_name_json}" )
+```
 
+```
 az storage share exists \
         --name "$(jq -r -e '.name' <<< "${fs_name_json}" )" \
         --connection-string "$(azure_storage_account_connection_string "${fs_name_json}" )" \
     | jq -r -e '.exists'
-
 storage share update \
         --name "$(jq -r -e '.name' <<< "${fs_name_json}" )" \
         --connection-string "$(azure_storage_account_connection_string "${fs_name_json}" )" \
         --quota "$(jq -r -e '.quota' <<< "${fs_name_json}" )" \
         --account-name "$(jq -r -e '.storage_account_name' <<< "${fs_name_json}" )"
-
 storage share create \
         --name "$(jq -r -e '.name' <<< "${fs_name_json}" )" \
         --connection-string "$(azure_storage_account_connection_string "${fs_name_json}" )" \
         --quota "$(jq -r -e '.quota' <<< "${fs_name_json}" )" \
         --account-name "$(jq -r -e '.storage_account_name' <<< "${fs_name_json}" )" \
         --metadata $(jq -r -e '.metadata' <<< "${fs_name_json}" )
+```
 
+```
 az disk show \
         --name "$(jq -r -e '.name' <<< "${volume_name_json}" )" \
         --resource-group "$(jq -r -e '.resource_group' <<< "${volume_name_json}" )"
-
 disk update \
         --name "$(jq -r -e '.name' <<< "${volume_name_json}" )" \
         --resource-group "$(jq -r -e '.resource_group' <<< "${volume_name_json}" )" \
         --size-gb "$(jq -r -e '.size_gb' <<< "${volume_name_json}" )" \
         --encryption-type "$(jq -r -e '.encryption_type' <<< "${volume_name_json}" )" \
         --sku "$(jq -r -e '.sku' <<< "${volume_name_json}" )"
-
 disk create \
         --name "$(jq -r -e '.name' <<< "${volume_name_json}" )" \
         --resource-group "$(jq -r -e '.resource_group' <<< "${volume_name_json}" )" \
@@ -163,25 +162,25 @@ disk create \
         --sku "$(jq -r -e '.sku' <<< "${volume_name_json}" )" \
         --tags "$(jq -r -e '.tags' <<< "${volume_name_json}" )" \
         $(disk_volume_zone_option_if_present "${volume_name_json}" 'zone' 'zone')
+```
 
+```
 az sql server show \
         --name "$(database_server_name)" \
         --resource-group "$(database_server_resource_group)"
-
 sql server create \
         --name "$(database_server_name)" \
         --resource-group "$(database_server_resource_group)" \
         --assign-identity \
         --admin-user "$(database_server_admin_name)" \
         --admin-password "$(database_server_admin_password)"
-
 sql server firewall-rule create \
         --server "$(database_server_name)" \
         --resource-group "$(database_server_resource_group)" \
         --name "$(server_attr 'default_firewall_rule.name')" \
         --start-ip-address "$(server_attr 'default_firewall_rule.start_ip_address')" \
         --end-ip-address  "$(server_attr 'default_firewall_rule.end_ip_address')"
-
+```
 
 
 
