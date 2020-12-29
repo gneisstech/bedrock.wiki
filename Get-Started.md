@@ -1,6 +1,6 @@
-
 ## 1. Install Dependencies
-**macOS:** 
+
+- macOS: 
 
 1. brew install jq  
 2. brew install yq (version 3.x) 
@@ -10,7 +10,7 @@ For yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 5. az login 
 6. az account show –o json 
 
-**Linux:** 
+- Linux: 
 
 1. <> 
 2. <> 
@@ -19,7 +19,7 @@ For yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 5. <> 
 6. <> 
 
-**Windows:** 
+- Windows: 
 
 1. <> 
 2. <> 
