@@ -1,8 +1,9 @@
 ## Resource Groups
+
+```
 az group show --name  "$(rg_name)"
-
 group create --name "$(rg_name)" --location "$(rg_location)"
-
+```
 \# retry a second time to remove cyclic dependencies in the resource group graph 
 
 group delete --yes --name 
