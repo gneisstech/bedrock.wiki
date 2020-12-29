@@ -122,3 +122,66 @@ storage account create \
         --sku "$(jq -r -e '.sku' <<< "${sa_name_json}" )" \
         --tags $(jq -r -e '.tags' <<< "${sa_name_json}" )
 
+az storage share exists \
+        --name "$(jq -r -e '.name' <<< "${fs_name_json}" )" \
+        --connection-string "$(azure_storage_account_connection_string "${fs_name_json}" )" \
+    | jq -r -e '.exists'
+
+storage share update \
+        --name "$(jq -r -e '.name' <<< "${fs_name_json}" )" \
+        --connection-string "$(azure_storage_account_connection_string "${fs_name_json}" )" \
+        --quota "$(jq -r -e '.quota' <<< "${fs_name_json}" )" \
+        --account-name "$(jq -r -e '.storage_account_name' <<< "${fs_name_json}" )"
+
+storage share create \
+        --name "$(jq -r -e '.name' <<< "${fs_name_json}" )" \
+        --connection-string "$(azure_storage_account_connection_string "${fs_name_json}" )" \
+        --quota "$(jq -r -e '.quota' <<< "${fs_name_json}" )" \
+        --account-name "$(jq -r -e '.storage_account_name' <<< "${fs_name_json}" )" \
+        --metadata $(jq -r -e '.metadata' <<< "${fs_name_json}" )
+
+az disk show \
+        --name "$(jq -r -e '.name' <<< "${volume_name_json}" )" \
+        --resource-group "$(jq -r -e '.resource_group' <<< "${volume_name_json}" )"
+
+disk update \
+        --name "$(jq -r -e '.name' <<< "${volume_name_json}" )" \
+        --resource-group "$(jq -r -e '.resource_group' <<< "${volume_name_json}" )" \
+        --size-gb "$(jq -r -e '.size_gb' <<< "${volume_name_json}" )" \
+        --encryption-type "$(jq -r -e '.encryption_type' <<< "${volume_name_json}" )" \
+        --sku "$(jq -r -e '.sku' <<< "${volume_name_json}" )"
+
+disk create \
+        --name "$(jq -r -e '.name' <<< "${volume_name_json}" )" \
+        --resource-group "$(jq -r -e '.resource_group' <<< "${volume_name_json}" )" \
+        --location "$(jq -r -e '.location' <<< "${volume_name_json}" )" \
+        --os-type "$(jq -r -e '.os_type' <<< "${volume_name_json}" )" \
+        --size-gb "$(jq -r -e '.size_gb' <<< "${volume_name_json}" )" \
+        --encryption-type "$(jq -r -e '.encryption_type' <<< "${volume_name_json}" )" \
+        --sku "$(jq -r -e '.sku' <<< "${volume_name_json}" )" \
+        --tags "$(jq -r -e '.tags' <<< "${volume_name_json}" )" \
+        $(disk_volume_zone_option_if_present "${volume_name_json}" 'zone' 'zone')
+
+az sql server show \
+        --name "$(database_server_name)" \
+        --resource-group "$(database_server_resource_group)"
+
+sql server create \
+        --name "$(database_server_name)" \
+        --resource-group "$(database_server_resource_group)" \
+        --assign-identity \
+        --admin-user "$(database_server_admin_name)" \
+        --admin-password "$(database_server_admin_password)"
+
+sql server firewall-rule create \
+        --server "$(database_server_name)" \
+        --resource-group "$(database_server_resource_group)" \
+        --name "$(server_attr 'default_firewall_rule.name')" \
+        --start-ip-address "$(server_attr 'default_firewall_rule.start_ip_address')" \
+        --end-ip-address  "$(server_attr 'default_firewall_rule.end_ip_address')"
+
+
+
+
+
+
