@@ -46,7 +46,7 @@ cd bedrock
 \- app: ``'br'`` 
 \+ app: ``'<My App>'`` -> Use the same name as above  
 
-**Configure Subscription & Tenant identifiers**
+**Set Subscription identifier**
 
 \- default_azure_subscription: &defaultAzureSubscription ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
 
@@ -59,6 +59,8 @@ cd bedrock
 \+ tls_cert_subscription: &subscription_tls ``' '``  # subscription id 
 
 \+ dns_subscription: &subscription_dns ``' '``  # subscription id 
+
+**Set Tenant identifier**
 
 \- tenant: &brDefaultTenant ``'caadbe96-024e-4f67-82ec-fb28ff53d16d'``  # sponsored by Acuity Brands, Inc. 
 
