@@ -12,8 +12,9 @@ group delete --yes --name
 ```
 
 ## Network
-az network public-ip show --name  "$(public_ip_name)" --resource-group "$(public_ip_resource_group)"
 
+```
+az network public-ip show --name  "$(public_ip_name)" --resource-group "$(public_ip_resource_group)"
 network public-ip create \
         --name "$(public_ip_name)" \
         --resource-group "$(ip_attr 'resource_group')" \
@@ -21,10 +22,9 @@ network public-ip create \
         --allocation-method "$(ip_attr 'allocation_method')" \
         --dns-name "$(public_ip_name)" \
         --version "$(ip_attr 'version')"
-
-\# microsoft states "coming soon..."
-
-\#        --zone "$(ip_attr 'zone')"
+# microsoft states "coming soon..."
+#        --zone "$(ip_attr 'zone')"
+```
 
 az network dns zone show \
     --name "$(dns_zone_name)" \
