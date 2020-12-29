@@ -69,12 +69,21 @@ $ cd bedrock
 \+ tenant: &brDefaultTenant ``' '``  # tenant id  
 
 ## 4. Create New Cluster
-./recipes/deploy_environment_cluster.sh BR_Development 
+
+```
+$ ./recipes/deploy_environment_cluster.sh BR_Development 
+```
 
 ## 5. Update Cluster
-./recipes/deploy_environment_cluster.sh BR_Development 
+
+```
+$ ./recipes/deploy_environment_cluster.sh BR_Development 
+```
 
 ## 6. Delete Cluster
-./recipes/purge_environment_cluster.sh BR_Development 
+
+```
+$ ./recipes/purge_environment_cluster.sh BR_Development
+``` 
 
 [[ note: by design, this does not necessarily purge keyvaults and other persistent data, depending on the metadata provided in the configuration files ]] 
