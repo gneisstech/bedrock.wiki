@@ -40,11 +40,11 @@
 | **Keys**                   |                            | **Values**                |    
 | -------------------------- | -------------------------- |-------------------------- |
 | app                        |                            |                           |
-| env                        | 'dev' or 'ci'              |                           |
+| env                        |                            | 'dev' or 'ci'             |
 | metadata                   |                            |                           |
 |                            | default_azure_location: <br> default_azure_subscription: <br> tls_cert_subscription: <br> dns_subscription: <br> k8s_namespace: <br> tags:                            |                           |
 | iaas                       |                            |                           |
-|                            | resource_groups:           | 'Waf-##appenv##' <br> 'Data-##appenv##' <br> 'Kv-##appenv##' <br> 'Acr-##appenv##' <br> 'K8S-##appenv##' <br> 'AuditLog-Eh-##appenv##' |
+|                            | resource_groups:           | Template: 'Waf-##appenv##' <br> 'Data-##appenv##' <br> 'Kv-##appenv##' <br> 'Acr-##appenv##' <br> 'K8S-##appenv##' <br> 'AuditLog-Eh-##appenv##' |
 | paas                       |                            |                           |
 | k8s                        |                            |                           |
 | saas                       |                            |                           |
