@@ -34,7 +34,7 @@ git clone https://github.com/gneisstech/bedrock.git
 cd bedrock
  
 ## 3. Changes
-Name your application, Configure Subscription & Tenant identifiers 
+**Name your application**
 
 1. configuration/deployments/br_deployments.yaml
 
@@ -45,6 +45,8 @@ Name your application, Configure Subscription & Tenant identifiers
 
 \- app: ``'br'`` 
 \+ app: ``'<My App>'`` -> Use the same name as above  
+
+**Configure Subscription & Tenant identifiers**
 
 \- default_azure_subscription: &defaultAzureSubscription ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
 
