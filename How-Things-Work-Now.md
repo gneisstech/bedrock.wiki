@@ -54,8 +54,8 @@
 
 # Recipes
 
-https://github.com/gneisstech/bedrock/tree/main/recipes Calls Layers serially 
- 
+Deployment https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh Invokes Layers serially 
+
 1. Deploy IaaS - https://github.com/gneisstech/bedrock/tree/main/iaas/recipes
 2. Deploy PaaS - https://github.com/gneisstech/bedrock/tree/main/paas/recipes
 3. Deploy SaaS - https://github.com/gneisstech/bedrock/tree/main/saas/recipes
