@@ -54,9 +54,10 @@
 
 # Recipes
 
-- https://github.com/gneisstech/bedrock/tree/main/recipes
-1. https://github.com/gneisstech/bedrock/tree/main/iaas/recipes
-2. https://github.com/gneisstech/bedrock/tree/main/paas/recipes
-3. https://github.com/gneisstech/bedrock/tree/main/saas/recipes
+https://github.com/gneisstech/bedrock/tree/main/recipes Calls Layers serially 
+ 
+1. Deploy IaaS - https://github.com/gneisstech/bedrock/tree/main/iaas/recipes
+2. Deploy PaaS - https://github.com/gneisstech/bedrock/tree/main/paas/recipes
+3. Deploy SaaS - https://github.com/gneisstech/bedrock/tree/main/saas/recipes
 
 
