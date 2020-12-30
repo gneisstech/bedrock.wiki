@@ -1,5 +1,5 @@
-# Configuration 
-## Deployments
+## Configuration 
+### Deployments
 1. “BR_**Development**” 
 1. “BR_**CI**” 
 
@@ -31,7 +31,7 @@
 
 
 
-## Environments
+### Environments
 
 **Files:** 
 - https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_dev.yaml
@@ -52,5 +52,11 @@
 | saas:                       |                            |                           |
 |                             | helm:                      |                           |
 
+# Recipes
+
+- https://github.com/gneisstech/bedrock/tree/main/recipes
+1. https://github.com/gneisstech/bedrock/tree/main/iaas/recipes
+2. https://github.com/gneisstech/bedrock/tree/main/paas/recipes
+3. https://github.com/gneisstech/bedrock/tree/main/saas/recipes
 
 
