@@ -209,6 +209,27 @@ vm create \
 ```
 
 ```
+eventhubs namespace update \
+        --name "$(jq -r -e '.name' <<< "${namespace_json}" )" \
+        --resource-group "$(jq -r -e '.resource_group' <<< "${namespace_json}" )" \
+        --sku "$(jq -r -e '.sku' <<< "${namespace_json}" )" \
+        --capacity "$(jq -r -e '.capacity' <<< "${namespace_json}" )" \
+        --enable-auto-inflate "$(jq -r -e '.auto_inflate' <<< "${namespace_json}" )" \
+        --enable-kafka "$(jq -r -e '.enable_kafka' <<< "${namespace_json}" )" \
+        --maximum-throughput-units "$(jq -r -e '.maximum_throughput_units' <<< "${namespace_json}" )" \
+        --default-action "$(jq -r -e '.network_rules_default_action' <<< "${namespace_json}" )" \
+        --tags $(jq -r -e '.tags' <<< "${namespace_json}" )
+eventhubs namespace create \
+        --name "$(jq -r -e '.name' <<< "${namespace_json}" )" \
+        --resource-group "$(jq -r -e '.resource_group' <<< "${namespace_json}" )" \
+        --location "$(jq -r -e '.location' <<< "${namespace_json}" )" \
+        --sku "$(jq -r -e '.sku' <<< "${namespace_json}" )" \
+        --capacity "$(jq -r -e '.capacity' <<< "${namespace_json}" )" \
+        --enable-auto-inflate "$(jq -r -e '.auto_inflate' <<< "${namespace_json}" )" \
+        --enable-kafka "$(jq -r -e '.enable_kafka' <<< "${namespace_json}" )" \
+        --maximum-throughput-units "$(jq -r -e '.maximum_throughput_units' <<< "${namespace_json}" )" \
+        --default-action "$(jq -r -e '.network_rules_default_action' <<< "${namespace_json}" )" \
+        --tags $(jq -r -e '.tags' <<< "${namespace_json}" )
 ```
 
 ```
