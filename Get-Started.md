@@ -4,7 +4,7 @@
 
 1. brew install jq  
 2. brew install yq (version 3.x) 
-For yq-4.x: https://github.com/gneisstech/bedrock/issues/27  
+workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27  
 3. brew install kubectl 
 4. brew install azure-cli 
 5. az login 
