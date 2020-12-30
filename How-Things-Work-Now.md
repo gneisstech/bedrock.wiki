@@ -8,25 +8,25 @@
 | 'BR_Development' |                            |                            |                           |    
 | ---------------- | -------------------------- | -------------------------- |-------------------------- |
 |                  | **Keys**                   |                            | **Values**                | 
-|                  | environment                |                            |                           |
+|                  | environment:               |                            |                           |
 |                  |                            | app: <br> name: <br> config: <br> | <br> 'dev' <br> './configuration/environments/br_k8s_dev.yaml'                                                           |
-|                  | iaas                       |                            |                           |
+|                  | iaas:                      |                            |                           |
 |                  |                            | provider:                  | azure                     |
-|                  | paas                       |                            |                           |
-|                  | k8s                        |                            |                           |
+|                  | paas:                      |                            |                           |
+|                  | k8s:                       |                            |                           |
 |                  |                            | namespace: <br> context: <br>                          |
-|                  | helm                       |                            |                           |
+|                  | helm:                      |                            |                           |
 |                  |                            | migration_timeout: <br> umbrella: <br> storage: <br>   |
 |  **'BR_CI'**     |                            |                            |                           |
 |                  | **Keys**                   |                            | **Values**                | 
-|                  | environment                |                            |                           |
+|                  | environment:               |                            |                           |
 |                  |                            | app: <br> name: <br> config: <br> | <br> 'ci' <br> './configuration/environments/br_k8s_ci.yaml'                                                           |
-|                  | iaas                       |                            |                           |
+|                  | iaas:                      |                            |                           |
 |                  |                            | provider:                  | azure                     |
-|                  | paas                       |                            |                           |
-|                  | k8s                        |                            |                           |
+|                  | paas:                       |                            |                           |
+|                  | k8s:                       |                            |                           |
 |                  |                            | namespace: <br> context: <br>                          |
-|                  | helm                       |                            |                           |
+|                  | helm:                      |                            |                           |
 |                  |                            | migration_timeout: <br> umbrella: <br> storage: <br>   |
 
 
