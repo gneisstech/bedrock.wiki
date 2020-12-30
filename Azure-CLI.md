@@ -182,6 +182,34 @@ sql server firewall-rule create \
         --end-ip-address  "$(server_attr 'default_firewall_rule.end_ip_address')"
 ```
 
+```
+az vm show \
+        --name "$(virtual_machine_name)" \
+        --resource-group "$(virtual_machine_resource_group)"
+vm create \
+        --name "$(virtual_machine_name)" \
+        --resource-group "$(virtual_machine_resource_group)" \
+        --assign-identity \
+        --admin-user "$(virtual_machine_admin_name)" \
+        --admin-password "$(virtual_machine_admin_password)" \
+        --license-type "$(server_attr 'license_type')" \
+        --public-ip-address "$(server_attr 'public_ip_address')" \
+        --os-disk-caching "$(server_attr 'disks.os_disk.os_disk_caching')" \
+        --os-disk-name "$(server_attr 'disks.os_disk.os_disk_name')" \
+        --os-disk-size-gb "$(server_attr 'disks.os_disk.os_disk_size_gb')" \
+        --location "$(server_attr 'location')" \
+        --image "$(server_attr 'image')" \
+        --size "$(server_attr 'size')" \
+        --priority "$(server_attr 'priority')" \
+        --authentication-type  "$(server_attr 'authentication_type')" \
+        --vnet-name "$(server_attr 'vnet_name')" \
+        --subnet "$(server_attr 'subnet_name')" \
+        --data-disk-caching "$(server_attr 'disks.data_disks.data_disk_caching')" \
+        --data-disk-sizes-gb "$(data_disk_sizes_gb)"
+```
+
+```
+```
 
 
 
