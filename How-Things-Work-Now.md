@@ -3,7 +3,7 @@
 1. “BR_**Development**” 
 1. “BR_**CI**” 
 
-**File:** bedrock/configuration/deployments/br_deployments.yaml
+**File:** https://github.com/gneisstech/bedrock/blob/main/configuration/deployments/br_deployments.yaml
 
 | 'BR_Development' |                            |                            |                           |    
 | ---------------- | -------------------------- | -------------------------- |-------------------------- |
@@ -33,9 +33,8 @@
 
 ## Environments
 
-**File:** bedrock/configuration/environments/br_k8s_dev.yaml
-
-**File:** bedrock/configuration/environments/br_k8s_ci.yaml 
+**File:** https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_dev.yaml
+**File:** https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_ci.yaml
 
 | **Keys**                   |                            | **Values**                |    
 | -------------------------- | -------------------------- |-------------------------- |
