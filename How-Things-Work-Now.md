@@ -33,8 +33,9 @@
 
 ## Environments
 
-**File:** https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_dev.yaml
-**File:** https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_ci.yaml
+**Files:** 
+- https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_dev.yaml
+- https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_ci.yaml
 
 | **Keys**                   |                            | **Values**                |    
 | -------------------------- | -------------------------- |-------------------------- |
