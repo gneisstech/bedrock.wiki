@@ -1,4 +1,5 @@
-## Configuration 
+## Configuration
+
 ### Deployments
 1. “BR_**Development**” 
 1. “BR_**CI**” 
@@ -54,8 +55,9 @@
 
 # Recipes
 
-Deployment https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh Invokes Layers serially 
+Deployment https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh <BR_Development | BR_CI>  
 
+Invokes Layers serially:
 1. Deploy IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
 2. Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
 3. Deploy SaaS - https://github.com/gneisstech/bedrock/blob/main/saas/recipes/deploy_saas.sh
