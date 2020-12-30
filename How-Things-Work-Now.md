@@ -46,6 +46,7 @@
 | iaas                       |                            |                           |
 |                            | resource_groups: <br> <br> <br> <br> <br> <br> <br> networking: <br>           | Template: <br> 1.'Waf-##appenv##' <br> 2.'Data-##appenv##' <br> 3.'Kv-##appenv##' <br> 4.'Acr-##appenv##' <br> 5.'K8S-##appenv##' <br> 6.'AuditLog-Eh-##appenv##'       |
 | paas                       |                            |                           |
+|                            | keyvaults: <br> service_principals: <br> databases: <br> container_registries: <br> storage: <br> event_hub_namespaces: <br> |     |
 | k8s                        |                            |                           |
 | saas                       |                            |                           |
 
