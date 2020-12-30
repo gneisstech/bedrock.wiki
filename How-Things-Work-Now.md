@@ -48,6 +48,9 @@
 | paas:                       |                            |                           |
 |                            | keyvaults: <br> service_principals: <br> databases: <br> container_registries: <br> storage: <br> event_hub_namespaces: <br> |     |
 | k8s:                        |                            |                           |
+|                             | clusters: <br> secrets: <br> datadog: <br>             |                           |
 | saas:                       |                            |                           |
+|                             | helm:                      |                           |
+
 
 
