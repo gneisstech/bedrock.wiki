@@ -35,7 +35,7 @@ network dns zone update \
     --name "$(dns_zone_name)" \
     --resource-group "$(dns_zone_attr 'resource_group')" \
     --subscription "$(dns_zone_attr 'subscription')"
-dns zone create \
+network dns zone create \
     --name "$(dns_zone_name)" \
     --resource-group "$(dns_zone_attr 'resource_group')" \
     --subscription "$(dns_zone_attr 'subscription')"
