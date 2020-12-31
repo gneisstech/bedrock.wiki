@@ -53,7 +53,7 @@
 
 ## Recipes
 
-Linux/Mac (Bash): Run https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh <Deployment names: **BR_Development | BR_CI**> 
+Run https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh <Deployment names: **BR_Development | BR_CI**> 
 
 1. Per input Deployment name, Create & Populate Configuration File **./.new_config**
 2. TARGET_CONFIG=**./.new_config** AZ_TRACE=az
