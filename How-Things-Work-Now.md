@@ -5,7 +5,7 @@
 
 |**Deployment name**|                            |                            |                           |
 |-------------------| -------------------------- | -------------------------- |-------------------------- |
-|**'BR_Development'**|                            |                            |                           |    
+|**1.'BR_Development'**|                            |                            |                           |    
 |                  | **Keys**                   |                            | **Values**                | 
 |                  | environment:               |                            |                           |
 |                  |                            | app: <br> name: <br> config: <br> | <br> 'dev' <br> './configuration/environments/br_k8s_dev.yaml'                                                           |
@@ -16,7 +16,7 @@
 |                  |                            | namespace: <br> context: <br>                          |
 |                  | helm:                      |                            |                           |
 |                  |                            | migration_timeout: <br> umbrella: <br> storage: <br>   |
-|  **'BR_CI'**     |                            |                            |                           |
+|**2.'BR_CI'**     |                            |                            |                           |
 |                  | **Keys**                   |                            | **Values**                | 
 |                  | environment:               |                            |                           |
 |                  |                            | app: <br> name: <br> config: <br> | <br> 'ci' <br> './configuration/environments/br_k8s_ci.yaml'                                                           |
