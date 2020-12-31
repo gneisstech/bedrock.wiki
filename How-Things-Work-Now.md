@@ -3,8 +3,8 @@
 ### Deployments
 **File:** https://github.com/gneisstech/bedrock/blob/main/configuration/deployments/br_deployments.yaml
 
-|**Deployment name**|                            |                            |                           |
-|-------------------| -------------------------- | -------------------------- |-------------------------- |
+|**Deployment names**|                            |                            |                           |
+|--------------------| -------------------------- | -------------------------- |-------------------------- |
 |**1.'BR_Development'**|                            |                            |                           |    
 |                  | **Keys**                   |                            | **Values**                | 
 |                  | environment:               |                            |                           |
