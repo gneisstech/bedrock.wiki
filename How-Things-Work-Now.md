@@ -55,9 +55,12 @@
 
 Run https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh <**BR_Development | BR_CI**> 
 
-Invokes Layers serially:
-1. Deploy IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
-2. Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
-3. Deploy SaaS - https://github.com/gneisstech/bedrock/blob/main/saas/recipes/deploy_saas.sh
+1. Per input Deployment name, Create & Populate Configuration File **./.new_config**
+2. TARGET_CONFIG=./.new_config AZ_TRACE=az
+2. Invokes Layers serially:
+- Deploy IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
+- Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
+- Deploy SaaS - https://github.com/gneisstech/bedrock/blob/main/saas/recipes/deploy_saas.sh
+3. Remove File **./.new_config**
 
 
