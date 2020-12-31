@@ -1,7 +1,8 @@
 ## Configuration
 
 ### Deployments
-**File:** https://github.com/gneisstech/bedrock/blob/main/configuration/deployments/br_deployments.yaml
+
+- https://github.com/gneisstech/bedrock/blob/main/configuration/deployments/br_deployments.yaml
 
 |**Deployment names**|                            |                            |                           |
 |--------------------| -------------------------- | -------------------------- |-------------------------- |
@@ -32,7 +33,6 @@
 
 ### Environments
 
-**Files:** 
 - https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_dev.yaml
 - https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_ci.yaml
 
