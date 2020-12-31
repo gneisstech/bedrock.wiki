@@ -56,7 +56,7 @@
 Run https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh <**BR_Development | BR_CI**> 
 
 1. Per input Deployment name, Create & Populate Configuration File **./.new_config**
-2. TARGET_CONFIG=./.new_config AZ_TRACE=az
+2. TARGET_CONFIG=**./.new_config** AZ_TRACE=az
 3. Invokes Layers serially:
 - Deploy IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
 - Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
