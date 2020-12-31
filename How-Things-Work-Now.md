@@ -4,8 +4,8 @@
 **File:** https://github.com/gneisstech/bedrock/blob/main/configuration/deployments/br_deployments.yaml
 
 |**Deployment name**|                            |                            |                           |
-| ---------------- | -------------------------- | -------------------------- |-------------------------- |
-| 'BR_Development' |                            |                            |                           |    
+|-------------------| -------------------------- | -------------------------- |-------------------------- |
+|**'BR_Development'**|                            |                            |                           |    
 |                  | **Keys**                   |                            | **Values**                | 
 |                  | environment:               |                            |                           |
 |                  |                            | app: <br> name: <br> config: <br> | <br> 'dev' <br> './configuration/environments/br_k8s_dev.yaml'                                                           |
