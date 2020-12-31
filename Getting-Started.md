@@ -70,18 +70,21 @@ $ cd bedrock
 
 ## 4. Create New Cluster
 
+Linux/Mac (Bash):
 ```
 $ ./recipes/deploy_environment_cluster.sh BR_Development 
 ```
 
 ## 5. Update Cluster
 
+Linux/Mac (Bash):
 ```
 $ ./recipes/deploy_environment_cluster.sh BR_Development 
 ```
 
 ## 6. Delete Cluster
 
+Linux/Mac (Bash):
 ```
 $ ./recipes/purge_environment_cluster.sh BR_Development
 ``` 
