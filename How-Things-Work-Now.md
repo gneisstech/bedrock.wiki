@@ -53,7 +53,7 @@
 
 ## Recipes
 
-Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh \<Deployment names\> 
+Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh \<Deployment name\> 
 
 1. Creates & Populates Configuration File **./.new_config** Per Input Deployment name **BR_Development | BR_CI**
 2. Sets Environment Variables TARGET_CONFIG=**./.new_config** AZ_TRACE=az
