@@ -53,9 +53,9 @@
 
 ## Recipes
 
-Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh <Deployment names: **BR_Development | BR_CI**> 
+Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh <Deployment names> 
 
-1. Creates & Populates Configuration File **./.new_config** Per Input Deployment name
+1. Creates & Populates Configuration File **./.new_config** Per Input Deployment name **BR_Development | BR_CI**
 2. Sets Environment Variables TARGET_CONFIG=**./.new_config** AZ_TRACE=az
 3. Invokes Layers:
 - Deploy IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
