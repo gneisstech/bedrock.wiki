@@ -28,8 +28,10 @@
 |                  |                            | namespace: <br> context: <br>                          |
 |                  | helm:                      |                            |                           |
 |                  |                            | migration_timeout: <br> umbrella: <br> storage: <br>   |
-
-
+|**3.'BR_QA'**     |                            |                            |                           |
+|                  | **Keys**                   |                            | **Values**                | 
+|**4.'BR_Prod'**     |                            |                            |                           |
+|                  | **Keys**                   |                            | **Values**                | 
 
 ### Environments
 
