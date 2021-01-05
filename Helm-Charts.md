@@ -4,6 +4,6 @@
 
 - [neuvector](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/neuvector-helm)
 
-- HELM Best practices
+## HELM Best practices
 
 1. official docs - https://helm.sh/docs/chart_best_practices/ 
