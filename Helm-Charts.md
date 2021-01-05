@@ -10,3 +10,7 @@
 2. Codefresh - https://codefresh.io/docs/docs/new-helm/helm-best-practices/
 3. JFrog - https://jfrog.com/blog/helm-charts-best-practices/
 4. Bitnami - https://docs.bitnami.com/tutorials/series/best-practices-helm/
+
+## References
+
+1. https://about.gitlab.com/direction/package/helm_chart_registry/
