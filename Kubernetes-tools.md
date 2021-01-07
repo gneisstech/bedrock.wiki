@@ -1,6 +1,6 @@
 ## 
 1. Headlamp - https://github.com/kinvolk/headlamp
-2. 
+2. Kuber/iOS - https://apps.apple.com/us/app/kuber-kubernetes-dashboard/id1461666739
 
 ## 
 1. k9s - https://k9scli.io/
