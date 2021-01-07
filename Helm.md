@@ -1,0 +1,21 @@
+## Helm
+Helm is the package manager for Kubernetes and helps users define, manage, install, upgrade, and rollback even the most complex Kubernetes application. Helm uses a package format called Charts to describe a set of Kubernetes resources. The Helm Chart contains the resources described in the following table.
+
+| Resource | Description |
+|----------|-------------|
+| Chart.yaml | Information about the chart. |
+| values.yaml | Default configuration for the chart. |
+| templates | Templates that combine with values to generate the Kubernetes manifest files. |
+
+## Helm Charts
+[Artifact HUB](https://artifacthub.io/) is the official Helm charts repository. The Azure container registry can be used as a host for Helm chart repositories. With Helm 3 the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
+
+- [Azure DevOps](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-helm-repos)
+- GitHub has added beta support for storing and managing public and private Helm Charts in the GitHub Container Registry to their roadmap for Q2 2021.
+
+- [umbrella](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/br-deployment-umbrella)
+
+- [datadog](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/datadog)
+
+- [neuvector](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/neuvector-helm)
+
