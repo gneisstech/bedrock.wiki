@@ -7,8 +7,8 @@ Helm is the package manager for Kubernetes and helps users define, manage, insta
 | values.yaml | Default configuration for the chart. |
 | templates | Templates that combine with values to generate the Kubernetes manifest files. |
 
-[Artifact HUB](https://artifacthub.io/) is the official Helm charts repository. The Azure container registry can be used as a host for Helm chart repositories. With Helm 3 the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
-
+- [Artifact HUB](https://artifacthub.io/) is the official Helm charts repository.
+- The Azure container registry can be used as a host for Helm chart repositories. With Helm 3 the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
 - [Azure DevOps](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-helm-repos)
 - GitHub has added beta support for storing and managing public and private Helm Charts in the GitHub Container Registry to their roadmap for [Q2 2021](https://github.com/github/roadmap/projects/1).
 
