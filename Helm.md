@@ -24,9 +24,13 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 - [Kafka](https://github.com/gneisstech/bedrock/issues/9)
 
+- [Redis](https://github.com/gneisstech/bedrock/issues/25)
+
 - [Elastic](https://github.com/gneisstech/bedrock/issues/24)
 
 - [PostgreSQL](https://github.com/gneisstech/bedrock/issues/7)
 
 - [Cassandra](https://github.com/gneisstech/bedrock/issues/6)
+
+
 
