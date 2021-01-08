@@ -8,7 +8,7 @@ Helm is the package manager for Kubernetes and helps users define, manage, insta
 
 ## Registry
 
-With Helm 3 the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
+With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
 
 - [Artifact HUB](https://artifacthub.io/) is the official Helm charts repository.
 - [Azure container registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-helm-repos) can be used as a host for Helm chart repositories.
