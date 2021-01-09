@@ -18,6 +18,7 @@
 9. Kube-Shell - https://github.com/cloudnativelabs/kube-shell
 10. Kubectl - https://github.com/kubernetes/kubectl
 11. VMware - http://vmware.github.io/ https://carvel.dev/
+12. Lens - https://k8slens.dev/
 
 ## Learning
 
