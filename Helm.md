@@ -30,6 +30,13 @@ This removes all the Kubernetes components associated with the chart and deletes
 
 See [helm uninstall](https://helm.sh/docs/helm/helm_uninstall/) for command documentation.
 
+### Upgrading Chart
+```
+$ helm upgrade --install
+```
+
+See [helm upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documentation.
+
 ## Registry
 
 With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
