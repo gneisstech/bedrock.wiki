@@ -6,6 +6,8 @@ Helm is the package manager for Kubernetes and helps users define, manage, insta
 | values.yaml | Default configuration for the chart. |
 | templates | Templates that combine with values to generate the Kubernetes manifest files. |
 
+See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
+
 ## Registry
 
 With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
