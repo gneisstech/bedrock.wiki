@@ -65,5 +65,11 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 - [Cassandra](https://github.com/gneisstech/bedrock/issues/6)
 
+## Best Practices
+
+- Official docs - https://helm.sh/docs/chart_best_practices/ 
+- Codefresh - https://codefresh.io/docs/docs/new-helm/helm-best-practices/
+- JFrog - https://jfrog.com/blog/helm-charts-best-practices/
+- Bitnami - https://docs.bitnami.com/tutorials/series/best-practices-helm/
 
 
