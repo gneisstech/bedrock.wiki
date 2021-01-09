@@ -8,6 +8,30 @@ Helm is the package manager for Kubernetes and helps users define, manage, insta
 
 See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
+### Install Chart
+```
+$ helm install 
+```
+
+See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation.
+
+See helm install for command documentation.
+
+### Dependencies
+```
+```
+
+See [helm dependency](https://helm.sh/docs/helm/helm_dependency/) for command documentation.
+
+### Uninstall Chart
+```
+$ helm uninstall
+```
+
+This removes all the Kubernetes components associated with the chart and deletes the release.
+
+See [helm uninstall](https://helm.sh/docs/helm/helm_uninstall/) for command documentation.
+
 ## Registry
 
 With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
