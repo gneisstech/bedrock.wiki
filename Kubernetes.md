@@ -1,6 +1,8 @@
 ## Tools 
 1. Web/Desktop
+- Dashboard - https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/
 - Headlamp - https://github.com/kinvolk/headlamp
+
 2. iOS
 - Kuber - https://apps.apple.com/us/app/kuber-kubernetes-dashboard/id1461666739
 
