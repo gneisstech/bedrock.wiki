@@ -17,9 +17,7 @@
 8. KubeSpy - https://github.com/pulumi/kubespy
 9. Kube-Shell - https://github.com/cloudnativelabs/kube-shell
 10. Kubectl - https://github.com/kubernetes/kubectl
-
-## Dev
-1. https://carvel.dev/
+11. VMware - http://vmware.github.io/
 
 ## Learning
 
