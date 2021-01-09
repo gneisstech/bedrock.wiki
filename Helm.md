@@ -15,8 +15,6 @@ $ helm install
 
 See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation.
 
-See helm install for command documentation.
-
 ### Dependencies
 ```
 ```
