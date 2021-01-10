@@ -26,4 +26,4 @@
 - [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
 - [Visual Way](https://gumroad.com/aurelievache)
 - Decks
-* [Networking](https://speakerdeck.com/thockin/)
+  * [Networking](https://speakerdeck.com/thockin/)
