@@ -6,7 +6,7 @@
 2. iOS
 - Kuber - https://apps.apple.com/us/app/kuber-kubernetes-dashboard/id1461666739
 
-### 
+--- 
 - k9s - https://k9scli.io/
 - Kubectl aliases - https://github.com/ahmetb/kubectl-aliases
 - Stern - https://github.com/wercker/stern
