@@ -24,5 +24,5 @@
 
 - [Kubernetes the Hard Way](https://acloudguru.com/course/kubernetes-the-hard-way)
 - [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
-- [Sketching](https://gumroad.com/aurelievache)
+- [Visual Way](https://gumroad.com/aurelievache)
 - [Networking](https://speakerdeck.com/thockin/)
