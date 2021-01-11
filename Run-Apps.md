@@ -1,4 +1,8 @@
-1. **Sample Microservices Demo**
+1. **Sample Bedrock Demo**
+
+TODO
+
+2. **Sample Microservices Demo**
 
 * Clone sample repository 
 1. git clone https://github.com/GoogleCloudPlatform/microservices-demo.git  
@@ -23,7 +27,5 @@ EXTERNAL-IP
 
 kubectl delete -f ./release/kubernetes-manifests.yaml 
 
-2. **Sample Bedrock Demo**
 
-TODO
 
