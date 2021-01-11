@@ -89,6 +89,10 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
   * Deploy **EventHub namespaces**
 
 - Deploy SaaS - https://github.com/gneisstech/bedrock/blob/main/saas/recipes/deploy_saas.sh
+  * Deploy AuthN services
+  * Deploy Web services
+  * Deploy Application Gateways
+
 4. Remove File **./.new_config**
 
 
