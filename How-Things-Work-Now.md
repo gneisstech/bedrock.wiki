@@ -70,10 +70,10 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 
 1. Deploy **Resource Groups**
 2. Deploy **Networking**
-* Deploy **public_ips**
-* Deploy **dns_zones**
-* Deploy **dns_a_records**
-* Deploy **vnets**
+  * Deploy **public_ips**
+  * Deploy **dns_zones**
+  * Deploy **dns_a_records**
+  * Deploy **vnets**
 
 - Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
   * Deploy **KeyVaults**
