@@ -67,13 +67,12 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 2. Sets Environment Variables TARGET_CONFIG=**./.new_config** AZ_TRACE=az
 3. Invokes Layers:
 - Deploy IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
-
-1. Deploy **Resource Groups**
-2. Deploy **Networking**
-  * Deploy **public_ips**
-  * Deploy **dns_zones**
-  * Deploy **dns_a_records**
-  * Deploy **vnets**
+  * Deploy **Resource Groups**
+  * Deploy **Networking**
+    * Deploy **public_ips**
+    * Deploy **dns_zones**
+    * Deploy **dns_a_records**
+    * Deploy **vnets**
 
 - Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
   * Deploy **KeyVaults**
