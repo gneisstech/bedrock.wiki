@@ -76,6 +76,18 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 * Deploy **vnets**
 
 - Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
+* Deploy **KeyVaults**
+* Deploy **Service Principals**
+* Deploy **Container Registries**
+* Deploy **Kubernetes Clusters** 
+* Deploy **Storage Accounts**
+* Deploy **Azure file shares**
+* Deploy **Azure disk volumes**
+* Deploy **Azure blob stores**
+* Deploy **Databases**
+* Deploy **Server farms**
+* Deploy **Virtual machines**
+* Deploy **EventHub namespaces**
 
 - Deploy SaaS - https://github.com/gneisstech/bedrock/blob/main/saas/recipes/deploy_saas.sh
 4. Remove File **./.new_config**
