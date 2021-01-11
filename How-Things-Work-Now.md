@@ -92,6 +92,8 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
   * Deploy AuthN services
   * Deploy Web services
   * Deploy Application Gateways
+  * Apply Service Access Restrictions 
+  * Register Application
 
 4. Remove File **./.new_config**
 
