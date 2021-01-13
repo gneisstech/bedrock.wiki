@@ -12,6 +12,10 @@
 
 --- 
 - Google - https://github.com/GoogleContainerTools
+- VMware - http://vmware.github.io/ https://carvel.dev/
+- Lens - https://k8slens.dev/
+
+[10 Awesome K8s tools](https://docs.google.com/presentation/d/13k-Lhc-tVgUohrtKqAYIikaQCTsmuzzjhOe_hpwgUgw/edit#slide=id.g91ee8ae7fb_0_123)
 - k9s - https://k9scli.io/
 - Kubectl aliases - https://github.com/ahmetb/kubectl-aliases
 - Stern - https://github.com/wercker/stern
@@ -22,8 +26,6 @@
 - KubeSpy - https://github.com/pulumi/kubespy
 - Kube-Shell - https://github.com/cloudnativelabs/kube-shell
 - Kubectl - https://github.com/kubernetes/kubectl
-- VMware - http://vmware.github.io/ https://carvel.dev/
-- Lens - https://k8slens.dev/
 
 ## Learning
 
