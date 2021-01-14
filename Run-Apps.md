@@ -2,7 +2,7 @@
 
 TODO
 
-2. **Sample Microservices Demo**
+2. **Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.**
 
 * Clone sample repository 
 1. git clone https://github.com/GoogleCloudPlatform/microservices-demo.git  
