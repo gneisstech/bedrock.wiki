@@ -32,7 +32,7 @@ See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
 ### Create Chart
 
-1. Clone repositories 
+1. Clone sample repositories 
 ```
 $ git clone https://github.com/gneisstech/http-https-echo.git
 $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
@@ -48,10 +48,10 @@ cd microservices-demo/src/adservice
 touch semver.txt
 ```
 
-Edit semver.txt
+3. Edit semver.txt
 
 
-3. Create new chart 
+4. Create new chart 
 
 ```
 mkdir helm
@@ -59,14 +59,11 @@ helm create adservice
 cd adservice
 ```
 
-4. Update description
+5. Edit Chart.yaml, Update description
 
-Edit Chart.yaml
+6. Edit values.yaml, Update repository
 
-5. Update repository
-
-Edit values.yaml 
-
+7. Copy recipes from sample repository http-https-echo
 ```
 cp -r ../../../http-https-echo/ci . 
 ```
