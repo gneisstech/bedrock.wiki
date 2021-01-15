@@ -55,17 +55,17 @@ $ cd bedrock
 
 \- dns_subscription: &subscription_dns ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
 
-\+ default_azure_subscription: &defaultAzureSubscription ``' '``  # subscription id 
+\+ default_azure_subscription: &defaultAzureSubscription ``'<My SubscriptionId>'``  # subscription id 
 
-\+ tls_cert_subscription: &subscription_tls ``' '``  # subscription id 
+\+ tls_cert_subscription: &subscription_tls ``'<My SubscriptionId>'``  # subscription id 
 
-\+ dns_subscription: &subscription_dns ``' '``  # subscription id 
+\+ dns_subscription: &subscription_dns ``'<My SubscriptionId>'``  # subscription id 
 
 **3. Change Tenant identifier**
 
 \- tenant: &brDefaultTenant ``'caadbe96-024e-4f67-82ec-fb28ff53d16d'``  # sponsored by Acuity Brands, Inc. 
 
-\+ tenant: &brDefaultTenant ``' '``  # tenant id  
+\+ tenant: &brDefaultTenant ``'<My TenantId>'``  # tenant id  
 
 ## 4. Create New Cluster
 
