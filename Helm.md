@@ -40,6 +40,11 @@ $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
 
 ```
 cd microservices-demo/src/adservice
+```
+
+2. Versions are expected to follow Semantic Versioning (https://semver.org/)
+
+```
 touch semver.txt
 ```
 
