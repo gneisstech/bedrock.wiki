@@ -37,9 +37,14 @@ See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 $ git clone https://github.com/gneisstech/http-https-echo.git
 $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
 ```
-2. cd microservices-demo/src/adservice
-3. touch semver.txt
-4. Edit semver.txt
+
+```
+cd microservices-demo/src/adservice
+touch semver.txt
+```
+
+Edit semver.txt
+
 5. mkdir helm
 6. helm create adservice
 7. Edit Chart.yaml
