@@ -30,6 +30,22 @@ charts/
 
 See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
+### Create Chart
+
+1. Clone sample repository
+2. git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
+3. cd microservices-demo/src/adservice
+4. touch semver.txt
+5. Edit semver.txt
+6. mkdir helm
+7. helm create adservice
+8. Edit Chart.yaml
+1. Update description
+9. Edit values.yaml 
+1. Update repository
+
+
+
 ### Install Chart
 ```
 $ helm install 
