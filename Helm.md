@@ -50,14 +50,26 @@ touch semver.txt
 
 Edit semver.txt
 
-5. mkdir helm
-6. helm create adservice
-7. Edit Chart.yaml
-- Update description
-8. Edit values.yaml 
-- Update repository
-9. cp -r ../../../http-https-echo/ci . 
-11. 
+
+3. Create new chart 
+
+```
+mkdir helm
+helm create adservice
+cd adservice
+```
+
+4. Update description
+
+Edit Chart.yaml
+
+5. Update repository
+
+Edit values.yaml 
+
+```
+cp -r ../../../http-https-echo/ci . 
+```
 
 See helm [create](https://helm.sh/docs/helm/helm_create/) for command documentation.
 
