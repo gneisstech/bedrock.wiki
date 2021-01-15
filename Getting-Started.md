@@ -8,7 +8,6 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 3. brew install kubectl 
 4. brew install azure-cli 
 5. az login 
-6. az account show –o json 
 
 - Linux: 
 
