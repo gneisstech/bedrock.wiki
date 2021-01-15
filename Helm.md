@@ -12,7 +12,7 @@ The repo for the helm charts may look something like this:
 $tree -a charts/
 
 charts/
-└── app
+└── My App
     ├── .helmignore
     ├── Chart.yaml
     ├── charts
