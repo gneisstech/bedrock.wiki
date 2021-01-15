@@ -33,8 +33,10 @@ See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 ### Create Chart
 
 1. Clone repositories 
-- https://github.com/gneisstech/http-https-echo.git
-- git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
+```
+$ git clone https://github.com/gneisstech/http-https-echo.git
+$ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
+```
 2. cd microservices-demo/src/adservice
 3. touch semver.txt
 4. Edit semver.txt
