@@ -11,6 +11,8 @@ TODO
 
 kubectl apply -f ./release/kubernetes-manifests.yaml 
 
+TODO, HELM: https://github.com/GoogleCloudPlatform/microservices-demo/issues/447
+
 * Wait for the Pods to be ready 
 
 kubectl get pods 
