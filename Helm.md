@@ -6,6 +6,28 @@ Helm is the package manager for Kubernetes and helps users define, manage, insta
 | values.yaml | Default configuration for the chart. |
 | templates | Templates that combine with values to generate the Kubernetes manifest files. |
 
+The repo for the helm charts may look something like this:
+
+```
+$tree -a charts/
+
+charts/
+└── app
+    ├── .helmignore
+    ├── Chart.yaml
+    ├── charts
+    ├── templates
+    │   ├── NOTES.txt
+    │   ├── _helpers.tpl
+    │   ├── deployment.yaml
+    │   ├── ingress.yaml
+    │   ├── service.yaml
+    │   ├── serviceaccount.yaml
+    │   └── tests
+    │       └── test-connection.yaml
+    └── values.yaml
+```
+
 See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
 ### Install Chart
