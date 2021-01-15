@@ -32,32 +32,35 @@ See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
 ### Create Chart
 
-1. Clone sample repository
-2. git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
-3. cd microservices-demo/src/adservice
-4. touch semver.txt
-5. Edit semver.txt
-6. mkdir helm
-7. helm create adservice
-8. Edit Chart.yaml
-1. Update description
-9. Edit values.yaml 
-1. Update repository
+1. Clone repositories 
+- https://github.com/gneisstech/http-https-echo.git
+- git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
+2. cd microservices-demo/src/adservice
+3. touch semver.txt
+4. Edit semver.txt
+5. mkdir helm
+6. helm create adservice
+7. Edit Chart.yaml
+- Update description
+8. Edit values.yaml 
+- Update repository
+9. cp -r ../../../http-https-echo/ci . 
+11. 
 
-
+See helm [create](https://helm.sh/docs/helm/helm_create/) for command documentation.
 
 ### Install Chart
 ```
 $ helm install 
 ```
 
-See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation.
+See helm [install](https://helm.sh/docs/helm/helm_install/) for command documentation.
 
 ### Dependencies
 ```
 ```
 
-See [helm dependency](https://helm.sh/docs/helm/helm_dependency/) for command documentation.
+See helm [dependency](https://helm.sh/docs/helm/helm_dependency/) for command documentation.
 
 ### Uninstall Chart
 ```
@@ -66,14 +69,14 @@ $ helm uninstall
 
 This removes all the Kubernetes components associated with the chart and deletes the release.
 
-See [helm uninstall](https://helm.sh/docs/helm/helm_uninstall/) for command documentation.
+See helm [uninstall](https://helm.sh/docs/helm/helm_uninstall/) for command documentation.
 
 ### Upgrading Chart
 ```
 $ helm upgrade --install
 ```
 
-See [helm upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documentation.
+See helm [upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documentation.
 
 ## Registry
 
