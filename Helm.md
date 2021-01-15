@@ -56,17 +56,18 @@ touch semver.txt
 ```
 mkdir helm
 helm create adservice
-cd adservice
 ```
 
-5. Edit Chart.yaml, Update description
+5. Edit adservice/Chart.yaml, Update description
 
-6. Edit values.yaml, Update repository
+6. Edit adservice/values.yaml, Update repository
 
 7. Copy recipes from sample repository http-https-echo
+
 ```
 cp -r ../../../http-https-echo/ci . 
 ```
+8. ./ci/recipes/bless_development_artifacts.sh 
 
 See helm [create](https://helm.sh/docs/helm/helm_create/) for command documentation.
 
