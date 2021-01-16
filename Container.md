@@ -6,7 +6,7 @@
 
 ## Tools
 
-1. [GoogleContainerTools](https://github.com/GoogleContainerTools)
-- [Comparing containerization methods: Buildpacks, Jib, and Dockerfile](https://cloud.google.com/blog/topics/developers-practitioners/comparing-containerization-methods-buildpacks-jib-and-dockerfile)
+[Comparing containerization methods: Buildpacks, Jib, and Dockerfile](https://cloud.google.com/blog/topics/developers-practitioners/comparing-containerization-methods-buildpacks-jib-and-dockerfile)
+- [GoogleContainerTools](https://github.com/GoogleContainerTools)
 
 
