@@ -83,7 +83,7 @@ $ docker build . -f Dockerfile -t "br-adservice:bedrock"
 9. Bless
 
 ```
-$ ./ci/recipes/bless_development_artifacts.sh 
+$ ./src/adservice/ci/recipes/bless_development_artifacts.sh 
 ```
 
 See helm [create](https://helm.sh/docs/helm/helm_create/) for command documentation.
