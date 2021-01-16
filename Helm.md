@@ -140,7 +140,7 @@ $ helm create br-adservice
 
 5. Edit br-adservice/Chart.yaml & Update description
 
-6. Edit br-adservice/values.yaml & Update repository
+6. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-adservice'
 
 7. Build image
 
