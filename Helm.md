@@ -135,15 +135,27 @@ $ touch semver.txt
 ```
 $ mkdir helm
 $ cd helm
-$ helm create br-adservice
+$ helm create br-<service>
+
+Services:
+- adservice
+- cartservice
+- checkoutservice
+- currencyservice
+- emailservice
+- frontend
+- paymentservice
+- productcatalogservice
+- recommendationservice
+- shippingservice
 ```
 
-5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-adservice'
+5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-<service>'
 
 6. Build image
 
 ```
-$ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-adservice:bedrock"
+$ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-<service>:bedrock"
 ```
 
 7. Copy recipes from sample repository http-https-echo
