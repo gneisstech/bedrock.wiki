@@ -154,7 +154,7 @@ $ cp -r ../../../http-https-echo/ci .
 $ docker build . -f Dockerfile -t "br-adservice:bedrock" 
 ```
 
-9. Bless
+9. Bless artifacts
 
 ```
 $ ./src/adservice/ci/recipes/bless_development_artifacts.sh 
