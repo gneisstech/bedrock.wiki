@@ -109,13 +109,13 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 1. Clone sample repositories 
 
-**http-https-echo** - Sample helm chart & recipes 
+Sample helm chart & recipes - **http-https-echo**
 
 ```
 $ git clone https://github.com/gneisstech/http-https-echo.git
 ```
 
-**microservices-demo** - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.
+Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus - **microservices-demo** 
 
 ```
 $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
