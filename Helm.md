@@ -153,7 +153,7 @@ $ helm create br-<Service>
 | [loadgenerator](https://github.com/GoogleCloudPlatform/microservices-demo/tree/master/src/loadgenerator)                 | Python/Locust | Continuously sends requests imitating realistic user shopping flows to the frontend.                                              |
 
 
-5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-<Service>'
+5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-\<Service\>'
 
 6. Build image
 
