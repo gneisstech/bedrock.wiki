@@ -167,7 +167,7 @@ $ cd microservices-demo
 $ cp -r ../http-https-echo/ci . 
 ```
 
-9. Bless artifacts
+9. Bless artifacts ("Best practices should be operationalized as much as possible.")
 
 ```
 $ ./ci/recipes/bless_development_artifacts.sh 
