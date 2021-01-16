@@ -152,7 +152,7 @@ $ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-adservice:bedrock
 
 ```
 $ cd microservices-demo
-$ cp -r ../../../http-https-echo/ci . 
+$ cp -r ../http-https-echo/ci . 
 ```
 
 9. Bless artifacts
