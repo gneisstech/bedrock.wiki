@@ -2,7 +2,7 @@
 
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 2. [Buildpacks](https://buildpacks.io/)
-- [Aure](https://docs.microsoft.com/en-us/cli/azure/acr/pack?view=azure-cli-latest)
+- [Azure](https://docs.microsoft.com/en-us/cli/azure/acr/pack?view=azure-cli-latest)
 - [GCP](https://github.com/GoogleCloudPlatform/buildpacks)
 
 ## Tools
