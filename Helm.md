@@ -68,13 +68,17 @@ helm create adservice
 cp -r ../../../http-https-echo/ci . 
 ```
 
-8. Build an image
+8. Build image
 
 ```
 docker build . -f Dockerfile -t "br-adservice:bedrock" 
 ```
 
-9. ./ci/recipes/bless_development_artifacts.sh 
+9. 
+
+```
+./ci/recipes/bless_development_artifacts.sh 
+```
 
 See helm [create](https://helm.sh/docs/helm/helm_create/) for command documentation.
 
