@@ -47,6 +47,7 @@ See helm [install](https://helm.sh/docs/helm/helm_install/) for command document
 
 ### Dependencies
 ```
+$ helm dependency
 ```
 
 See helm [dependency](https://helm.sh/docs/helm/helm_dependency/) for command documentation.
