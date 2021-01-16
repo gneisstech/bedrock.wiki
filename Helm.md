@@ -128,7 +128,7 @@ $ cd microservices-demo
 $ touch semver.txt
 ```
 
-3. semver.txt, Edit & Update Version
+3. Edit semver.txt & Update Version
 
 4. Create new chart 
 
@@ -138,9 +138,9 @@ $ cd src/adservice
 $ helm create adservice
 ```
 
-5. src/adservice/Chart.yaml, Edit & Update description
+5. Edit src/adservice/Chart.yaml & Update description
 
-6. src/adservice/values.yaml, Edit & Update repository
+6. Edit src/adservice/values.yaml & Update repository
 
 7. Copy recipes from sample repository http-https-echo
 
