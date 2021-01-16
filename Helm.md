@@ -31,15 +31,13 @@ charts/
 
 See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
-### Best Practices
+Best Practices
 
 "Best practices should be operationalized as much as possible."
-
 - Official docs - https://helm.sh/docs/chart_best_practices/ 
 - Codefresh - https://codefresh.io/docs/docs/new-helm/helm-best-practices/
 - JFrog - https://jfrog.com/blog/helm-charts-best-practices/
 - Bitnami - https://docs.bitnami.com/tutorials/series/best-practices-helm/
-
 
 ### Create Chart
 ```
