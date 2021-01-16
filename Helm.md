@@ -10,7 +10,7 @@ Helm is the package manager for Kubernetes and helps users define, manage, insta
 The repo for the helm charts may look something like this:
 
 ```
-$tree -a charts/
+$ tree -a charts/
 
 charts/
 └── My App
@@ -34,8 +34,16 @@ See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 ### Create Chart
 
 1. Clone sample repositories 
+
+**http-https-echo** - Sample helm chart & recipes 
+
 ```
 $ git clone https://github.com/gneisstech/http-https-echo.git
+```
+
+**microservices-demo** - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.
+
+```
 $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
 ```
 
