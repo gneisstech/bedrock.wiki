@@ -138,24 +138,22 @@ $ cd helm
 $ helm create br-adservice
 ```
 
-5. Edit br-adservice/Chart.yaml & Update description
+5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-adservice'
 
-6. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-adservice'
-
-7. Build image
+6. Build image
 
 ```
 $ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-adservice:bedrock"
 ```
 
-8. Copy recipes from sample repository http-https-echo
+7. Copy recipes from sample repository http-https-echo
 
 ```
 $ cd microservices-demo
 $ cp -r ../http-https-echo/ci . 
 ```
 
-9. Bless artifacts
+8. Bless artifacts
 
 ```
 $ ./ci/recipes/bless_development_artifacts.sh 
