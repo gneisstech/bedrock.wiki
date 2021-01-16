@@ -105,7 +105,7 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 - JFrog - https://jfrog.com/blog/helm-charts-best-practices/
 - Bitnami - https://docs.bitnami.com/tutorials/series/best-practices-helm/
 
-## Samples
+## Sample Charts
 
 1. [Install Helm](https://helm.sh/docs/intro/install/)
   
