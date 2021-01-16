@@ -107,9 +107,7 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 ## Samples
 
-1. Install Helm
-
-https://helm.sh/docs/intro/install/
+1. [Install Helm](https://helm.sh/docs/intro/install/)
   
 2. Clone sample repositories 
 
