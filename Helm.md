@@ -47,29 +47,25 @@ $ git clone https://github.com/gneisstech/http-https-echo.git
 $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
 ```
 
-```
-$ cd microservices-demo/src/adservice
-```
-
 2. Versions are expected to follow Semantic Versioning (https://semver.org/)
 
 ```
-$ touch semver.txt
+$ touch microservices-demo/semver.txt
 ```
 
-3. Edit semver.txt
-
+3. Edit & Update Version microservices-demo/semver.txt
 
 4. Create new chart 
 
 ```
-$ mkdir helm
+$ mkdir -p microservices-demo/src/adservice/helm
+$ cd microservices-demo/src/adservice
 $ helm create adservice
 ```
 
-5. Edit adservice/Chart.yaml, Update description
+5. Edit & Update description microservices-demo/adservice/Chart.yaml
 
-6. Edit adservice/values.yaml, Update repository
+6. Edit & Update repository microservices-demo/adservice/values.yaml
 
 7. Copy recipes from sample repository http-https-echo
 
