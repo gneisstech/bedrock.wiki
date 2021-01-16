@@ -74,7 +74,7 @@ cp -r ../../../http-https-echo/ci .
 docker build . -f Dockerfile -t "br-adservice:bedrock" 
 ```
 
-9. 
+9. Bless
 
 ```
 ./ci/recipes/bless_development_artifacts.sh 
