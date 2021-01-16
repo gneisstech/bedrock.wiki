@@ -1,3 +1,11 @@
+## Learning
+
+- [Kubernetes the Hard Way](https://acloudguru.com/course/kubernetes-the-hard-way)
+- [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
+- [Visual Way](https://gumroad.com/aurelievache)
+- Decks
+  * [Networking](https://speakerdeck.com/thockin/)
+
 ## Tools 
 1. CLI
 
@@ -26,11 +34,3 @@
 8. KubeSpy - https://github.com/pulumi/kubespy
 9. Kube-Shell - https://github.com/cloudnativelabs/kube-shell
 10. Kubectl - https://github.com/kubernetes/kubectl
-
-## Learning
-
-- [Kubernetes the Hard Way](https://acloudguru.com/course/kubernetes-the-hard-way)
-- [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
-- [Visual Way](https://gumroad.com/aurelievache)
-- Decks
-  * [Networking](https://speakerdeck.com/thockin/)
