@@ -135,19 +135,7 @@ $ touch semver.txt
 ```
 $ mkdir helm
 $ cd helm
-$ helm create br-<service>
-
-Micro Services:
-1. adservice
-2. cartservice
-3. checkoutservice
-4. currencyservice
-5. emailservice
-- frontend
-- paymentservice
-- productcatalogservice
-- recommendationservice
-- shippingservice
+$ helm create br-<Service>
 ```
 
 | Service                                              | Language      | Description                                                                                                                       |
@@ -165,12 +153,12 @@ Micro Services:
 | [loadgenerator](./src/loadgenerator)                 | Python/Locust | Continuously sends requests imitating realistic user shopping flows to the frontend.                                              |
 
 
-5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-<service>'
+5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-<Service>'
 
 6. Build image
 
 ```
-$ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-<service>:bedrock"
+$ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-<Service>:bedrock"
 ```
 
 7. Copy recipes from sample repository http-https-echo
