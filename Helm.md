@@ -142,16 +142,17 @@ $ helm create br-adservice
 
 6. Edit br-adservice/values.yaml & Update repository
 
-7. Copy recipes from sample repository http-https-echo
-
-```
-$ cp -r ../../../http-https-echo/ci . 
-```
-
-8. Build image
+7. Build image
 
 ```
 $ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-adservice:bedrock"
+```
+
+8. Copy recipes from sample repository http-https-echo
+
+```
+$ cd microservices-demo
+$ cp -r ../../../http-https-echo/ci . 
 ```
 
 9. Bless artifacts
