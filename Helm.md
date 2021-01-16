@@ -115,7 +115,7 @@ Sample helm chart & recipes - **http-https-echo**
 $ git clone https://github.com/gneisstech/http-https-echo.git
 ```
 
-Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus - **microservices-demo** 
+Sample cloud-native application with 10 microservices - **microservices-demo** 
 
 ```
 $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
