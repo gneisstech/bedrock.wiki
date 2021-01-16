@@ -5,6 +5,7 @@ Helm is the package manager for Kubernetes and helps users define, manage, insta
 | Chart.yaml | Information about the chart. |
 | values.yaml | Default configuration for the chart. |
 | templates | Templates that combine with values to generate the Kubernetes manifest files. |
+| --set, --values | additional values provided at deployment time which override values.yaml settings |
 
 The repo for the helm charts may look something like this:
 
