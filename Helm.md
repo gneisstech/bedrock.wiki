@@ -32,58 +32,8 @@ charts/
 See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
 ### Create Chart
-
-1. Clone sample repositories 
-
-**http-https-echo** - Sample helm chart & recipes 
-
 ```
-$ git clone https://github.com/gneisstech/http-https-echo.git
-```
-
-**microservices-demo** - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.
-
-```
-$ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
-$ cd microservices-demo
-```
-
-2. Versions are expected to follow Semantic Versioning (https://semver.org/)
-
-```
-$ touch semver.txt
-```
-
-3. Edit & Update Version semver.txt
-
-4. Create new chart 
-
-```
-$ mkdir -p src/adservice/helm
-$ cd src/adservice
-$ helm create adservice
-```
-
-5. Edit & Update description src/adservice/Chart.yaml
-
-6. Edit & Update repository src/adservice/values.yaml
-
-7. Copy recipes from sample repository http-https-echo
-
-```
-$ cp -r ../../../http-https-echo/ci . 
-```
-
-8. Build image
-
-```
-$ docker build . -f Dockerfile -t "br-adservice:bedrock" 
-```
-
-9. Bless
-
-```
-$ ./src/adservice/ci/recipes/bless_development_artifacts.sh 
+$ helm create
 ```
 
 See helm [create](https://helm.sh/docs/helm/helm_create/) for command documentation.
@@ -154,4 +104,58 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 - JFrog - https://jfrog.com/blog/helm-charts-best-practices/
 - Bitnami - https://docs.bitnami.com/tutorials/series/best-practices-helm/
 
+## Samples
+
+1. Clone sample repositories 
+
+**http-https-echo** - Sample helm chart & recipes 
+
+```
+$ git clone https://github.com/gneisstech/http-https-echo.git
+```
+
+**microservices-demo** - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.
+
+```
+$ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
+$ cd microservices-demo
+```
+
+2. Versions are expected to follow Semantic Versioning (https://semver.org/)
+
+```
+$ touch semver.txt
+```
+
+3. Edit & Update Version semver.txt
+
+4. Create new chart 
+
+```
+$ mkdir -p src/adservice/helm
+$ cd src/adservice
+$ helm create adservice
+```
+
+5. Edit & Update description src/adservice/Chart.yaml
+
+6. Edit & Update repository src/adservice/values.yaml
+
+7. Copy recipes from sample repository http-https-echo
+
+```
+$ cp -r ../../../http-https-echo/ci . 
+```
+
+8. Build image
+
+```
+$ docker build . -f Dockerfile -t "br-adservice:bedrock" 
+```
+
+9. Bless
+
+```
+$ ./src/adservice/ci/recipes/bless_development_artifacts.sh 
+```
 
