@@ -104,7 +104,7 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 - [Cassandra](https://github.com/gneisstech/bedrock/issues/6)
 
-### Sample Charts
+### Build Sample Charts
 
 1. [Install Helm](https://helm.sh/docs/intro/install/)
   
