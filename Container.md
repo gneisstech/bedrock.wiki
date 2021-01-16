@@ -1,4 +1,4 @@
-## Docker Build
+## Build
 
 [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 
