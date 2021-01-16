@@ -133,14 +133,14 @@ $ touch semver.txt
 4. Create new chart 
 
 ```
-$ mkdir -p src/adservice/helm
-$ cd src/adservice
-$ helm create adservice
+$ mkdir helm
+$ cd helm
+$ helm create br-adservice
 ```
 
-5. Edit src/adservice/Chart.yaml & Update description
+5. Edit br-adservice/Chart.yaml & Update description
 
-6. Edit src/adservice/values.yaml & Update repository
+6. Edit br-adservice/values.yaml & Update repository
 
 7. Copy recipes from sample repository http-https-echo
 
@@ -151,12 +151,12 @@ $ cp -r ../../../http-https-echo/ci .
 8. Build image
 
 ```
-$ docker build . -f Dockerfile -t "br-adservice:bedrock" 
+$ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-adservice:bedrock"
 ```
 
 9. Bless artifacts
 
 ```
-$ ./src/adservice/ci/recipes/bless_development_artifacts.sh 
+$ ./ci/recipes/bless_development_artifacts.sh 
 ```
 
