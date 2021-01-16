@@ -126,15 +126,15 @@ $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
 $ cd microservices-demo
 ```
 
-2. Versions are expected to follow Semantic Versioning (https://semver.org/)
+3. Versions are expected to follow Semantic Versioning (https://semver.org/)
 
 ```
 $ touch semver.txt
 ```
 
-3. Edit semver.txt & Update Version
+4. Edit semver.txt & Update Version
 
-4. Create new chart 
+5. Create new chart 
 
 ```
 $ mkdir helm
@@ -157,22 +157,22 @@ $ helm create br-<Service>
 | [loadgenerator](https://github.com/GoogleCloudPlatform/microservices-demo/tree/master/src/loadgenerator)                 | Python/Locust | Continuously sends requests imitating realistic user shopping flows to the frontend.                                              |
 
 
-5. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-\<Service\>'
+6. Edit br-adservice/values.yaml & Update repository to 'brdevregistry.azurecr.io/br-\<Service\>'
 
-6. Build image
+7. Build image
 
 ```
 $ docker build . -f Dockerfile -t "brdevregistry.azurecr.io/br-<Service>:bedrock"
 ```
 
-7. Copy recipes from sample repository http-https-echo
+8. Copy recipes from sample repository http-https-echo
 
 ```
 $ cd microservices-demo
 $ cp -r ../http-https-echo/ci . 
 ```
 
-8. Bless artifacts
+9. Bless artifacts
 
 ```
 $ ./ci/recipes/bless_development_artifacts.sh 
