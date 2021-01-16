@@ -48,13 +48,13 @@ $ git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
 ```
 
 ```
-cd microservices-demo/src/adservice
+$ cd microservices-demo/src/adservice
 ```
 
 2. Versions are expected to follow Semantic Versioning (https://semver.org/)
 
 ```
-touch semver.txt
+$ touch semver.txt
 ```
 
 3. Edit semver.txt
@@ -63,8 +63,8 @@ touch semver.txt
 4. Create new chart 
 
 ```
-mkdir helm
-helm create adservice
+$ mkdir helm
+$ helm create adservice
 ```
 
 5. Edit adservice/Chart.yaml, Update description
@@ -74,19 +74,19 @@ helm create adservice
 7. Copy recipes from sample repository http-https-echo
 
 ```
-cp -r ../../../http-https-echo/ci . 
+$ cp -r ../../../http-https-echo/ci . 
 ```
 
 8. Build image
 
 ```
-docker build . -f Dockerfile -t "br-adservice:bedrock" 
+$ docker build . -f Dockerfile -t "br-adservice:bedrock" 
 ```
 
 9. Bless
 
 ```
-./ci/recipes/bless_development_artifacts.sh 
+$ ./ci/recipes/bless_development_artifacts.sh 
 ```
 
 See helm [create](https://helm.sh/docs/helm/helm_create/) for command documentation.
