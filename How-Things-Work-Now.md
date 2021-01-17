@@ -9,7 +9,7 @@
 |**1.'BR_Development'**|                            |                            |                           |    
 |                  | **Keys**                   |                            | **Values**                | 
 |                  | environment:               |                            |                           |
-|                  |                            | app: <br> name: <br> config: <br> | <br> 'dev' <br> './configuration/environments/br_k8s_dev.yaml'                                                           |
+|                  |                            | app: <br> name: <br> config: <br> | <br> 'dev' <br> 'br_k8s_dev.yaml'                                                           |
 |                  | iaas:                      |                            |                           |
 |                  |                            | provider:                  | azure:                     |
 |                  | paas:                      |                            |                           |
@@ -20,7 +20,7 @@
 |**2.'BR_CI'**     |                            |                            |                           |
 |                  | **Keys**                   |                            | **Values**                | 
 |                  | environment:               |                            |                           |
-|                  |                            | app: <br> name: <br> config: <br> | <br> 'ci' <br> './configuration/environments/br_k8s_ci.yaml'                                                           |
+|                  |                            | app: <br> name: <br> config: <br> | <br> 'ci' <br> 'br_k8s_ci.yaml'                                                           |
 |                  | iaas:                      |                            |                           |
 |                  |                            | provider:                  | azure                     |
 |                  | paas:                       |                            |                           |
@@ -66,7 +66,7 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 1. Creates & Populates Configuration File **./.new_config** Per Input Deployment name **BR_Development | BR_CI**
 2. Sets Environment Variables TARGET_CONFIG=**./.new_config** AZ_TRACE=az
 3. Invokes Layers:
-- Deploy IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
+- Deploy Azure IaaS - https://github.com/gneisstech/bedrock/blob/main/iaas/recipes/deploy_iaas.sh
   * Deploy **Resource Groups**
   * Deploy **Networking**
     * Deploy **public_ips**
@@ -74,7 +74,7 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
     * Deploy **dns_a_records**
     * Deploy **vnets**
 
-- Deploy PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
+- Deploy Azure PaaS - https://github.com/gneisstech/bedrock/blob/main/paas/recipes/deploy_paas.sh
   * Deploy **KeyVaults**
   * Deploy **Service Principals**
   * Deploy **Container Registries**
