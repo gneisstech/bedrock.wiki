@@ -25,7 +25,7 @@
 |                  |                            | provider:                  | azure                     |
 |                  | paas:                       |                            |                           |
 |                  | k8s:                       |                            |                           |
-|                  |                            | namespace: <br> context: <br>                          |
+|                  |                            | namespace: <br> context: <br> pv_secret_namespace: <br>                         |
 |                  | helm:                      |                            |                           |
 |                  |                            | migration_timeout: <br> umbrella: <br> storage: <br>   |
 |**3.'BR_QA'**     |                            |                            |                           |
