@@ -1,6 +1,8 @@
-1. **Sample Bedrock Demo**
+1. **Default application**
 
-TODO
+[docker-http-https-echo](https://github.com/mendhak/docker-http-https-echo) is a Docker image that can echo various HTTP request properties back to client
+
+https://br-dev.bedrock.gneiss-tech.net/br-echo 
 
 2. **Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.**
 
