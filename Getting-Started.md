@@ -37,19 +37,19 @@ $ cd bedrock
 ## 3. Configuration
 **1. Name your application**
 
-1. configuration/deployments/br_deployments.yaml
+1. Edit configuration/deployments/br_deployments.yaml
 
 \- app: ``'br'``
 \+ app: ``'<My App>'``
 
-2. configuration/environments/br_k8s_dev.yaml 
+2. Edit configuration/environments/br_k8s_dev.yaml 
 
 \- app: ``'br'`` 
 \+ app: ``'<My App>'`` -> Use the same name as above  
 
 **2. Change Subscription identifier**
 
-configuration/environments/br_k8s_dev.yaml 
+Edit configuration/environments/br_k8s_dev.yaml 
 
 \- default_azure_subscription: &defaultAzureSubscription ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
 
