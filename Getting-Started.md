@@ -49,6 +49,8 @@ $ cd bedrock
 
 **2. Change Subscription identifier**
 
+configuration/environments/br_k8s_dev.yaml 
+
 \- default_azure_subscription: &defaultAzureSubscription ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
 
 \- tls_cert_subscription: &subscription_tls ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
