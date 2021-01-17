@@ -6,6 +6,7 @@
 - Internals
   * https://blog.heptio.com/core-kubernetes-jazz-improv-over-orchestration-a7903ea92ca
   * https://www.mgasch.com/2021/01/listwatch-prologue/
+  * https://www.mgasch.com/2018/08/k8sevents/
   * [Networking](https://speakerdeck.com/thockin/)
 
 ## Tools 
