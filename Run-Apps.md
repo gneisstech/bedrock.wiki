@@ -1,6 +1,6 @@
 1. **Default application**
 
-[docker-http-https-echo](https://github.com/mendhak/docker-http-https-echo) is a Docker image that can echo various HTTP request properties back to client
+[docker-http-https-echo](https://github.com/mendhak/docker-http-https-echo) is a Docker image that echoes request data as JSON
 
 https://br-dev.bedrock.gneiss-tech.net/br-echo 
 
