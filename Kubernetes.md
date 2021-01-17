@@ -36,7 +36,10 @@
 ## Deep Dive
   * https://github.com/shubheksha/kubernetes-internals 
   * https://www.usenix.org/conference/lisa19/presentation/petazzoni-talk
+  * https://speakerdeck.com/thockin/
+
+## Articles
   * https://blog.heptio.com/core-kubernetes-jazz-improv-over-orchestration-a7903ea92ca
   * https://www.mgasch.com/2021/01/listwatch-prologue/
   * https://www.mgasch.com/2018/08/k8sevents/
-  * [Networking](https://speakerdeck.com/thockin/)
+  
