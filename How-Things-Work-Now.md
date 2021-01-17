@@ -11,10 +11,10 @@
 |                  | environment:               |                            |                           |
 |                  |                            | app: <br> name: <br> config: <br> | <br> 'dev' <br> './configuration/environments/br_k8s_dev.yaml'                                                           |
 |                  | iaas:                      |                            |                           |
-|                  |                            | provider:                  | azure                     |
+|                  |                            | provider:                  | azure:                     |
 |                  | paas:                      |                            |                           |
 |                  | k8s:                       |                            |                           |
-|                  |                            | namespace: <br> context: <br>                          |
+|                  |                            | namespace: <br> context: <br> pv_secret_namespace: <br>                         |
 |                  | helm:                      |                            |                           |
 |                  |                            | migration_timeout: <br> umbrella: <br> storage: <br>   |
 |**2.'BR_CI'**     |                            |                            |                           |
