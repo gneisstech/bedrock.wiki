@@ -1,8 +1,8 @@
 1. **Default application**
 
-[docker-http-https-echo](https://github.com/mendhak/docker-http-https-echo) is a Docker image that echoes request data as JSON
+* Repo - [docker-http-https-echo](https://github.com/mendhak/docker-http-https-echo) is a Docker image that echoes request data as JSON
 
-https://br-dev.bedrock.gneiss-tech.net/br-echo 
+* Access - https://br-dev.bedrock.gneiss-tech.net/br-echo 
 
 2. **Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.**
 
