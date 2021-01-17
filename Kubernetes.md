@@ -3,6 +3,8 @@
 - [Kubernetes the Hard Way](https://acloudguru.com/course/kubernetes-the-hard-way)
 - [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
 - [Visual Way](https://gumroad.com/aurelievache)
+- [Concepts](https://kubernetes.io/docs/concepts/)
+- [Docs](https://kubernetes.io/docs/home/)
 
 ## Tools 
 1. CLI
@@ -34,7 +36,6 @@
 10. Kubectl - https://github.com/kubernetes/kubectl
 
 ## Deep Dive
-  * https://kubernetes.io/docs/concepts/
   * https://github.com/shubheksha/kubernetes-internals 
   * https://www.usenix.org/conference/lisa19/presentation/petazzoni-talk
   * https://speakerdeck.com/thockin/
