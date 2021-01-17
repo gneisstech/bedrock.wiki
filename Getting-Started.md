@@ -65,6 +65,8 @@ Edit configuration/environments/br_k8s_dev.yaml
 
 **3. Change Tenant identifier**
 
+Edit configuration/environments/br_k8s_dev.yaml 
+
 \- tenant: &brDefaultTenant ``'caadbe96-024e-4f67-82ec-fb28ff53d16d'``  # sponsored by Acuity Brands, Inc. 
 
 \+ tenant: &brDefaultTenant ``'<My TenantId>'``  # tenant id  
