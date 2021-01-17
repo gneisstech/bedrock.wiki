@@ -3,11 +3,6 @@
 - [Kubernetes the Hard Way](https://acloudguru.com/course/kubernetes-the-hard-way)
 - [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
 - [Visual Way](https://gumroad.com/aurelievache)
-- Internals
-  * https://blog.heptio.com/core-kubernetes-jazz-improv-over-orchestration-a7903ea92ca
-  * https://www.mgasch.com/2021/01/listwatch-prologue/
-  * https://www.mgasch.com/2018/08/k8sevents/
-  * [Networking](https://speakerdeck.com/thockin/)
 
 ## Tools 
 1. CLI
@@ -37,3 +32,11 @@
 8. KubeSpy - https://github.com/pulumi/kubespy
 9. Kube-Shell - https://github.com/cloudnativelabs/kube-shell
 10. Kubectl - https://github.com/kubernetes/kubectl
+
+## Deep Dive
+  * https://github.com/shubheksha/kubernetes-internals 
+  * https://www.usenix.org/conference/lisa19/presentation/petazzoni-talk
+  * https://blog.heptio.com/core-kubernetes-jazz-improv-over-orchestration-a7903ea92ca
+  * https://www.mgasch.com/2021/01/listwatch-prologue/
+  * https://www.mgasch.com/2018/08/k8sevents/
+  * [Networking](https://speakerdeck.com/thockin/)
