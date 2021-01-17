@@ -34,6 +34,7 @@
 10. Kubectl - https://github.com/kubernetes/kubectl
 
 ## Deep Dive
+  * https://kubernetes.io/docs/concepts/
   * https://github.com/shubheksha/kubernetes-internals 
   * https://www.usenix.org/conference/lisa19/presentation/petazzoni-talk
   * https://speakerdeck.com/thockin/
