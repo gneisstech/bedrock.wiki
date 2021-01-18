@@ -35,19 +35,8 @@ $ cd bedrock
 ```
  
 ## 3. Configuration
-**1. Name your application**
-
-1. Edit configuration/deployments/br_deployments.yaml
-
-\- app: ``'br'``
-\+ app: ``'<My App>'``
-
-2. Edit configuration/environments/br_k8s_dev.yaml 
-
-\- app: ``'br'`` 
-\+ app: ``'<My App>'`` -> Use the same name as above  
-
-**2. Change Subscription identifier**
+ 
+**1. Change Subscription identifier**
 
 Edit configuration/environments/br_k8s_dev.yaml 
 
@@ -63,7 +52,7 @@ Edit configuration/environments/br_k8s_dev.yaml
 
 \+ dns_subscription: &subscription_dns ``'<My SubscriptionId>'``  # subscription id 
 
-**3. Change Tenant identifier**
+**2. Change Tenant identifier**
 
 Edit configuration/environments/br_k8s_dev.yaml 
 
