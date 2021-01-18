@@ -125,6 +125,19 @@ cd $HOME/hello-world/helm
 helm create br-hello-world
 ```
 
+Edit br-hello-world/Chart.yaml
+
+```
+version: 0.1.0-dev.private
+appVersion: 'r0.1.0-dev.private'
+```
+
+Edit br-hello-world/values.yaml
+
+```
+repository: 'brdevregistry.azurecr.io/br-hello-world:bedrock'
+```
+
 ```
 docker pull gcr.io/google-samples/node-hello:1.0 
 ```
