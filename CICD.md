@@ -9,7 +9,7 @@
   * [GCP](https://github.com/GoogleCloudPlatform/buildpacks)
   * [Comparing containerization methods: Buildpacks, Jib, and Dockerfile](https://cloud.google.com/blog/topics/developers-practitioners/comparing-containerization-methods-buildpacks-jib-and-dockerfile)
 
-## Pipelines
+### Pipelines
 
 1. [Azure Pipelines](https://aka.ms/yaml):
   * Bedrock - https://github.com/gneisstech/bedrock/tree/bedrock-main/ci/pipelines/azure 
