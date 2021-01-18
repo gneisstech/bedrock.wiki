@@ -188,6 +188,10 @@ kubectl --namespace hello-world port-forward <POD> 8080:80
 ```
 
 ```
+http://127.0.0.1:8080 
+```
+
+```
 helm del --namespace hello-world br-hello-world 
 ```
 
