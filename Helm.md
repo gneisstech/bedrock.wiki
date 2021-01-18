@@ -146,6 +146,12 @@ docker push brdevregistry.azurecr.io/br-hello-world:r0.1.0-dev.private
 helm package br-hello-world 
 ```
 
+check & delete all versions of the previous chart if any 
+``` 
+az acr helm list -n brdevregistry -o table   
+az acr helm delete -n brdevregistry br-hello-world 
+```
+
 ```
 az acr helm push -n brdevregistry.azurecr.io br-hello-world-0.1.0-dev.private.tgz
 ```
