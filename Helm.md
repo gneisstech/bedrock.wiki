@@ -127,7 +127,7 @@ appVersion: 'r0.1.0-dev.private'
 Edit br-hello-world/values.yaml
 
 ```
-repository: 'brdevregistry.azurecr.io/br-hello-world:bedrock'
+repository: 'brdevregistry.azurecr.io/br-hello-world'
 ```
 
 ```
@@ -136,6 +136,10 @@ docker pull gcr.io/google-samples/node-hello:1.0
 
 ```
 docker tag gcr.io/google-samples/node-hello:1.0 brdevregistry.azurecr.io/br-hello-world:r0.1.0-dev.private
+```
+
+```
+az acr login -n brdevregistry
 ```
 
 ```
