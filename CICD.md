@@ -1,4 +1,4 @@
-- Build & Deploy
+## Build & Deploy
 
 - [Azure Pipelines](https://aka.ms/yaml):
   * Bedrock - https://github.com/gneisstech/bedrock/tree/bedrock-main/ci/pipelines/azure 
