@@ -9,7 +9,7 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 4. brew install azure-cli 
 5. [Install Helm](https://helm.sh/docs/intro/install/)
 
-## Applications
+## Deploy Sample Applications
 
 1. **Default application**
 
