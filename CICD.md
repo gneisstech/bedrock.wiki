@@ -2,6 +2,8 @@
   * Bedrock - https://github.com/gneisstech/bedrock/tree/bedrock-main/ci/pipelines/azure 
   * Service - https://github.com/gneisstech/http-https-echo/tree/master-bedrock/ci/pipelines/azure
 
+- [GitHub Pipelines](https://github.com/gneisstech/bedrock/issues/2)
+
 - Containers
   * [Dockerfile](https://docs.docker.com/engine/reference/builder/)
   * [Buildpacks](https://buildpacks.io/)
