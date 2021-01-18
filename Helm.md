@@ -104,9 +104,22 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 ## Build Sample Charts
 
+## Install Dependencies
+
+- macOS: 
+
+1. brew install jq
+2. brew install yq (version 3.x) 
+workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27  
+3. brew install kubectl 
+4. brew install azure-cli 
+5. [Install Helm](https://helm.sh/docs/intro/install/)
+
 ### Hello World
 
-1. [Install Helm](https://helm.sh/docs/intro/install/)
+```
+az login
+```
 
 ```
 mkdir -p $HOME/hello-world/helm
