@@ -157,11 +157,15 @@ az acr helm push -n brdevregistry.azurecr.io br-hello-world-0.1.0-dev.private.tg
 ```
 
 ```
-az acr helm repo add -n brdevregistry 
+az acr helm repo add -n brdevregistry
 ```
 
 ```
 helm repo add brdevregistry https://brdevregistry.azurecr.io/helm/v1/repo
+```
+
+```
+helm repo update
 ```
 
 ```
