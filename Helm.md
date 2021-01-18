@@ -158,7 +158,21 @@ helm package br-hello-world
 az acr helm push -n brdevregistry.azurecr.io br-hello-world-0.1.0-dev.private.tgz
 ```
 
+```
+az acr helm repo add -n brdevregistry 
+```
 
+```
+helm repo add brdevregistry https://brdevregistry.azurecr.io/helm/v1/repo
+```
+
+```
+kubectl create namespace hello-world
+```
+
+```
+helm install --namespace hello-world br-hello-world brdevregistry/br-hello-world --devel
+```
 
 ### microservices-demo
 
