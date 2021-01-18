@@ -1,3 +1,14 @@
+## Install Dependencies
+
+- macOS: 
+
+1. brew install jq
+2. brew install yq (version 3.x) 
+workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27  
+3. brew install kubectl 
+4. brew install azure-cli 
+5. [Install Helm](https://helm.sh/docs/intro/install/)
+
 ## Applications
 
 1. **Default application**
@@ -14,6 +25,22 @@
 git clone https://github.com/GoogleCloudPlatform/microservices-demo.git  
 cd microservices-demo 
 ```
+
+* Login to your cloud & set subscription
+
+```
+az login
+az account set --subscription <My Subscription>
+az account list -o table
+```
+
+* Kubernetes
+
+```
+az resource list -o table
+az aks get-credentials --subscription <My Subscription> --resource-group <Kubernetes Resource Group> --name <Cluster> --overwrite-existing 
+```
+
 * Deploy the sample app to the cluster 
 
 ```
@@ -45,17 +72,6 @@ kubectl delete -f ./release/kubernetes-manifests.yaml
 ```
 
 ## Build Sample Charts
-
-### Install Dependencies
-
-- macOS: 
-
-1. brew install jq
-2. brew install yq (version 3.x) 
-workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27  
-3. brew install kubectl 
-4. brew install azure-cli 
-5. [Install Helm](https://helm.sh/docs/intro/install/)
 
 ### 1. Hello World
 
