@@ -11,13 +11,7 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 
 ## Deploy Sample Applications
 
-1. **Default application**
-
-* Repo - [docker-http-https-echo](https://github.com/mendhak/docker-http-https-echo) is a Docker image that echoes request data as JSON
-
-* Access - https://br-dev.bedrock.gneiss-tech.net/br-echo 
-
-2. **Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.**
+**Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.**
 
 * Clone sample repository
 
