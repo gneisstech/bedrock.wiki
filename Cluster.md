@@ -71,7 +71,7 @@ Linux/Mac (Bash):
 $ ./recipes/deploy_environment_cluster.sh BR_Development 
 ```
 
-Access default [application https://github.com/mendhak/docker-http-https-echo is a Docker image that echoes request data as JSON](https://br-dev.bedrock.gneiss-tech.net/br-echo)
+Access default [application]((https://br-dev.bedrock.gneiss-tech.net/br-echo) [docker-http-https-echo is a Docker image that echoes request data as JSON](https://github.com/mendhak/docker-http-https-echo)
 
 ## 5. Update Cluster
 
