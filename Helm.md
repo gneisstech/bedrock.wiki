@@ -176,6 +176,10 @@ kubectl create namespace hello-world
 helm install --namespace hello-world br-hello-world brdevregistry/br-hello-world --devel
 ```
 
+```
+helm del --namespace hello-world br-hello-world 
+```
+
 ### microservices-demo
 
 1. [Install Helm](https://helm.sh/docs/intro/install/)
