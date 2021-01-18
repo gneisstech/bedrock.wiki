@@ -4,7 +4,7 @@
 
 - [GitHub Pipelines](https://github.com/gneisstech/bedrock/issues/2)
 
-- Containers
+- Build & Deploy Applications
   * [Dockerfile](https://docs.docker.com/engine/reference/builder/)
   * [Buildpacks](https://buildpacks.io/)
     - [Azure](https://docs.microsoft.com/en-us/cli/azure/acr/pack?view=azure-cli-latest)
