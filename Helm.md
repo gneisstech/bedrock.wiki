@@ -162,7 +162,6 @@ az acr helm push -n brdevregistry.azurecr.io br-hello-world-0.1.0-dev.private.tg
 
 ```
 helm repo remove brdevregistry
-az acr helm repo add -n brdevregistry 
 az acr helm repo add -n brdevregistry
 ```
 
