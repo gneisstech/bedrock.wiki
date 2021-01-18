@@ -102,7 +102,7 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 - [Cassandra](https://github.com/gneisstech/bedrock/issues/6)
 
-### Containers
+## Containers
 
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 2. [Buildpacks](https://buildpacks.io/)
@@ -110,10 +110,47 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 - [GCP](https://github.com/GoogleCloudPlatform/buildpacks)
 3. [Comparing containerization methods: Buildpacks, Jib, and Dockerfile](https://cloud.google.com/blog/topics/developers-practitioners/comparing-containerization-methods-buildpacks-jib-and-dockerfile)
 
-### Build Sample Charts
+## Build Sample Charts
+
+### Hello World
 
 1. [Install Helm](https://helm.sh/docs/intro/install/)
-  
+
+```
+mkdir -p $HOME/hello-world/helm
+cd $HOME/hello-world/helm
+```
+
+```
+helm create br-hello-world
+```
+
+```
+docker pull gcr.io/google-samples/node-hello:1.0 
+```
+
+```
+docker tag gcr.io/google-samples/node-hello:1.0 brdevregistry.azurecr.io/br-hello-world:r0.1.0-dev.private
+```
+
+```
+docker push brdevregistry.azurecr.io/br-hello-world:r0.1.0-dev.private
+```
+
+```
+helm package br-hello-world 
+```
+
+```
+az acr helm push -n brdevregistry.azurecr.io br-hello-world-0.1.0-dev.private.tgz
+```
+
+
+
+### microservices-demo
+
+1. [Install Helm](https://helm.sh/docs/intro/install/)
+
 2. Clone sample repositories 
 
 Sample helm chart & recipes - **http-https-echo**
