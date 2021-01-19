@@ -1,11 +1,12 @@
-Helm is the package manager for Kubernetes and helps users define, manage, install, upgrade, and rollback even the most complex Kubernetes application. Helm uses a package format called [Charts](https://helm.sh/docs/topics/charts/) to describe a set of Kubernetes resources. The Helm Chart contains the resources described in the following table. Refer to the guide on [Using Helm](https://helm.sh/docs/intro/using_helm/) for an explanation of useful Helm concepts.
-
+Helm is the package manager for Kubernetes and helps users define, manage, install, upgrade, and rollback even the most complex Kubernetes application. Helm uses a package format called [Charts](https://helm.sh/docs/topics/charts/) to describe a set of Kubernetes resources. The Helm Chart contains the resources described in the following table.
 | Resource | Description |
 |----------|-------------|
 | Chart.yaml | Information about the chart. |
 | values.yaml | Default configuration for the chart. |
 | templates | Templates that combine with values to generate the Kubernetes manifest files. |
 | --set, --values | additional values provided at deployment time which override values.yaml settings |
+
+Refer to the guide on [Using Helm](https://helm.sh/docs/intro/using_helm/) for an explanation of useful Helm concepts.
 
 The repo for the helm charts may look something like this:
 
