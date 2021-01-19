@@ -14,8 +14,6 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 2. <> 
 3. <> 
 4. <> 
-5. <> 
-6. <> 
 
 - Windows: 
 
@@ -23,8 +21,6 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 2. <> 
 3. <> 
 4. <> 
-5. <> 
-6. <> 
 
 ## 2. Clone Repository
 
@@ -196,6 +192,7 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 - [Kubernetes the Hard Way](https://acloudguru.com/course/kubernetes-the-hard-way)
 - [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
 - [Visual Way](https://gumroad.com/aurelievache)
+- [Getting started](https://kubernetes.io/docs/setup/)
 
 ### Tools 
 1. CLI
