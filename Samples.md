@@ -139,11 +139,7 @@ helm repo update
 ```
 
 ```
-kubectl create namespace hello-world
-```
-
-```
-helm install --namespace hello-world br-hello-world brdevregistry/br-hello-world --devel
+helm install br-hello-world brdevregistry/br-hello-world --devel --namespace hello-world --create-namespace
 ```
 
 ```
