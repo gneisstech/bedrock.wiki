@@ -65,7 +65,7 @@ EXTERNAL-IP
 kubectl delete -f ./release/kubernetes-manifests.yaml 
 ```
 
-## Build Sample Charts
+## Build & Deploy Sample Charts
 
 ### 1. Hello World
 
