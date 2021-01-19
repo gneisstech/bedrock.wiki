@@ -148,6 +148,8 @@ $ ./recipes/purge_environment_cluster.sh BR_Development
 
 ## Recipes
 
+"Best practices should be operationalized as much as possible."
+
 Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environment_cluster.sh \<Deployment name\> 
 
 1. Creates & Populates Configuration File **./.new_config** Per Input Deployment name **BR_Development | BR_CI**
