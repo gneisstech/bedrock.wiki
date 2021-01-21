@@ -11,7 +11,7 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 
 ## Deploy Sample Applications
 
-**Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC and OpenCensus.**
+### 1. Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC
 
 * Clone sample repository
 
