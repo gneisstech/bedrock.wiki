@@ -52,7 +52,7 @@ kubectl get pods
 * Access the web frontend in a browser using the frontend’s EXTERNAL_IP, http://\<ip\> 
 
 ```
-kubectl get service frontend-external | awk '{print $4}' 
+kubectl get service frontend-external --namespace demos | awk '{print $4}' 
 ```
 
 EXTERNAL-IP 
