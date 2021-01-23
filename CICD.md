@@ -12,7 +12,7 @@
 
 2. [GitHub Pipelines](https://github.com/gneisstech/bedrock/issues/2)
 
-## Hub
+## Hub for common tasks 
 
 https://hub.tekton.dev/
 
