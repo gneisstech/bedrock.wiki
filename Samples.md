@@ -65,6 +65,31 @@ EXTERNAL-IP
 kubectl delete -f ./release/kubernetes-manifests.yaml 
 ```
 
+### 2. Backstage is an open platform for building developer portals
+
+```
+git clone https://github.com/backstage/backstage.git
+cd contrib/chart/backstage
+
+Edit backstage-mydomain.yaml 
+appConfig:
+  app:
+    baseUrl: https://backstage.bedrock.gneiss-tech.net
+    title: Backstage
+  backend:
+    baseUrl: https://backstage.bedrock.gneiss-tech.net
+    cors:
+      origin: https://backstage.bedrock.gneiss-tech.net
+  lighthouse:
+    baseUrl: https://backstage.bedrock.gneiss-tech.net/lighthouse-api
+  techdocs:
+    storageUrl: https://backstage.bedrock.gneiss-tech.net/api/techdocs/static/docs
+    requestUrl: https://backstage.bedrock.gneiss-tech.net/api/techdocs
+
+helm dependency update
+helm install -f backstage-mydomain.yaml --namespace demos --create-namespace backstage .
+```
+
 ## Build & Deploy Sample Charts
 
 ### 1. Hello World
