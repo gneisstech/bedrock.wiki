@@ -12,8 +12,8 @@
 
 2. [GitHub Pipelines](https://github.com/gneisstech/bedrock/issues/2)
 
-## Hub for common tasks 
+## An Hub for common tasks 
 
-https://hub.tekton.dev/
+1. https://hub.tekton.dev/
 
 
