@@ -11,7 +11,7 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 
 ## Deploy Sample Applications
 
-### 1. Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC
+### 1. **Online Boutique** - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC
 
 * Clone sample repository
 
@@ -65,7 +65,7 @@ EXTERNAL-IP
 kubectl delete -f ./release/kubernetes-manifests.yaml 
 ```
 
-### 2. Backstage is an open platform for building developer portals
+### 2. **Backstage** - Backstage is an open platform for building developer portals
 
 ```
 git clone https://github.com/backstage/backstage.git
