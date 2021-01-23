@@ -62,7 +62,7 @@ EXTERNAL-IP
 * Undeploy the sample app
 
 ```
-kubectl delete -f ./release/kubernetes-manifests.yaml 
+kubectl delete -f ./release/kubernetes-manifests.yaml --namespace demos
 ```
 
 ### 2. Backstage - Backstage is an open platform for building developer portals
