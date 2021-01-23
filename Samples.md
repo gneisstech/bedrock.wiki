@@ -38,7 +38,7 @@ az aks get-credentials --subscription <My Subscription> --resource-group <Kubern
 * Deploy the sample app to the cluster 
 
 ```
-kubectl apply -f ./release/kubernetes-manifests.yaml 
+kubectl apply -f ./release/kubernetes-manifests.yaml --namespace demos 
 ```
 
 TODO, HELM: https://github.com/GoogleCloudPlatform/microservices-demo/issues/447
