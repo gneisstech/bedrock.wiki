@@ -11,7 +11,7 @@
   * Service - https://github.com/gneisstech/http-https-echo/tree/master-bedrock/ci/pipelines/azure
 
 2. [GitHub Pipelines](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)
-  * https://github.com/gneisstech/bedrock/issues/2)
+  * https://github.com/gneisstech/bedrock/issues/2
 
 
 
