@@ -74,17 +74,17 @@ cd contrib/chart/backstage
 Edit backstage-mydomain.yaml 
 appConfig:
   app:
-    baseUrl: https://backstage.bedrock.gneiss-tech.net
+    baseUrl: https://backstage.mydomain.com
     title: Backstage
   backend:
-    baseUrl: https://backstage.bedrock.gneiss-tech.net
+    baseUrl: https://backstage.mydomain.com
     cors:
-      origin: https://backstage.bedrock.gneiss-tech.net
+      origin: https://backstage.mydomain.com
   lighthouse:
-    baseUrl: https://backstage.bedrock.gneiss-tech.net/lighthouse-api
+    baseUrl: https://backstage.mydomain.com/lighthouse-api
   techdocs:
-    storageUrl: https://backstage.bedrock.gneiss-tech.net/api/techdocs/static/docs
-    requestUrl: https://backstage.bedrock.gneiss-tech.net/api/techdocs
+    storageUrl: https://backstage.mydomain.com/api/techdocs/static/docs
+    requestUrl: https://backstage.mydomain.com/api/techdocs
 
 helm dependency update
 helm install -f backstage-mydomain.yaml --namespace demos --create-namespace backstage .
