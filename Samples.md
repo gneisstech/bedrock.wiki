@@ -70,8 +70,11 @@ kubectl delete -f ./release/kubernetes-manifests.yaml --namespace demos
 ```
 git clone https://github.com/backstage/backstage.git
 cd contrib/chart/backstage
+```
 
 Edit backstage-mydomain.yaml 
+
+```
 appConfig:
   app:
     baseUrl: https://backstage.mydomain.com
@@ -85,7 +88,9 @@ appConfig:
   techdocs:
     storageUrl: https://backstage.mydomain.com/api/techdocs/static/docs
     requestUrl: https://backstage.mydomain.com/api/techdocs
+```
 
+```
 helm dependency update
 helm install -f backstage-mydomain.yaml --namespace demos --create-namespace backstage .
 ```
