@@ -36,9 +36,14 @@ az login
 az account show
 ```
 
-**1. Change Subscription identifier**
-
 Edit configuration/environments/br_k8s_dev.yaml 
+
+**1. Change App Name**
+
+-  app: 'br'
++  app: '<My App>'
+
+**2. Change Subscription identifier**
 
 \- default_azure_subscription: &defaultAzureSubscription ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
 
@@ -52,13 +57,17 @@ Edit configuration/environments/br_k8s_dev.yaml
 
 \+ dns_subscription: &subscription_dns ``'<My SubscriptionId>'``  # subscription id 
 
-**2. Change Tenant identifier**
-
-Edit configuration/environments/br_k8s_dev.yaml 
+**3. Change Tenant identifier**
 
 \- tenant: &brDefaultTenant ``'caadbe96-024e-4f67-82ec-fb28ff53d16d'``  # sponsored by Acuity Brands, Inc. 
 
 \+ tenant: &brDefaultTenant ``'<My TenantId>'``  # tenant id  
+
+**4. Change Application identifier**
+
+\- bedrock_application_id: &bedrockApplicationID '24b765b5-8108-4374-8141-1a65c0fc42ab'  # Acuity Brands, Inc. sponsored demo application
+
+\+ bedrock_application_id: &bedrockApplicationID '<My ApplicationId>'  # My application
 
 ## 4. Create New Cluster
 
