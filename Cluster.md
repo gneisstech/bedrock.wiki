@@ -41,7 +41,7 @@ Edit configuration/environments/br_k8s_dev.yaml
 **1. Change App Name**
 
 -  app: 'br'
-+  app: '<My App>'
++  app: ``'<My App>'``
 
 **2. Change Subscription identifier**
 
@@ -67,7 +67,7 @@ Edit configuration/environments/br_k8s_dev.yaml
 
 \- bedrock_application_id: &bedrockApplicationID '24b765b5-8108-4374-8141-1a65c0fc42ab'  # Acuity Brands, Inc. sponsored demo application
 
-\+ bedrock_application_id: &bedrockApplicationID '<My ApplicationId>'  # My application
+\+ bedrock_application_id: &bedrockApplicationID ``'<My ApplicationId>'``  # My application
 
 ## 4. Create New Cluster
 
