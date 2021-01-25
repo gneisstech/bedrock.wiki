@@ -8,19 +8,7 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 3. brew install kubectl 
 4. brew install azure-cli 
 
-- Linux: 
-
-1. <> 
-2. <> 
-3. <> 
-4. <> 
-
-- Windows: 
-
-1. <> 
-2. <> 
-3. <> 
-4. <> 
+- TODO: Container
 
 ## 2. Clone Repository
 
