@@ -40,8 +40,9 @@ Edit configuration/environments/br_k8s_dev.yaml
 
 **1. Change App Name**
 
--  app: 'br'
-+  app: ``'<My App>'``
+\-  app: 'br'
+
+\+  app: ``'<My App>'``
 
 **2. Change Subscription identifier**
 
