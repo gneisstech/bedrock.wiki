@@ -78,14 +78,22 @@ $ ./recipes/deploy_environment_cluster.sh BR_Development
 
 Access default application [docker-http-https-echo](https://br-dev.bedrock.gneiss-tech.net/br-echo), a Docker image that echoes request data as JSON
 
-## 5. Update Cluster
+## 5. Deployment
+
+Linux/Mac (Bash):
+```
+az acr login -n <Registry Name> 
+./recipes/deployment_helm_update.sh BR_Development
+```
+
+## 6. Update Cluster
 
 Linux/Mac (Bash):
 ```
 $ ./recipes/deploy_environment_cluster.sh BR_Development 
 ```
 
-## 6. Delete Cluster
+## 7. Delete Cluster
 
 Linux/Mac (Bash):
 ```
