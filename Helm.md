@@ -75,7 +75,7 @@ $ helm upgrade --install
 
 See helm [upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documentation.
 
-## Registry
+# Registry
 
 With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
 
@@ -84,7 +84,7 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 - GitHub has added beta support for storing and managing public and private Helm Charts in the GitHub Container Registry to their roadmap for [Q2 2021](https://github.com/github/roadmap/projects/1).
 
 
-## Bedrock Charts
+# Bedrock Charts
 - [umbrella](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/br-deployment-umbrella)
 
 - [datadog](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/datadog)
