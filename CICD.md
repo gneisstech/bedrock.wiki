@@ -1,10 +1,10 @@
-## Build & Deploy
+# Build & Deploy
 
-### Containers
+## Containers
 
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 
-### Pipelines
+## Pipelines
 
 1. [Azure Pipelines](https://aka.ms/yaml):
   * Bedrock - https://github.com/gneisstech/bedrock/tree/bedrock-main/ci/pipelines/azure 
