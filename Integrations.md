@@ -1,8 +1,8 @@
-## Auth
+# Auth
 
-## Security
+# Security
 
-## Developer
+# Developer
 
 https://github.com/gneisstech/bedrock/issues/32 
 
