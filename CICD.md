@@ -11,7 +11,7 @@
   * Service - https://github.com/gneisstech/http-https-echo/blob/master-bedrock/ci/pipelines/azure/bless_development_artifiacts.yml
 
 2. [GitHub Pipelines](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)
-  * https://github.com/gneisstech/bedrock/issues/2
+  * Bedrock - https://github.com/gneisstech/bedrock/issues/2
 
 
 
