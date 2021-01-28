@@ -5,6 +5,8 @@
 - [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
 - [Visual Way](https://gumroad.com/aurelievache)
 - [Getting started](https://kubernetes.io/docs/setup/)
+- [learnk8s](https://learnk8s.io)
+  * https://learnk8s.io/troubleshooting-deployments 
 
 ## Tools 
 1. CLI
