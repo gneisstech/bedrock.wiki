@@ -4,9 +4,9 @@
 - [Kubernetes the Hard Way](https://acloudguru.com/course/kubernetes-the-hard-way)
 - [K8s In 30 mins](https://github.com/r0hi7/k8s-In-30Mins)
 - [Visual Way](https://gumroad.com/aurelievache)
-- [Getting started](https://kubernetes.io/docs/setup/)
 - [learnk8s](https://learnk8s.io)
   * https://learnk8s.io/troubleshooting-deployments 
+- [Getting started](https://kubernetes.io/docs/setup/)
 
 ## Tools 
 1. CLI
