@@ -1,6 +1,4 @@
-# Open Software Design
-
-Inspired By https://upmo.com/dev/
+Open Software Design - Inspired By https://upmo.com/dev/
 
 ## Radar
 
