@@ -12,6 +12,7 @@
 
 2. [GitHub Pipelines](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)
   * Bedrock - https://github.com/gneisstech/bedrock/issues/2
+  * Actions - https://docs.github.com/en/actions/learn-github-actions/migrating-from-azure-pipelines-to-github-actions
 
 
 
