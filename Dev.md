@@ -2,7 +2,7 @@
 
 Inspired By https://upmo.com/dev/
 
-## Technology Radar
+## Radar
 
 https://github.com/zalando/tech-radar
 
