@@ -54,7 +54,7 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 ## Operations
 
-- [Post-mortems](https://github.com/danluu/post-mortems)
+- [Public Post-mortems](https://github.com/danluu/post-mortems)
 
 - [Template](https://sre.google/sre-book/example-postmortem/)
 
