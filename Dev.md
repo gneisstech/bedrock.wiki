@@ -1,6 +1,6 @@
-Open Software Design - Inspired By https://upmo.com/dev/
+Open Software Design - Lot of Ideas & Templates from here https://upmo.com/dev/
 
-[Backstage](https://backstage.io/docs/overview/what-is-backstage) is an open platform for building developer portals
+[Backstage](https://backstage.io/docs/overview/what-is-backstage) may be a good platform to leverage 
 
 ```
 git clone https://github.com/backstage/backstage.git
