@@ -1,4 +1,36 @@
-Open Software Design - Lot of Ideas & Templates from here https://upmo.com/dev/
+# Open Software Design
+
+Lot of Ideas & Templates from [here](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/), [here](https://twitter.com/ceilfors/status/1313783840029192193) & [here](https://upmo.com/dev/)
+
+## Radar
+
+https://github.com/zalando/tech-radar
+
+https://storage.googleapis.com/wf-techradar-prod/index.html
+
+## Design 
+
+https://github.com/plantuml-stdlib/C4-PlantUML
+
+### Strategic
+
+### Tactical
+
+## ADRs
+
+- [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+
+- [Template](https://github.com/npryce/adr-tools)
+
+## Operations
+
+- [Public Post-mortems](https://github.com/danluu/post-mortems)
+
+- [Template](https://sre.google/sre-book/example-postmortem/)
+
+- [Status Pages](https://marquez.co/statusfy?ref=aceforth)
+
+## Backstage Open Source
 
 [Backstage](https://backstage.io/docs/overview/what-is-backstage) may be a good platform to leverage 
 
@@ -31,32 +63,4 @@ helm install -f backstage-mydomain.yaml --namespace demos --create-namespace bac
 ```
 
 For Reference https://backstage.io/docs/getting-started/deployment-helm 
-
-## Radar
-
-https://github.com/zalando/tech-radar
-
-https://storage.googleapis.com/wf-techradar-prod/index.html
-
-## Design 
-
-https://github.com/plantuml-stdlib/C4-PlantUML
-
-### Strategic
-
-### Tactical
-
-## ADRs
-
-- [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-
-- [Template](https://github.com/npryce/adr-tools)
-
-## Operations
-
-- [Public Post-mortems](https://github.com/danluu/post-mortems)
-
-- [Template](https://sre.google/sre-book/example-postmortem/)
-
-- [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
