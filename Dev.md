@@ -12,9 +12,9 @@ https://storage.googleapis.com/wf-techradar-prod/index.html
 
 https://github.com/plantuml-stdlib/C4-PlantUML
 
-### Strategic
+### 1. Strategic
 
-### Tactical
+### 2. Tactical
 
 ## ADRs
 
