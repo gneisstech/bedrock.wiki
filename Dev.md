@@ -32,8 +32,6 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 ## Backstage
 
-[Backstage](https://backstage.io/docs/overview/what-is-backstage) may be a good platform to leverage 
-
 ```
 git clone https://github.com/backstage/backstage.git
 cd contrib/chart/backstage
