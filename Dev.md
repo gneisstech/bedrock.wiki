@@ -1,6 +1,6 @@
 # Open Software Design
 
-Lot of Ideas & Templates from [here](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/), [here](https://twitter.com/ceilfors/status/1313783840029192193) & [here](https://upmo.com/dev/)
+Lot of Ideas & Templates from [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/), [Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo Dev](https://upmo.com/dev/)
 
 ## Radar
 
@@ -30,7 +30,7 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 - [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
-## Backstage Open Source
+## Backstage
 
 [Backstage](https://backstage.io/docs/overview/what-is-backstage) may be a good platform to leverage 
 
