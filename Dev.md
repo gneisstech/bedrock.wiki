@@ -6,6 +6,8 @@ Inspired By https://upmo.com/dev/
 
 https://github.com/zalando/tech-radar
 
+https://storage.googleapis.com/wf-techradar-prod/index.html
+
 ## Design 
 
 ### Strategic
