@@ -1,33 +1,5 @@
 Open Software Design - Inspired By https://upmo.com/dev/
 
-## Radar
-
-https://github.com/zalando/tech-radar
-
-https://storage.googleapis.com/wf-techradar-prod/index.html
-
-## Design 
-
-https://github.com/plantuml-stdlib/C4-PlantUML
-
-### Strategic
-
-### Tactical
-
-## ADR's
-
-- [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-
-- [Template](https://github.com/npryce/adr-tools)
-
-## Operations
-
-- [Post-mortems](https://github.com/danluu/post-mortems)
-
-- [Template](https://sre.google/sre-book/example-postmortem/)
-
-## Implementation 
-
 Backstage - Backstage is an open platform for building developer portals
 
 ```
@@ -59,3 +31,30 @@ helm install -f backstage-mydomain.yaml --namespace demos --create-namespace bac
 ```
 
 For Reference https://backstage.io/docs/getting-started/deployment-helm 
+
+## Radar
+
+https://github.com/zalando/tech-radar
+
+https://storage.googleapis.com/wf-techradar-prod/index.html
+
+## Design 
+
+https://github.com/plantuml-stdlib/C4-PlantUML
+
+### Strategic
+
+### Tactical
+
+## ADR's
+
+- [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+
+- [Template](https://github.com/npryce/adr-tools)
+
+## Operations
+
+- [Post-mortems](https://github.com/danluu/post-mortems)
+
+- [Template](https://sre.google/sre-book/example-postmortem/)
+
