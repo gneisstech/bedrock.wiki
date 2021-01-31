@@ -58,3 +58,5 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 - [Template](https://sre.google/sre-book/example-postmortem/)
 
+- [Status Pages](https://marquez.co/statusfy?ref=aceforth)
+
