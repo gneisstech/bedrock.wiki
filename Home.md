@@ -1,11 +1,11 @@
+# Driving Changes
+
 A lot of Ideas & Templates from:
 - [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
 - [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/)
 - [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 - [Open Software Design from Upmo CTO (suggest reading full thread)](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo Dev](https://upmo.com/dev/)
 - [GitHub](https://github.com/enterprise#github-one)
-
-# Driving Changes
 
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 
