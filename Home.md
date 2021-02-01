@@ -10,3 +10,7 @@ A lot of Ideas & Templates from:
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
+
+# Documenting Journey
+
+TODO: Link to medium blog
