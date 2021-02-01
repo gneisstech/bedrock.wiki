@@ -1,5 +1,3 @@
-# Development
-
 ## Radar
 
 https://github.com/zalando/tech-radar
