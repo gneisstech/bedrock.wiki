@@ -26,7 +26,7 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 - [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
-## Backstage
+## Service Catalog
 
 ```
 git clone https://github.com/backstage/backstage.git
