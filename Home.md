@@ -1,6 +1,8 @@
-Welcome to the bedrock wiki! & [Keys](https://github.com/GoogleCloudPlatform/fourkeys)
+Welcome to the bedrock wiki!
 
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
+
+[Keys](https://github.com/GoogleCloudPlatform/fourkeys)
 
 The following chart is from the [2019 State of DevOps Report](https://www.devops-research.com/research.html#reports), and shows the ranges of each key metric for the different category of performers.
 
