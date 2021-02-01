@@ -1,7 +1,5 @@
 # Development
 
-Open Software Design - A lot of Ideas & Templates from [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/), [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/), [Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo](https://upmo.com/dev/)
-
 ## Radar
 
 https://github.com/zalando/tech-radar
