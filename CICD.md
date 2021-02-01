@@ -4,8 +4,6 @@
 
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 
-  * [Go](https://github.com/google/go-containerregistry)
-
 ## Pipelines
 
 1. [Azure Pipelines](https://aka.ms/yaml):
