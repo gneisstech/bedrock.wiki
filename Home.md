@@ -13,4 +13,4 @@ A lot of Ideas & Templates from:
 
 # Documenting Journey
 
-TODO: Link to medium blog Sharing stories
+TODO: Link to medium blog sharing stories of applications development & deployment 
