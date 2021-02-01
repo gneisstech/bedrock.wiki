@@ -1,4 +1,4 @@
-# Docs
+# 1. Docs
 
 ## Radar
 
@@ -28,9 +28,9 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 - [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
-# Service Catalog
+# 2. Service Catalog
 
-# Standards
+# 3. Standards
 
 ```
 git clone https://github.com/backstage/backstage.git
