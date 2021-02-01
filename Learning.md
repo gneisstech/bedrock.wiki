@@ -22,7 +22,7 @@
 
 --- 
 - Google - https://github.com/GoogleContainerTools
- * [Go](https://github.com/google/go-containerregistry)
+  * [Go](https://github.com/google/go-containerregistry)
 - VMware - http://vmware.github.io/ https://carvel.dev/
 - Lens - https://k8slens.dev/
 
