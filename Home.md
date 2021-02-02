@@ -1,5 +1,7 @@
 # Steering Changes
 
+We are learning & leveraging journeys & commodities as possible before building.
+
 - **Developer Platform** - [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 - **Software Design**
@@ -13,7 +15,7 @@
 
 # Documenting Journey
 
-TODO: Link to blog posts on medium Sharing stories of Application development & deployment 
+We have a long journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Application development & deployment 
 
 ## Service Catalog - Build an ecosystem, not a wilderness
 
