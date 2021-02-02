@@ -4,7 +4,7 @@ Standards:
 
 1. OpenTelemetry - https://opentelemetry.lightstep.com/
 
-**TODO**
+**TODO:**
 
 https://github.com/gneisstech/bedrock/issues/20 
 
