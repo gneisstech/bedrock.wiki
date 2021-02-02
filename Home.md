@@ -17,7 +17,7 @@ A lot of Ideas & Templates from:
 
 TODO: Link to medium blog sharing stories of bedrock, applications development & deployment 
 
-## Docs
+## Tech Docs
 
 ## Service Catalog
 
