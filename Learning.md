@@ -5,13 +5,13 @@ Application modernization around developing & deploying containerized applicatio
 ## Easy-way
 
 ```
-$ docker pull gneisstech/bedrock_tools:latest 
-$ docker run gneisstech/bedrock_tools:latest
-$ az login
-$ az account show
-$ az account set --subscription <>
-$ git clone https://github.com/gneisstech/bedrock.git 
-$ cd bedrock
+docker pull gneisstech/bedrock_tools:latest 
+docker run gneisstech/bedrock_tools:latest
+az login
+az account show
+az account set --subscription <>
+git clone https://github.com/gneisstech/bedrock.git 
+cd bedrock
 ```       
 
 ## Hard-way
@@ -29,8 +29,8 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 ### 2. Clone Repository
 
 ```
-$ git clone https://github.com/gneisstech/bedrock.git 
-$ cd bedrock
+git clone https://github.com/gneisstech/bedrock.git 
+cd bedrock
 ```
  
 ### 3. Configuration
