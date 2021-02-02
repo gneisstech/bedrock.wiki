@@ -30,6 +30,8 @@ https://github.com/gneisstech/bedrock/wiki/CICD
 
 https://github.com/gneisstech/bedrock/wiki/Apps
 
+https://github.com/gneisstech/bedrock/wiki/Observability 
+
 ## Kubernetes
 
 https://github.com/gneisstech/bedrock/wiki/Learning
