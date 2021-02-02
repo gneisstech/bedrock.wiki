@@ -20,6 +20,8 @@ TODO: Link to medium blog sharing stories of bedrock, applications development &
 
 ## Service Catalog
 
+https://github.com/gneisstech/bedrock/wiki/Dev
+
 ## Software Templates
 
 https://github.com/gneisstech/bedrock/wiki/CICD
