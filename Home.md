@@ -16,10 +16,6 @@ A lot of Ideas & Templates from:
 
 TODO: Link to blog posts on medium Sharing stories of Application development & deployment 
 
-## Tech Docs
-
-<>
-
 ## Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
@@ -35,3 +31,6 @@ https://github.com/gneisstech/bedrock/wiki/Observability
 ## Kubernetes - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock/wiki/Learning
+
+## Tech Docs
+
