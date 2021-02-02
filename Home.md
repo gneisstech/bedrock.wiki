@@ -23,3 +23,5 @@ TODO: Link to medium blog sharing stories of bedrock, applications development &
 ## Software Templates
 
 ## Kubernetes
+
+https://github.com/gneisstech/bedrock/wiki/Learning
