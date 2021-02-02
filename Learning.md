@@ -12,7 +12,6 @@ $ az account show
 $ az account set --subscription <>
 $ git clone https://github.com/gneisstech/bedrock.git 
 $ cd bedrock
-  
 ```       
 
 ## Hard-way
