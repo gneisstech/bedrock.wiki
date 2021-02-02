@@ -43,6 +43,12 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
   * https://docs.microsoft.com/en-us/azure/digital-twins/ 
 
+## OpenTelemetry
+ 
+  * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
+  * Specification - https://github.com/open-telemetry/opentelemetry-specification
+
+
 
 
 
