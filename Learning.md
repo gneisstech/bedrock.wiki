@@ -145,9 +145,9 @@ $ ./recipes/purge_environment_cluster.sh BR_Development
 
 [[ note: by design, this does not necessarily purge keyvaults and other persistent data, depending on the metadata provided in the configuration files ]] 
 
-## Configuration
+### Configuration
 
-### Deployments
+#### Deployments
 
 - https://github.com/gneisstech/bedrock/blob/main/configuration/deployments/br_deployments.yaml
 
@@ -186,7 +186,7 @@ $ ./recipes/purge_environment_cluster.sh BR_Development
 |                  |                            |                            |                           |
 |                  |                            |                            |                           |
 
-### Environments
+#### Environments
 
 - https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_dev.yaml
 - https://github.com/gneisstech/bedrock/blob/main/configuration/environments/br_k8s_ci.yaml
@@ -206,7 +206,7 @@ $ ./recipes/purge_environment_cluster.sh BR_Development
 | saas:                       |                            |                           |
 |                             | helm:                      |                           |
 
-## Recipes
+### Recipes
 
 "Best practices should be operationalized as much as possible."
 
