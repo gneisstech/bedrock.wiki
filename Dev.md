@@ -30,11 +30,9 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 # 2. Service Catalog
 
-# 3. Standards
+# 3. Open Standards
 
 ## Digital Twin
-
-Open Standards:
 
 1. https://project-haystack.org/
 2. https://rise.cs.berkeley.edu/projects/xbos/ 
