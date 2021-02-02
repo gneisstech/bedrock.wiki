@@ -32,4 +32,17 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 # 3. Standards
 
+## Digital Twin
+
+Open Standards:
+
+1. https://project-haystack.org/
+2. https://rise.cs.berkeley.edu/projects/xbos/ 
+3. https://docs.brickschema.org/intro.html 
+4. http://www.bacnet.org/
+5. https://modbus.org/ 
+6. https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
+
+
+
 
