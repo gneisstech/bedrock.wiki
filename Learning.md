@@ -52,6 +52,11 @@
 
 ## Easy-way
 
+```
+docker pull gneisstech/bedrock_tools:latest 
+docker run gneisstech/bedrock_tools:latest   
+```       
+
 ## Hard-way
 
 ### 1. Install Dependencies
