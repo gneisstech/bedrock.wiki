@@ -228,6 +228,8 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 --- 
 - Google - https://github.com/GoogleContainerTools
   * [Go](https://github.com/google/go-containerregistry)
+- Azure
+  * [.NET] - https://dev.to/mcklmt/build-and-deploy-net-5-app-with-github-actions-1de
 - VMware - http://vmware.github.io/ https://carvel.dev/
 - Lens - https://k8slens.dev/
 
