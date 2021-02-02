@@ -6,7 +6,13 @@ Application modernization around developing & deploying containerized applicatio
 
 ```
 docker pull gneisstech/bedrock_tools:latest 
-docker run gneisstech/bedrock_tools:latest   
+docker run gneisstech/bedrock_tools:latest
+az login
+az account show
+az account set --subscription <>
+$ git clone https://github.com/gneisstech/bedrock.git 
+$ cd bedrock
+  
 ```       
 
 ## Hard-way
