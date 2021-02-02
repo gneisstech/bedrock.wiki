@@ -32,6 +32,6 @@ https://github.com/gneisstech/bedrock/wiki/Apps
 
 https://github.com/gneisstech/bedrock/wiki/Observability 
 
-## Kubernetes
+## Kubernetes - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock/wiki/Learning
