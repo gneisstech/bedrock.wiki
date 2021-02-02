@@ -48,7 +48,7 @@
   * https://www.mgasch.com/2021/01/listwatch-prologue/
   * https://www.mgasch.com/2018/08/k8sevents/
 
-# Bedrock
+# Azure
 
 ## 1. Install Dependencies
 
