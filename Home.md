@@ -3,7 +3,7 @@
 - **Developer Platform** - [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 - **Software Design**
-  * An open process [from Upmo CTO (suggest reading full thread)](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo Dev](https://upmo.com/dev/)
+  * Open Software Design - An open process [from Upmo CTO (suggest reading full thread)](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo Dev](https://upmo.com/dev/)
 
 - **Insights & Research**
   * [GitHub](https://github.com/enterprise#github-one)
