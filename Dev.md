@@ -40,6 +40,8 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 4. http://www.bacnet.org/
 5. https://modbus.org/ 
 6. https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
+* https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
+  * https://docs.microsoft.com/en-us/azure/digital-twins/ 
 
 
 
