@@ -3,8 +3,9 @@
 Standards:
 
 1. OpenTelemetry:
-  * Specification - https://github.com/open-telemetry/opentelemetry-specification
+ 
   * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
+  * Specification - https://github.com/open-telemetry/opentelemetry-specification
 
 **TODO:**
 
