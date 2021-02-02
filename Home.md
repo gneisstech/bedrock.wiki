@@ -6,7 +6,7 @@ A lot of Ideas & Templates from:
 
 - [Open Software Design from Upmo CTO (suggest reading full thread)](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo Dev](https://upmo.com/dev/)
 
-- [GitHub One](https://github.com/enterprise#github-one)
+- [GitHub](https://github.com/enterprise#github-one)
 
 - [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
