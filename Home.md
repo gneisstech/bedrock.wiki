@@ -6,12 +6,11 @@ A lot of Ideas & Templates from:
 
 - [Open Software Design from Upmo CTO (suggest reading full thread)](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo Dev](https://upmo.com/dev/)
 
+- [GitHub Insights](https://github.com/enterprise#github-one)
+
 - [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
-
-- [GitHub Insights](https://github.com/enterprise#github-one)
-
 
 # Documenting Journey
 
