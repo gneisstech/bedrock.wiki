@@ -15,7 +15,7 @@ We are learning & leveraging journeys, commodities before building.
 
 # Documenting Journey
 
-We have a long journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Application development & deployment 
+We have a long journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Platform & Applications development & deployment 
 
 ## Service Catalog - Build an ecosystem, not a wilderness
 
