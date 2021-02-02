@@ -33,6 +33,7 @@ $ cd bedrock
 ```
 az login
 az account show
+az account set --subscription <>
 ```
 
 Edit configuration/environments/br_k8s_dev.yaml 
