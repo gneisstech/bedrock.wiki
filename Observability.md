@@ -2,7 +2,9 @@
 
 Standards:
 
-1. OpenTelemetry - https://opentelemetry.lightstep.com/
+1. OpenTelemetry:
+  * Specifications - https://github.com/open-telemetry/opentelemetry-specification
+  * https://opentelemetry.lightstep.com/
 
 **TODO:**
 
