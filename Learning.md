@@ -1,3 +1,5 @@
+Application modernization around developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is helping us to standardize and automate DevOps software delivery process, as well as improve collaboration across several teams.
+
 # Azure
 
 ## Easy-way
