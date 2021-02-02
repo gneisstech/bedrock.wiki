@@ -20,11 +20,11 @@ TODO: Link to medium blog sharing stories of bedrock, applications development &
 
 <>
 
-## Service Catalog
+## Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
 
-## Software Templates
+## Software Templates - Standards can set you free
 
 https://github.com/gneisstech/bedrock/wiki/CICD
 
