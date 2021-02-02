@@ -34,12 +34,12 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 ## Digital Twin
 
-1. https://project-haystack.org/
-2. https://rise.cs.berkeley.edu/projects/xbos/ 
-3. https://docs.brickschema.org/intro.html 
-4. http://www.bacnet.org/
-5. https://modbus.org/ 
-6. https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
+* https://project-haystack.org/
+* https://rise.cs.berkeley.edu/projects/xbos/ 
+* https://docs.brickschema.org/intro.html 
+* http://www.bacnet.org/
+* https://modbus.org/ 
+* https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
 * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
   * https://docs.microsoft.com/en-us/azure/digital-twins/ 
 
