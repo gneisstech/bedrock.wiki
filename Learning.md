@@ -50,7 +50,11 @@
 
 # Azure
 
-## 1. Install Dependencies
+## Easy-way
+
+## Hard-way
+
+### 1. Install Dependencies
 
 - macOS: 
 
@@ -60,14 +64,14 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 3. brew install kubectl 
 4. brew install azure-cli 
 
-## 2. Clone Repository
+### 2. Clone Repository
 
 ```
 $ git clone https://github.com/gneisstech/bedrock.git 
 $ cd bedrock
 ```
  
-## 3. Configuration
+### 3. Configuration
  
 ```
 az login
@@ -108,14 +112,14 @@ Edit configuration/environments/br_k8s_dev.yaml
 
 \+ bedrock_application_id: &bedrockApplicationID ``'<My ApplicationId>'``  # My application
 
-## 4. Create New Cluster
+### 4. Create New Cluster
 
 Linux/Mac (Bash):
 ```
 $ ./recipes/deploy_environment_cluster.sh BR_Development 
 ```
 
-## 5. Deployment
+### 5. Deployment
 
 Linux/Mac (Bash):
 ```
@@ -125,14 +129,14 @@ az acr login -n <Registry Name>
 
 Access default application [docker-http-https-echo](https://br-dev.bedrock.gneiss-tech.net/br-echo), a Docker image that echoes request data as JSON
 
-## 6. Update Cluster
+### 6. Update Cluster
 
 Linux/Mac (Bash):
 ```
 $ ./recipes/deploy_environment_cluster.sh BR_Development 
 ```
 
-## 7. Delete Cluster
+### 7. Delete Cluster
 
 Linux/Mac (Bash):
 ```
