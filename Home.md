@@ -7,8 +7,8 @@ A lot of Ideas & Templates from:
 - Process - [Open Software Design from Upmo CTO (suggest reading full thread)](https://twitter.com/ceilfors/status/1313783840029192193) & [Upmo Dev](https://upmo.com/dev/)
 
 - Insights
-* [GitHub](https://github.com/enterprise#github-one)
-* [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
+  * [GitHub](https://github.com/enterprise#github-one)
+  * [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
