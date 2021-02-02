@@ -37,13 +37,13 @@ az account show
 
 Edit configuration/environments/br_k8s_dev.yaml 
 
-**1. Change App Name**
+**1. Change Application Name**
 
 \-  app: 'br'
 
 \+  app: ``'<My App>'``
 
-**2. Change Subscription identifier**
+**2. Change Subscription to deploy resources**
 
 \- default_azure_subscription: &defaultAzureSubscription ``'c5f809dc-aa76-428e-a859-9e54a5510fb7'``  # Acuity Brands, Inc. Bedrock-Dev 
 
@@ -57,7 +57,7 @@ Edit configuration/environments/br_k8s_dev.yaml
 
 \+ dns_subscription: &subscription_dns ``'<My SubscriptionId>'``  # subscription id 
 
-**3. Change Tenant identifier**
+**3. Change Tenant Identifier**
 
 \- tenant: &brDefaultTenant ``'caadbe96-024e-4f67-82ec-fb28ff53d16d'``  # sponsored by Acuity Brands, Inc. 
 
