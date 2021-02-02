@@ -14,7 +14,7 @@ A lot of Ideas & Templates from:
 
 # Documenting Journey
 
-TODO: Link to medium blog sharing stories of bedrock, applications development & deployment 
+TODO: Link to blog posts on medium Sharing stories of Application development & deployment 
 
 ## Tech Docs
 
