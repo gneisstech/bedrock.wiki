@@ -1,4 +1,4 @@
-# 1. Docs
+# 1. Tech Docs
 
 ## Radar
 
