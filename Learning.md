@@ -13,7 +13,11 @@ az account set --subscription <>
 ```
 docker pull gneisstech/bedrock_tools:latest 
 docker run gneisstech/bedrock_tools:latest
-```      
+```
+
+```
+TODO
+```         
 
 ## Hard-way
 
