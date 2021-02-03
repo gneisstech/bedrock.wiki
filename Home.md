@@ -15,10 +15,6 @@ We learn software design & development, infrastructure & application modernizati
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
-# Documenting Journey
-
-We have a long journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Platform & Applications development & deployment 
-
 ## Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
@@ -36,4 +32,8 @@ https://github.com/gneisstech/bedrock/wiki/Observability
 https://github.com/gneisstech/bedrock/wiki/Learning
 
 ## Tech Docs
+
+# Documenting Journey
+
+We have a long journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Platform & Applications development & deployment 
 
