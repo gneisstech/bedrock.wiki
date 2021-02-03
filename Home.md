@@ -1,6 +1,6 @@
 # Steering Changes
 
-We learn infrastructure & application modernization journeys from other organizations, leveraging open source & commodity utility technologies like cloud before building.
+We learn software design, infrastructure & application modernization journeys from other organizations, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities before building.
 
 - **Developer Platform**
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
