@@ -1,6 +1,6 @@
 # Steering Changes
 
-We learn from infrastructure & application modernization journeys of organizations, leveraging open source & commodity utility technologies like cloud before building.
+We learn infrastructure & application modernization journeys from other organizations, leveraging open source & commodity utility technologies like cloud before building.
 
 - **Developer Platform**
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
