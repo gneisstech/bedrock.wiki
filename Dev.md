@@ -18,7 +18,10 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 - [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
 
-- [Template](https://github.com/npryce/adr-tools)
+- [Templates](https://github.com/npryce/adr-tools)
+
+https://github.com/endjin/dotnet-adr
+  * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
 
 ## Operations
 
