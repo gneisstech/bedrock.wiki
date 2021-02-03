@@ -37,8 +37,7 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 ### Tech Docs
 
-https://github.com/endjin/dotnet-adr
-  * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
+
 
 # Documenting Journey
 
