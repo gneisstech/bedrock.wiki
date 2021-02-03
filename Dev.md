@@ -37,11 +37,12 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 * https://project-haystack.org/
 * https://rise.cs.berkeley.edu/projects/xbos/ 
 * https://docs.brickschema.org/intro.html 
-* http://www.bacnet.org/
-* https://modbus.org/ 
 * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
 * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
   * https://docs.microsoft.com/en-us/azure/digital-twins/ 
+
+* http://www.bacnet.org/
+* https://modbus.org/ 
 
 ## OpenTelemetry
  
