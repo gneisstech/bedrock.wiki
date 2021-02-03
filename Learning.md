@@ -8,8 +8,6 @@ Application modernization around developing & deploying containerized applicatio
 az login
 az account show
 az account set --subscription <>
-git clone https://github.com/gneisstech/bedrock.git 
-cd bedrock
 ```   
 
 ```
