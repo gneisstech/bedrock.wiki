@@ -2,14 +2,14 @@
 
 We learn software design & development, infrastructure & application modernization journeys from other organizations, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities before building.
 
-- **Tool - Developer Platform**
+- **Tool** - Developer Platform
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
-- **Process - Design Process**
+- **Process** - Design
   * **Open Software Design** process, *suggest reading full thread* [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
     
-- **Progress - Insights & Research**
+- **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
   * [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
