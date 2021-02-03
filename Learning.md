@@ -238,6 +238,7 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
   * [.NET] - https://dev.to/mcklmt/build-and-deploy-net-5-app-with-github-actions-1de
 - VMware - http://vmware.github.io/ https://carvel.dev/
 - Lens - https://k8slens.dev/
+- Kubevious - https://nethminiromina.medium.com/introducing-kubernetes-new-friend-kubevious-2b393f639d67
 
 [10 Awesome K8s tools](https://docs.google.com/presentation/d/13k-Lhc-tVgUohrtKqAYIikaQCTsmuzzjhOe_hpwgUgw/edit#slide=id.g91ee8ae7fb_0_123)
 1. k9s - https://k9scli.io/
