@@ -31,7 +31,7 @@ https://github.com/gneisstech/bedrock/wiki/Observability
 
 https://github.com/gneisstech/bedrock/wiki/Learning
 
-## Tech Docs
+## Tech Docs - Docs like code
 
 # Documenting Journey
 
