@@ -7,7 +7,7 @@ We learn infrastructure & application modernization journeys from other organiza
 
 - **Software Design Process**
   * An Open process [from Upmo CTO (suggest reading full thread)](https://twitter.com/ceilfors/status/1313783840029192193)
-    -> [Upmo Dev](https://upmo.com/dev/)
+     -> [Upmo Dev](https://upmo.com/dev/)
     
 - **Insights & Research**
   * [GitHub](https://github.com/enterprise#github-one)
