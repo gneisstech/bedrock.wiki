@@ -6,7 +6,7 @@ We learn software design & development, infrastructure & application modernizati
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 - **Process** - Design & Decisions
-  * **Writing** Request for Comments (RFC) vs Architecture Decision Records (ADRs)
+  * **Writing** Request for Comments (RFCs) vs Architecture Decision Records (ADRs)
      -> 
   * **Open Software Design** process, *suggest reading full thread* [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
