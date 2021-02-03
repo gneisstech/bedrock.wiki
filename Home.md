@@ -15,11 +15,13 @@ We learn software design & development, infrastructure & application modernizati
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
-## Service Catalog - Build an ecosystem, not a wilderness
+## Templates
+
+### Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
 
-## Software Templates - Standards can set you free
+### Software Templates - Standards can set you free
 
 https://github.com/gneisstech/bedrock/wiki/CICD
 
@@ -27,7 +29,7 @@ https://github.com/gneisstech/bedrock/wiki/Apps
 
 https://github.com/gneisstech/bedrock/wiki/Observability 
 
-## Kubernetes - Manage your services, not clusters
+### Kubernetes - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock/wiki/Learning
 
