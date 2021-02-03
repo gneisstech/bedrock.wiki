@@ -1,6 +1,6 @@
 # Steering Changes
 
-We learn from infrastructure & applications modernization [journeys](https://github.com/ankumar/Architecture) of organizations ahead of us, leveraging open source & utility like Cloud before building.
+We learn from infrastructure & applications modernization [journeys](https://github.com/ankumar/Architecture) of organizations, leveraging open source & utility like Cloud before building.
 
 - **Developer Platform** - [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
