@@ -11,6 +11,7 @@ We are building on community learning from design & development to infrastructur
     * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
   * https://about.gitlab.com/company/#about-us
+  * https://about.sourcegraph.com/about/
    
 - **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
