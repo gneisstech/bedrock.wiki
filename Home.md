@@ -8,9 +8,9 @@ We are building on community learning from design & development to infrastructur
 - **Process** - Design & Decisions
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs)
      -> 
-  * **Open Software Design** process
+  * **Open Software Design**
     * https://about.gitlab.com/company/#about-us
-    * Suggest reading full thread* [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+    * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
    
     
