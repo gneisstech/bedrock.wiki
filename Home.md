@@ -42,5 +42,5 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 We have a long journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Platform & Applications development & deployment 
 
-[[Bedrock|https://github.com/ankumar/Architecture/blob/main/images/Bedrock.pdf]]
+[[Bedrock|https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png]]
 
