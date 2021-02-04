@@ -10,7 +10,7 @@ We are building on community learning from design & development to infrastructur
     * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) -> 
     * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
-    * https://about.gitlab.com/company/#about-us
+  * https://about.gitlab.com/company/#about-us
    
 - **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
