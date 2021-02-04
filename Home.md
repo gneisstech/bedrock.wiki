@@ -6,14 +6,12 @@ We are building on community learning from design & development to infrastructur
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 - **Process** - Design & Decisions
-  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs)
-     -> 
   * **Open Software Design**
-    * https://about.gitlab.com/company/#about-us
+    * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) -> 
     * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
+    * https://about.gitlab.com/company/#about-us
    
-    
 - **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
   * [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
