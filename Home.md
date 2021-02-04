@@ -44,3 +44,5 @@ We have a long journey ahead of us, TODO: Link to blog posts on medium Sharing s
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
+![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.pdf)
+
