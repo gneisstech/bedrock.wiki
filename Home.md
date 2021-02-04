@@ -1,6 +1,6 @@
 # Steering Changes
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
-We are learning design & development, infrastructure & application modernization journeys, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities before building.
+We are building on community learning from design & development to infrastructure & application modernization journeys, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
 
 - **Tools** - Developer Platform
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
@@ -8,8 +8,11 @@ We are learning design & development, infrastructure & application modernization
 - **Process** - Design & Decisions
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs)
      -> 
-  * **Open Software Design** process, *suggest reading full thread* [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+  * **Open Software Design** process
+    * https://about.gitlab.com/company/#about-us
+    * Suggest reading full thread* [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
+   
     
 - **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
