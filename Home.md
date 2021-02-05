@@ -6,9 +6,6 @@ We are building on community learning from design & development to infrastructur
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 - **Process** - Design & Decisions
-  * **About**
-    * https://about.gitlab.com/company/#about-us
-    * https://about.sourcegraph.com/about/
   * **Open Software Design**
     * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) -> 
     * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
@@ -45,6 +42,10 @@ RFCs & ADRs
 # Documenting Journey
 
 We have a long CRAWL, WALK & RUN journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Platform & Applications development & deployment 
+
+* **About**
+  * https://about.gitlab.com/company/#about-us
+  * https://about.sourcegraph.com/about/
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
