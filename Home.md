@@ -2,11 +2,11 @@
 
 We have a long CRAWL, WALK & RUN journey ahead of us, TODO: Link to blog posts on medium Sharing stories of Platform & Applications development & deployment 
 
+![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
+
 * **About**
   * https://about.gitlab.com/company/#about-us
   * https://about.sourcegraph.com/about/
-
-![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
 # Steering Changes
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
