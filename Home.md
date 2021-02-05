@@ -10,12 +10,12 @@ We are building on community learning from design & development to infrastructur
     * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) -> 
     * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
-  * https://about.gitlab.com/company/#about-us
-  * https://about.sourcegraph.com/about/
    
 - **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
   * [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
+  * https://about.gitlab.com/company/#about-us
+  * https://about.sourcegraph.com/about/
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
