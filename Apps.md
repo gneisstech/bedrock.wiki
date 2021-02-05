@@ -11,7 +11,7 @@ workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27
 
 ## Deploy Sample Applications
 
-### 1. Online Boutique - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC
+### 1. Online Boutique - Sample cloud-native application with 10 microservices monorepo showcasing Kubernetes, Istio, gRPC & Observability 
 
 * Clone sample repository
 
