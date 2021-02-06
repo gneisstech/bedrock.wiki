@@ -13,8 +13,8 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
   * Open - We :heart: Open Source & Standards
  
 - **Process** - Design & Decisions
-  * **Open Software Design**
-    * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) -> 
+  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
+    * -> TODO
     
 - **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
@@ -49,7 +49,7 @@ RFCs & ADRs
 * **About**
   * https://about.gitlab.com/company/#about-us
   * https://about.sourcegraph.com/about/
-  * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+  * **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
 
 (TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
