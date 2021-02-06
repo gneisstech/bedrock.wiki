@@ -18,6 +18,7 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
     * -> TODO
     
 - **Progress** - Insights & Research
+  * ["A model for understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
   * [GitHub](https://github.com/enterprise#github-one)
   * [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
