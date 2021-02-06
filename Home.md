@@ -14,9 +14,7 @@ We are building on community learning from design & development to infrastructur
 - **Process** - Design & Decisions
   * **Open Software Design**
     * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) -> 
-    * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-     -> [Upmo Dev](https://upmo.com/dev/)
-   
+    
 - **Progress** - Insights & Research
   * [GitHub](https://github.com/enterprise#github-one)
   * [DORA](https://github.com/GoogleCloudPlatform/fourkeys)
@@ -48,6 +46,8 @@ RFCs & ADRs
 * **About**
   * https://about.gitlab.com/company/#about-us
   * https://about.sourcegraph.com/about/
+  * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
 
 
 
