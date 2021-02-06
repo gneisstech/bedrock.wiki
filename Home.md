@@ -8,9 +8,9 @@
 We have CRAWL, WALK & RUN journey ahead of us, building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
 
 - **Tools** - Developer Platform
-  * README - https://github.com/gneisstech/bedrock
   * User Interfaces - Easy Command line & Integrations 
   * Open - We :heart: Open Source & Standards
+  * README - https://github.com/gneisstech/bedrock
  
 - **Process** - Design & Decisions
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
