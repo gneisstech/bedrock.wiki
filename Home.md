@@ -44,8 +44,6 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 ### Tech Docs - 
 
-RFCs & ADRs
-
 * **About**
   * https://about.gitlab.com/company/#about-us
   * https://about.sourcegraph.com/about/
