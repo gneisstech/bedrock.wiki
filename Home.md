@@ -49,7 +49,7 @@ RFCs & ADRs
 * **About**
   * https://about.gitlab.com/company/#about-us
   * https://about.sourcegraph.com/about/
-  * **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+* **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
 
 (TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
