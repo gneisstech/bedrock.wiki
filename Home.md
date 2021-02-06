@@ -10,7 +10,7 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
 - **Tools** - Developer Platform
   * README - https://github.com/gneisstech/bedrock
   * User Interfaces - Command line & Integrations 
-  * Open - Open Source & Standards
+  * Open - We :heart: Open Source & Standards
  
 - **Process** - Design & Decisions
   * **Open Software Design**
@@ -24,7 +24,7 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
 
 ## Templates
 
-Influenced By [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
+We :heart:  [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) & [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 ### Service Catalog - Build an ecosystem, not a wilderness
 
