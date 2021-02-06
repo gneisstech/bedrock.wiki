@@ -45,15 +45,20 @@ https://github.com/endjin/dotnet-adr
   * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
   * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
   
-* https://www.edgexfoundry.org/software/platform/
-  * http://www.bacnet.org/
-  * https://modbus.org/ 
-
 ## OpenTelemetry
  
   * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
   * Specification - https://github.com/open-telemetry/opentelemetry-specification
 
+## Edge
+
+- Linux Foundation
+  * https://stateoftheedge.com/
+  * https://wiki.lfedge.org/display/LE/LF+Edge
+  * https://github.com/lf-edge/edge-containers
+  * https://www.edgexfoundry.org/software/platform/
+    * http://www.bacnet.org/
+    * https://modbus.org/ 
 
 
 
