@@ -9,7 +9,7 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
 
 - **Tools** - Developer Platform
   * README - https://github.com/gneisstech/bedrock
-  * Nice User Interfaces - Easy Command line & Integrations 
+  * User Interfaces - Easy Command line & Integrations 
   * Open - We :heart: Open Source & Standards
  
 - **Process** - Design & Decisions
