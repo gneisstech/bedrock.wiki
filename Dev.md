@@ -44,8 +44,9 @@ https://github.com/endjin/dotnet-adr
 * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
   * https://docs.microsoft.com/en-us/azure/digital-twins/ 
 
-* http://www.bacnet.org/
-* https://modbus.org/ 
+* https://www.edgexfoundry.org/software/platform/
+  * http://www.bacnet.org/
+  * https://modbus.org/ 
 
 ## OpenTelemetry
  
