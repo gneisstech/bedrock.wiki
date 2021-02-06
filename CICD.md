@@ -120,11 +120,6 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 - [Elastic](https://github.com/gneisstech/bedrock/issues/24)
 
-# Edge
 
-- Linux Foundation
-  * https://stateoftheedge.com/
-  * https://wiki.lfedge.org/display/LE/LF+Edge
-  * https://github.com/lf-edge/edge-containers
 
 
