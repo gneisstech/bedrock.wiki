@@ -60,6 +60,9 @@ https://github.com/endjin/dotnet-adr
     * http://www.bacnet.org/
     * https://modbus.org/ 
 
+- Kube
+  * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
+
 
 
 
