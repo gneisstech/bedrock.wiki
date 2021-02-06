@@ -42,7 +42,7 @@ https://github.com/gneisstech/bedrock/wiki/Observability
 
 https://github.com/gneisstech/bedrock/wiki/Learning
 
-### Tech Docs - 
+### Tech Docs - Easy to Write, Maintain, Find & Use
 
 * **About**
   * https://about.gitlab.com/company/#about-us
