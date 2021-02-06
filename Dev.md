@@ -35,7 +35,7 @@ https://github.com/endjin/dotnet-adr
 
 # 3. Open Standards
 
-## Digital Twin
+## Device Twin & Digital Twin
 
 * https://project-haystack.org/
 * https://rise.cs.berkeley.edu/projects/xbos/ 
