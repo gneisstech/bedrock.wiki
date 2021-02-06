@@ -4,10 +4,6 @@
 
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 
-2. LF Edge
-  * https://wiki.lfedge.org/display/LE/LF+Edge
-  * https://github.com/lf-edge/edge-containers
-
 ## Pipelines
 
 1. [Azure Pipelines](https://aka.ms/yaml):
@@ -124,6 +120,10 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 
 - [Elastic](https://github.com/gneisstech/bedrock/issues/24)
 
+# Edge
 
+- LF Edge
+  * https://wiki.lfedge.org/display/LE/LF+Edge
+  * https://github.com/lf-edge/edge-containers
 
 
