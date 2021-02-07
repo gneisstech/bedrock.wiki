@@ -28,6 +28,10 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 ### Tech Docs - Easy to Write, Maintain, Find & Use
 
+- **About**
+  * https://about.gitlab.com/company/#about-us
+  * https://about.sourcegraph.com/about/
+
 # Steering Changes
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
 
@@ -49,6 +53,3 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
-- **About**
-  * https://about.gitlab.com/company/#about-us
-  * https://about.sourcegraph.com/about/
