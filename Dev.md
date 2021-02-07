@@ -35,7 +35,9 @@ https://github.com/endjin/dotnet-adr
 
 # 3. Open Standards
 
-## Entities, Things - Device Twin & Digital Twin
+## Entities
+
+### Things - Device Twin & Digital Twin
   * https://project-haystack.org/
   * https://rise.cs.berkeley.edu/projects/xbos/ 
   * https://docs.brickschema.org/intro.html
