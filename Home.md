@@ -26,9 +26,8 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 ## Tech Docs - Easy to Write, Maintain, Find & Use
 
-- **About**
-  * https://about.gitlab.com/company/#about-us
-  * https://about.sourcegraph.com/about/
+* https://about.gitlab.com/company/#about-us
+* https://about.sourcegraph.com/about/
 
 # Steering Changes
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
