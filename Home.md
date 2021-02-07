@@ -37,6 +37,11 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
     * -> TODO
 
+- **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
+
+(TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
+
 - **Progress** - Insights & Research
   * ["A model for understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
   * [GitHub](https://github.com/enterprise#github-one)
@@ -47,8 +52,3 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
 - **About**
   * https://about.gitlab.com/company/#about-us
   * https://about.sourcegraph.com/about/
-
-- **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-     -> [Upmo Dev](https://upmo.com/dev/)
-
-(TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
