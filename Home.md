@@ -1,8 +1,9 @@
 # Nice Platform 
 
+* README - https://github.com/gneisstech/bedrock
+
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-* README - https://github.com/gneisstech/bedrock
 * User Interfaces - Easy Command line 
 * Open - :heart: Open Source & Standards
   * [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
