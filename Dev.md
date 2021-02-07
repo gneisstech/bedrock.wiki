@@ -46,7 +46,7 @@ https://github.com/endjin/dotnet-adr
     * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
     * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
   
-## OpenTelemetry
+## Telemetry
  
   * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
   * Specification - https://github.com/open-telemetry/opentelemetry-specification
