@@ -10,7 +10,6 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
 - **Tools** - Developer Platform
   * User Interfaces - Easy Command line 
   * Open - We :heart: Open Source & Standards
-  * Integrations - Cloud Services & "Best practices should be operationalized as much as possible." 
   * README - https://github.com/gneisstech/bedrock
  
 - **Process** - Design & Decisions
