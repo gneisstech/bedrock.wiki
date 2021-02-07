@@ -2,10 +2,6 @@
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-- **Process** - Design & Decisions
-  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
-    * -> TODO
-
 - **Tools** - Developer Platform
   * README - https://github.com/gneisstech/bedrock
   * User Interfaces - Easy Command line 
@@ -36,6 +32,10 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
 
 We have CRAWL, WALK & RUN journey ahead of us, building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
+
+- **Process** - Design & Decisions
+  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
+    * -> TODO
 
 - **Progress** - Insights & Research
   * ["A model for understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
