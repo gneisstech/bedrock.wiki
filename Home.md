@@ -2,16 +2,15 @@
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
+- **Process** - Design & Decisions
+  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
+    * -> TODO
+
 - **Tools** - Developer Platform
   * User Interfaces - Easy Command line 
   * Open - We :heart: Open Source & Standards
   * README - https://github.com/gneisstech/bedrock
- 
-- **Process** - Design & Decisions
-  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
-    * -> TODO
-    
-We :heart:  [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
+  * We :heart:  [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 ## Templates
 
