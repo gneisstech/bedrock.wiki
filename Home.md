@@ -26,6 +26,8 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 ## Tech Docs - Easy to Write, Maintain, Find & Use
 
+* **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
 * https://about.gitlab.com/company/#about-us
 * https://about.sourcegraph.com/about/
 
@@ -37,9 +39,6 @@ We have CRAWL, WALK & RUN journey ahead of us, building on community learning fr
 - **Process** - Design & Decisions
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
     * -> TODO
-
-- **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-     -> [Upmo Dev](https://upmo.com/dev/)
 
 (TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
 
