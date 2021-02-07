@@ -7,10 +7,10 @@
     * -> TODO
 
 - **Tools** - Developer Platform
+  * README - https://github.com/gneisstech/bedrock
   * User Interfaces - Easy Command line 
   * Open - We :heart: Open Source & Standards
-  * README - https://github.com/gneisstech/bedrock
-  * We :heart:  [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
+    * We :heart:  [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
 
 ## Templates
 
