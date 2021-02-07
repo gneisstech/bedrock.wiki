@@ -8,11 +8,11 @@
 * :heart: Open Source & Standards
   * Applying [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)Templates
 
-### Service Catalog - Build an ecosystem, not a wilderness
+## Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
 
-### Software Templates - Standards can set you free
+## Software Templates - Standards can set you free
 
 https://github.com/gneisstech/bedrock/wiki/CICD
 
@@ -20,11 +20,11 @@ https://github.com/gneisstech/bedrock/wiki/Apps
 
 https://github.com/gneisstech/bedrock/wiki/Observability 
 
-### Kubernetes - Manage your services, not clusters
+## Kubernetes - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock/wiki/Learning
 
-### Tech Docs - Easy to Write, Maintain, Find & Use
+## Tech Docs - Easy to Write, Maintain, Find & Use
 
 - **About**
   * https://about.gitlab.com/company/#about-us
