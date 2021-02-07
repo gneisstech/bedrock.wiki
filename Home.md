@@ -11,9 +11,9 @@
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
     * -> TODO
     
-## Templates
-
 We :heart:  [Spotify](https://engineering.atspotify.com/2020/04/21/how-we-use-backstage-at-spotify/) [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
+
+## Templates
 
 ### Service Catalog - Build an ecosystem, not a wilderness
 
