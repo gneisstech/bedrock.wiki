@@ -6,7 +6,8 @@
 
 * User Interfaces, Easy Command line 
 * :heart: Open Source & Standards, Adopting
-  1. [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
+1. [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
+2. LF Edge?
 
 ## Service Catalog - Build an ecosystem, not a wilderness
 
