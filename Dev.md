@@ -35,15 +35,16 @@ https://github.com/endjin/dotnet-adr
 
 # 3. Open Standards
 
-## Device Twin & Digital Twin
+## Entities 
 
-* https://project-haystack.org/
-* https://rise.cs.berkeley.edu/projects/xbos/ 
-* https://docs.brickschema.org/intro.html
+* Things - Device Twin & Digital Twin
+  * https://project-haystack.org/
+  * https://rise.cs.berkeley.edu/projects/xbos/ 
+  * https://docs.brickschema.org/intro.html
 
-* https://docs.microsoft.com/en-us/azure/digital-twins/ 
-  * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
-  * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
+  * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/ 
+    * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
+    * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
   
 ## OpenTelemetry
  
