@@ -2,11 +2,6 @@
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-# Steering Changes
-![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
-
-We have CRAWL, WALK & RUN journey ahead of us, building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
-
 - **Tools** - Developer Platform
   * User Interfaces - Easy Command line 
   * Open - We :heart: Open Source & Standards
@@ -53,4 +48,7 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 (TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
 
+# Steering Changes
+![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
 
+We have CRAWL, WALK & RUN journey ahead of us, building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
