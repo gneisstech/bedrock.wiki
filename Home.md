@@ -28,8 +28,9 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 * **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
-* https://about.gitlab.com/company/#about-us
-* https://about.sourcegraph.com/about/
+* Products
+  * GitLab - https://about.gitlab.com/company/#about-us
+  * SourceGraph - https://about.sourcegraph.com/about/
 
 # Steering Changes
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
