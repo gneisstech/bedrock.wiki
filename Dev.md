@@ -1,6 +1,6 @@
 # 1. Service Catalog
 
-* Data Sets
+## Data Sets
 
 # 2. Open Standards
 
