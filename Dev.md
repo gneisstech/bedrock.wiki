@@ -37,14 +37,22 @@ https://github.com/endjin/dotnet-adr
 
 ## Entities
 
-### Things - Device Twin & Digital Twin
-  * https://project-haystack.org/
-  * https://rise.cs.berkeley.edu/projects/xbos/ 
-  * https://docs.brickschema.org/intro.html
+### Things
 
-  * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/ 
-    * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
-    * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
+1. Digital Twin
+
+* https://project-haystack.org/
+* https://rise.cs.berkeley.edu/projects/xbos/ 
+* https://docs.brickschema.org/intro.html
+
+* Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
+  * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
+  * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
+
+2. Device Twin
+
+* http://www.bacnet.org/
+* https://modbus.org/ 
   
 ## Telemetry
  
@@ -58,9 +66,7 @@ https://github.com/endjin/dotnet-adr
   * https://wiki.lfedge.org/display/LE/LF+Edge
   * https://github.com/lf-edge/edge-containers
   * https://www.edgexfoundry.org/software/platform/
-    * http://www.bacnet.org/
-    * https://modbus.org/ 
-
+    
 - Kube
   * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
 
