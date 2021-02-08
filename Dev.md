@@ -52,8 +52,9 @@ https://github.com/endjin/dotnet-adr
 
 2. Device Twin
 
-* http://www.bacnet.org/
-* https://modbus.org/ 
+* BLE - 
+* BACnet - http://www.bacnet.org/
+* Modbus - https://modbus.org/ 
   
 ## Telemetry
  
