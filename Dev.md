@@ -64,7 +64,7 @@ https://github.com/endjin/dotnet-adr
   * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
   * Specification - https://github.com/open-telemetry/opentelemetry-specification
 
-## Edge
+## Premises
 
 - Linux Foundation
   * https://stateoftheedge.com/
