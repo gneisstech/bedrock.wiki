@@ -1,39 +1,8 @@
-# 1. Tech Docs
+# 1. Service Catalog
 
-## Radar
+* Data Sets
 
-https://github.com/zalando/tech-radar
-
-https://storage.googleapis.com/wf-techradar-prod/index.html
-
-## Design 
-
-https://github.com/plantuml-stdlib/C4-PlantUML
-
-### 1. Strategic
-
-### 2. Tactical
-
-## ADRs
-
-- [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-
-- [Templates](https://github.com/npryce/adr-tools)
-
-https://github.com/endjin/dotnet-adr
-  * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
-
-## Operations
-
-- [Public Post-mortems](https://github.com/danluu/post-mortems)
-
-- [Template](https://sre.google/sre-book/example-postmortem/)
-
-- [Status Pages](https://marquez.co/statusfy?ref=aceforth)
-
-# 2. Service Catalog
-
-# 3. Open Standards
+# 2. Open Standards
 
 ## Entities
 
@@ -75,6 +44,38 @@ https://github.com/endjin/dotnet-adr
 - Kube
   * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
 
+# 3. Tech Docs
+
+## Radar
+
+https://github.com/zalando/tech-radar
+
+https://storage.googleapis.com/wf-techradar-prod/index.html
+
+## Design 
+
+https://github.com/plantuml-stdlib/C4-PlantUML
+
+### 1. Strategic
+
+### 2. Tactical
+
+## ADRs
+
+- [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+
+- [Templates](https://github.com/npryce/adr-tools)
+
+https://github.com/endjin/dotnet-adr
+  * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
+
+## Operations
+
+- [Public Post-mortems](https://github.com/danluu/post-mortems)
+
+- [Template](https://sre.google/sre-book/example-postmortem/)
+
+- [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
 
 
