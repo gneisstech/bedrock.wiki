@@ -9,11 +9,11 @@
 1. Cloud - [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
 2. Premises - [LF?](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
 
-## 1.Service Catalog - Build an ecosystem, not a wilderness
+## 1. Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
 
-## 2.Software Templates - Standards can set you free
+## 2. Software Templates - Standards can set you free
 
 https://github.com/gneisstech/bedrock/wiki/CICD
 
@@ -21,11 +21,11 @@ https://github.com/gneisstech/bedrock/wiki/Apps
 
 https://github.com/gneisstech/bedrock/wiki/Observability 
 
-## 3.Kubernetes - Manage your services, not clusters
+## 3. Kubernetes - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock/wiki/Learning
 
-## 4.Tech Docs - Easy to Write, Maintain, Find & Use
+## 4. Tech Docs - Easy to Write, Maintain, Find & Use
 
 * **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
