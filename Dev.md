@@ -41,9 +41,10 @@ https://github.com/endjin/dotnet-adr
 
 1. Digital Twin
 
-* https://project-haystack.org/
-* https://rise.cs.berkeley.edu/projects/xbos/ 
-* https://docs.brickschema.org/intro.html
+* Open Source
+  * https://project-haystack.org/
+  * https://rise.cs.berkeley.edu/projects/xbos/ 
+  * https://docs.brickschema.org/intro.html
 
 * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
   * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
