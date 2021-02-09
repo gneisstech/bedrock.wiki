@@ -1,8 +1,8 @@
 # 1. Service Catalog
 
-## Dataset
-
 ## Auth
+
+## Dataset
 
 # 2. Open Standards
 
