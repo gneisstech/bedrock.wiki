@@ -2,15 +2,6 @@ Application modernization around developing & deploying containerized applicatio
 
 ## Install Dependencies
 
-- macOS: 
-
-1. brew install jq
-2. brew install yq (version 3.x) 
-workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27  
-3. brew install kubectl 
-4. brew install azure-cli 
-5. [Install Helm](https://helm.sh/docs/intro/install/)
-
 ## Deploy Sample Applications
 
 ### 1. Online Boutique - Sample cloud-native application with 10 microservices monorepo showcasing Kubernetes, Istio, gRPC & Observability 
@@ -289,6 +280,7 @@ TODO
 workaround for yq-4.x: https://github.com/gneisstech/bedrock/issues/27  
 3. brew install kubectl 
 4. brew install azure-cli 
+5. [Install Helm](https://helm.sh/docs/intro/install/)
 
 ### 2. Clone Repository
 
