@@ -6,4 +6,4 @@ https://github.com/gneisstech/bedrock/issues/20
 
 https://github.com/gneisstech/bedrock/issues/18 
 
-https://github.com/lightstep/hipster-shop#see-telemetry-data-in-lightstep
+Microservices - https://github.com/lightstep/hipster-shop#see-telemetry-data-in-lightstep
