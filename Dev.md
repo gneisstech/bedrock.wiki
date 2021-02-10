@@ -68,8 +68,8 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 - [Templates](https://github.com/npryce/adr-tools)
 
-https://github.com/endjin/dotnet-adr
-  * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
+  * https://github.com/endjin/dotnet-adr
+    * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
 
 ## Operations
 
