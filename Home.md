@@ -27,12 +27,13 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 ## 4. Tech Docs - Easy to Write, Maintain, Find & Use
 
-* **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-     -> [Upmo Dev](https://upmo.com/dev/)
 * **Developer Experience & Products:**
   * GitHub - https://githubuniverse.com/ & https://github.com/features
   * GitLab - https://about.gitlab.com/company/#about-us
   * Sourcegraph - https://about.sourcegraph.com/about/
+
+* **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
 
 # Steering Changes
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
