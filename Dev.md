@@ -39,9 +39,9 @@
 
 - Linux Foundation
   * https://stateoftheedge.com/
-  * https://wiki.lfedge.org/display/LE/LF+Edge
-  * https://github.com/lf-edge/edge-containers
-  * https://www.edgexfoundry.org/software/platform/
+    * https://wiki.lfedge.org/display/LE/LF+Edge
+    * https://github.com/lf-edge/edge-containers
+    * https://www.edgexfoundry.org/software/platform/
     
 - Kube
   * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
