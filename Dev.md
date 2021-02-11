@@ -1,5 +1,3 @@
-[Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
-
 # 1. Service Catalog
 
 ## Auth
@@ -87,5 +85,7 @@ https://github.com/plantuml-stdlib/C4-PlantUML
 
 - [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
+## References
 
+[Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
 
