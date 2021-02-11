@@ -7,7 +7,7 @@
    
 1. Applications:
 
-[![Atrius](https://www.acuitybrands.com/brands/internet-of-things/atrius)](https://www.youtube.com/watch?v=7qm-5Hq6S6k)
+[![Atrius IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius)](https://www.youtube.com/watch?v=7qm-5Hq6S6k)
 
 2. Datasets: 
 
