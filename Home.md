@@ -4,8 +4,7 @@
 * User Interfaces, Easy Command line 
 * :heart: Open Source & Open Standards
   * Developer Experience Templates - [Backstage](https://demo.backstage.io/catalog)
-    * [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
-
+   
 1. Applications:
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
