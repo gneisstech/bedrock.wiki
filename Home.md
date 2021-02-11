@@ -11,11 +11,12 @@
     * [LF AI & Data](https://lfaidata.foundation/)
 
 1. Applications:
+
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-2. Datasets:
-![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
-Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+2. Datasets: 
+
+https://www.acuitybrands.com/brands/internet-of-things/atrius 
 
 ## 1. Service Catalog - Build an ecosystem, not a wilderness
 
