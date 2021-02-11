@@ -10,7 +10,7 @@
 2. IaC:
 
 * README, https://github.com/gneisstech/bedrock
-* User Interfaces, Easy Command line 
+* User Interfaces, Command line 
 * :heart: Open Source & Open Standards
   * Developer Experience Templates - [Backstage](https://demo.backstage.io/catalog)
 
