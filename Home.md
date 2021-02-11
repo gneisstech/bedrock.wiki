@@ -33,7 +33,7 @@ https://github.com/gneisstech/bedrock/wiki/Learning
 
 ### 4. Tech Docs - Easy to Write, Maintain, Find & Use
 
-* **Developer Experience & Products:**
+* **Developer Experience Products:**
   * GitHub - https://githubuniverse.com/ & https://github.com/features
   * GitLab - https://about.gitlab.com/company/#about-us
   * Sourcegraph - https://about.sourcegraph.com/about/
