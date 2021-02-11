@@ -7,11 +7,11 @@
    
 1. Applications:
 
-![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
+[![Atrius](https://www.acuitybrands.com/brands/internet-of-things/atrius)](https://www.youtube.com/watch?v=7qm-5Hq6S6k)
 
 2. Datasets: 
 
-https://www.acuitybrands.com/brands/internet-of-things/atrius 
+![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
 ## 1. Service Catalog - Build an ecosystem, not a wilderness
 
