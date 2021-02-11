@@ -4,7 +4,7 @@
 * User Interfaces, Easy Command line 
 * :heart: Open Source & Open Standards
 
-1. Cloud: [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
+1. Applications: [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
 2. Datasets: [LF AI & Data](https://lfaidata.foundation/) - https://www.amundsen.io/
