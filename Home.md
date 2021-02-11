@@ -7,7 +7,7 @@
 * [Atrius IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
 * [Lighting](https://www.acuitybrands.com/)
 
-2. Platform:
+2. IaC:
 
 * README, https://github.com/gneisstech/bedrock
 * User Interfaces, Easy Command line 
