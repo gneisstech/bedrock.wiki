@@ -4,8 +4,8 @@
 
 1. Applications: 
 
-* [Atrius IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
-* [Lighting](https://www.acuitybrands.com/)
+* [Atrius](https://www.acuitybrands.com/brands/internet-of-things/atrius) IoT
+* [Lighting](https://www.acuitybrands.com/) 
 
 2. IaC:
 
