@@ -10,8 +10,8 @@
 2. IaC:
 
 * README, https://github.com/gneisstech/bedrock
-* User Interfaces, Command line 
-* :heart: Open Source & Open Standards
+* User Interface, Command line
+* :heart: , Open Source & Open Standards
   * Developer Experience Templates - [Backstage](https://demo.backstage.io/catalog)
 
 ## 1. Service Catalog - Build an ecosystem, not a wilderness
