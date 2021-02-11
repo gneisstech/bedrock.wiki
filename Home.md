@@ -2,7 +2,12 @@
    
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-1. Applications: [Atrius IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+1. Applications: 
+
+* [Atrius IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+* [Lighting](https://www.acuitybrands.com/)
+
+2. Platform:
 
 * README, https://github.com/gneisstech/bedrock
 * User Interfaces, Easy Command line 
