@@ -2,7 +2,7 @@
    
 1. Applications:
 
-[![Atrius IoT](https://www.acuitybrands.com/-/media/abl/acuitybrands/images/brands/internet-of-things/atrius/home/atrius_home-hero_logo_254x198.png)](https://www.youtube.com/watch?v=7qm-5Hq6S6k)
+[![Atrius IoT]()](https://www.youtube.com/watch?v=7qm-5Hq6S6k)
 
 2. Datasets: 
 
