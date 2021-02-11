@@ -12,13 +12,14 @@
 * README: https://github.com/gneisstech/bedrock
 * User Interface: Command line
 * :heart: : Open Source & Open Standards
-  * Developer Experience Templates - [Backstage](https://demo.backstage.io/catalog)
 
-## 1. Service Catalog - Build an ecosystem, not a wilderness
+## Developer Experience Templates
+
+### 1. Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
 
-## 2. Software Templates - Standards can set you free
+### 2. Software Templates - Standards can set you free
 
 https://github.com/gneisstech/bedrock/wiki/CICD
 
@@ -26,11 +27,11 @@ https://github.com/gneisstech/bedrock/wiki/Apps
 
 https://github.com/gneisstech/bedrock/wiki/Observability 
 
-## 3. Kubernetes - Manage your services, not clusters
+### 3. Kubernetes - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock/wiki/Learning
 
-## 4. Tech Docs - Easy to Write, Maintain, Find & Use
+### 4. Tech Docs - Easy to Write, Maintain, Find & Use
 
 * **Developer Experience & Products:**
   * GitHub - https://githubuniverse.com/ & https://github.com/features
