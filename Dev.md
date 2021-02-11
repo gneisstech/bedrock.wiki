@@ -23,6 +23,9 @@
 
 2. Device Twin
 
+![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
+Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+
 * Open Source - https://docs.edgexfoundry.org/1.3/
   * MQTT - 
   * BLE - 
