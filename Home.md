@@ -7,7 +7,7 @@
 * IoT - [Atrius](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
 * Manufacturing - [Acuity Lighting](https://www.acuitybrands.com/) 
 
-2. IaC:
+2. Infrastructure as Code(IaC):
 
 * README: https://github.com/gneisstech/bedrock
 * User Interface: Command line
