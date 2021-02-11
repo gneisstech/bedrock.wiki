@@ -2,6 +2,8 @@
    
 1. Applications:
 
+* [Atrius IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius)
+
 2. Datasets: 
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
