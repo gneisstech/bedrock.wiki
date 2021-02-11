@@ -2,14 +2,6 @@
    
 1. Applications:
 
-<div>
-<iframe width="800" height="450" src="https://www.youtube.com/embed/7qm-5Hq6S6k" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
 2. Datasets: 
 
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
