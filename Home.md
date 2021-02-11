@@ -2,18 +2,18 @@
 
 * README, https://github.com/gneisstech/bedrock
 * User Interfaces, Easy Command line 
+* :heart: Open Source & Open Standards
+  * [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
+  * [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
+  * [LF AI & Data](https://lfaidata.foundation/) - https://www.amundsen.io/
 
 1. Applications:
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
 2. Datasets:
-
+![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
-* [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
 
-* :heart: Open Source & Open Standards
-
-[Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
 ## 1. Service Catalog - Build an ecosystem, not a wilderness
 
 https://github.com/gneisstech/bedrock/wiki/Dev
