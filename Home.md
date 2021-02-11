@@ -7,12 +7,11 @@
 1. Cloud: [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) Templates
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-2. Data:
-* [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
-* [LF AI & Data](https://lfaidata.foundation/) - https://www.amundsen.io/
+2. Data: [LF AI & Data](https://lfaidata.foundation/) - https://www.amundsen.io/
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 
 Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+* [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
 
 ## 1. Service Catalog - Build an ecosystem, not a wilderness
 
