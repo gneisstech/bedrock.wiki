@@ -1,6 +1,6 @@
-# 1. Service Catalog
-
 [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
+
+# 1. Service Catalog
 
 ## Auth
 
