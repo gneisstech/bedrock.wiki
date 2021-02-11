@@ -9,7 +9,7 @@
 
 2. Data:
 * [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
-* [LF AI & Data](https://lfaidata.foundation/)
+* [LF AI & Data](https://lfaidata.foundation/) - https://www.amundsen.io/
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 
 Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
