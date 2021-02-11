@@ -1,17 +1,17 @@
 # Nice Platform 
+   
+1. Applications:
+
+[![Atrius IoT](https://www.acuitybrands.com/-/media/abl/acuitybrands/images/brands/internet-of-things/atrius/home/atrius_home-hero_logo_254x198.png?h=164&w=210&la=en&hash=4401B7F3DB136E53F18DB3A56CB263BC)](https://www.youtube.com/watch?v=7qm-5Hq6S6k)
+
+2. Datasets: 
+
+![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
 * README, https://github.com/gneisstech/bedrock
 * User Interfaces, Easy Command line 
 * :heart: Open Source & Open Standards
   * Developer Experience Templates - [Backstage](https://demo.backstage.io/catalog)
-   
-1. Applications:
-
-[![Atrius IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius)](https://www.youtube.com/watch?v=7qm-5Hq6S6k)
-
-2. Datasets: 
-
-![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
 ## 1. Service Catalog - Build an ecosystem, not a wilderness
 
