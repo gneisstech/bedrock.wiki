@@ -3,8 +3,8 @@
 * README, https://github.com/gneisstech/bedrock
 * User Interfaces, Easy Command line 
 * :heart: Open Source & Open Standards
-  * Developer Experience Templates - [Spotify Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/)
-    * [Backstage Demo](https://demo.backstage.io/catalog)  
+  * Developer Experience Templates - [Backstage](https://demo.backstage.io/catalog)
+    * [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
   * Premises - [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
   * Data - [LF AI & Data](https://lfaidata.foundation/) - https://www.amundsen.io/
 
