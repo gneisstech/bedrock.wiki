@@ -62,7 +62,15 @@ https://storage.googleapis.com/wf-techradar-prod/index.html
 
 ## Design 
 
-https://github.com/plantuml-stdlib/C4-PlantUML
+* https://github.com/plantuml-stdlib/C4-PlantUML
+
+* **Developer Experience Products:**
+  * GitHub - https://githubuniverse.com/ & https://github.com/features
+  * GitLab - https://about.gitlab.com/company/#about-us
+  * Sourcegraph - https://about.sourcegraph.com/about/
+
+* **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
 
 ### 1. Strategic
 
