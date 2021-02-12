@@ -28,6 +28,7 @@ https://github.com/lynnlangit/learning-cloud
 ## Containers
 
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
+2. .NET - https://devblogs.microsoft.com/dotnet/staying-safe-with-dotnet-containers/
 
 ## Pipelines
 
