@@ -5,8 +5,7 @@
 ## Dataset
 
 * https://www.amundsen.io/
-  * [LF AI & Data](https://lfaidata.foundation/)
-
+  
 # 2. Open Standards
 
 ## Entities
@@ -48,7 +47,9 @@ Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
     * https://wiki.lfedge.org/display/LE/LF+Edge
     * https://github.com/lf-edge/edge-containers
     * https://www.edgexfoundry.org/software/platform/
-    
+
+  * [LF AI & Data](https://lfaidata.foundation/)
+  
 - Kube
   * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
 
