@@ -91,7 +91,7 @@ Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * https://github.com/endjin/dotnet-adr
     * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
 
-* **Developer Experience Products:**
+* Developer Experience Products:
   * GitHub - https://githubuniverse.com/ & https://github.com/features
   * GitLab - https://about.gitlab.com/company/#about-us
   * Sourcegraph - https://about.sourcegraph.com/about/
