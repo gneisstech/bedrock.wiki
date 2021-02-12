@@ -65,13 +65,6 @@ Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 ## ADRs
 
-- [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-
-- [Templates](https://github.com/npryce/adr-tools)
-
-  * https://github.com/endjin/dotnet-adr
-    * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
-
 ## Operations
 
 - [Public Post-mortems](https://github.com/danluu/post-mortems)
@@ -91,6 +84,12 @@ Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 * UML:
   * https://github.com/plantuml-stdlib/C4-PlantUML
+
+* ADRs:
+  * [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+  * [Templates](https://github.com/npryce/adr-tools)
+  * https://github.com/endjin/dotnet-adr
+    * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
 
 * **Developer Experience Products:**
   * GitHub - https://githubuniverse.com/ & https://github.com/features
