@@ -27,10 +27,10 @@ https://github.com/gneisstech/bedrock/wiki/Apps
 
 https://github.com/gneisstech/bedrock/wiki/Observability 
 
+### 3. Tech Docs - Easy to Write, Maintain, Find & Use
+
+https://github.com/gneisstech/bedrock/wiki/Learning
+
 ### 3. Kubernetes - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock
-
-### 4. Tech Docs - Easy to Write, Maintain, Find & Use
-
-https://github.com/gneisstech/bedrock/wiki/Learning
