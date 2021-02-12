@@ -31,6 +31,6 @@ https://github.com/gneisstech/bedrock/wiki/Observability
 
 https://github.com/gneisstech/bedrock/wiki/Learning
 
-### 3. Kubernetes - Manage your services, not clusters
+### 4. Infrastructure - Manage your services, not clusters
 
 https://github.com/gneisstech/bedrock
