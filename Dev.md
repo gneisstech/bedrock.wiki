@@ -3,8 +3,6 @@
 ## Auth
 
 ## Dataset
-
-* https://www.amundsen.io/
   
 # 2. Open Standards
 
@@ -57,21 +55,9 @@ Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 ## Radar
 
-https://github.com/zalando/tech-radar
-
-https://storage.googleapis.com/wf-techradar-prod/index.html
+* https://www.amundsen.io/
 
 ## Design 
-
-* https://github.com/plantuml-stdlib/C4-PlantUML
-
-* **Developer Experience Products:**
-  * GitHub - https://githubuniverse.com/ & https://github.com/features
-  * GitLab - https://about.gitlab.com/company/#about-us
-  * Sourcegraph - https://about.sourcegraph.com/about/
-
-* **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-     -> [Upmo Dev](https://upmo.com/dev/)
 
 ### 1. Strategic
 
@@ -96,5 +82,18 @@ https://storage.googleapis.com/wf-techradar-prod/index.html
 
 ## References
 
-[Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
+* [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
 
+* https://github.com/zalando/tech-radar
+
+* https://storage.googleapis.com/wf-techradar-prod/index.html
+
+* https://github.com/plantuml-stdlib/C4-PlantUML
+
+* **Developer Experience Products:**
+  * GitHub - https://githubuniverse.com/ & https://github.com/features
+  * GitLab - https://about.gitlab.com/company/#about-us
+  * Sourcegraph - https://about.sourcegraph.com/about/
+
+* **Open Software Design** - Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
