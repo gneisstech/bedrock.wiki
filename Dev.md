@@ -1,4 +1,4 @@
-# 1. Service Catalog
+# 1. Service Catalog - Build an ecosystem, not a wilderness
 
 ## Auth
 
