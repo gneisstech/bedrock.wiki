@@ -1,7 +1,5 @@
 # Architecture
 
-[Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architecture/202102ArchitecturePrinciples.pdf)
-
 Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
 
 Business people and developers must work together daily throughout the project. 
@@ -19,6 +17,8 @@ Simplicity—the art of maximizing the amount of work not done—is essential.
 The best architectures, requirements, and designs emerge from self-organizing teams.
 
 At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
+
+Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architecture/202102ArchitecturePrinciples.pdf)
 
 **Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
 
