@@ -1,5 +1,25 @@
 Application modernization around developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
 
+## Steering Changes
+![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
+
+Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.meetup.com/DevOps-Lisbon/events/271172214/)
+
+We have CRAWL, WALK & RUN journey ahead of us, building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
+
+- **Process** - Design & Decisions
+  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
+    * -> TODO
+
+(TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
+
+- **Progress** - Insights & Research
+  * Models:
+    * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
+  * [GitHub](https://github.com/enterprise#github-one)
+  * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
+![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
+![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
 ## Containers
 
