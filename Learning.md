@@ -564,6 +564,10 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 
 - [containers-from-scratch](https://github.com/lizrice/containers-from-scratch/blob/master/main.go)  
 
+# Kubernetes Failure Stories
+
+- https://k8s.af/
+
 # Kubernetes
 
 - [Docs](https://kubernetes.io/docs/home/)
