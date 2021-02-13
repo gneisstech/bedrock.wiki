@@ -1,5 +1,7 @@
 # Architecture
 
+## Principles
+
 Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
 
 Business people and developers must work together daily throughout the project. 
@@ -21,6 +23,10 @@ The best architectures, requirements, and designs emerge from self-organizing te
 At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
 Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architecture/202102ArchitecturePrinciples.pdf)
+
+## Resilience
+
+[Resilience engineering](Resilience engineering)
 
 ## System
 
