@@ -8,8 +8,10 @@
 * Manufacturing - [Acuity Lighting](https://www.acuitybrands.com/) 
 
 2. Infrastructure as Code(IaC):
-
-* README: https://github.com/gneisstech/bedrock
+* Cloud SDK: Command Line Interface
+* Cloud Shell
+* K8S
+  
 * User Interface: Command line
 * :heart: : Open Source & Open Standards
 
@@ -33,4 +35,4 @@ https://github.com/gneisstech/bedrock/wiki/Learn
 
 ### 4. Infrastructure - Manage your services, not clusters
 
-https://github.com/gneisstech/bedrock
+README: https://github.com/gneisstech/bedrock
