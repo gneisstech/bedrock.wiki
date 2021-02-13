@@ -36,7 +36,7 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.me
 
 **Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
 
-We have CRAWL, WALK & RUN journey ahead of us, building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
+CRAWL, WALK & RUN journey ahead, Building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
 
 - **Process** - Design & Decisions
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
