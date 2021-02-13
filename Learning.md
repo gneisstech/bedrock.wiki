@@ -22,6 +22,11 @@ At regular intervals, the team reflects on how to become more effective, then tu
 
 Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architecture/202102ArchitecturePrinciples.pdf)
 
+## Ackoff
+
+[Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
+[Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
+
 ## Steering Changes
 
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
