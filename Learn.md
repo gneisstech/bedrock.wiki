@@ -26,7 +26,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 ## Resilience
 
-[Resilience engineering](Resilience engineering)
+[Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md)
 
 ## System
 
