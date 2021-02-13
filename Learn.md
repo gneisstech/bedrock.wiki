@@ -24,9 +24,10 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 ## System
 
-[Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
-
 [Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
+  * [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
+  * [If Russ Ackoff had given a TED Talk...](https://www.youtube.com/watch?v=OqEeIG8aPPk)
+  * [Systems Thinking Speech by Dr. Russell Ackoff](https://www.youtube.com/watch?v=EbLh7rZ3rhU)
 
 ## Steering Changes
 
