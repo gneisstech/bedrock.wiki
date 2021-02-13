@@ -8,8 +8,8 @@
 * Manufacturing - [Acuity Lighting](https://www.acuitybrands.com/) 
 
 2. Infrastructure as Code(IaC):
-* Cloud Shell: Command Line Interface
-* K8S
+* Cloud Shell Command Line Interface
+* Kubernetes Apps
   
 * User Interface: Command line
 * :heart: : Open Source & Open Standards
