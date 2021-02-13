@@ -2,6 +2,7 @@
 
 Architecture:
 
+* Monolith - </>
 * Microservices - https://github.com/lightstep/hipster-shop#see-telemetry-data-in-lightstep
 
 **TODO:**
