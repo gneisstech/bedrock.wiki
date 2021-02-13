@@ -17,23 +17,23 @@ Acuity Brands is looking for software engineers to join our Platform team. The t
 * Mentor and provide guidance to less experienced team members
 
 **Minimum Qualifications:**
-5+ years of professional software development experience in languages such as C++, Java, C#, Python & Bash.
-Great communication skills and a willingness to pair program, brainstorm, engage & collaborate with teammates in problem solving
-Experience with running, operating, and maintaining production systems
-Experience building infrastructure automation
-Experience working with the Linux operating system
-Experience with software design
+* 5+ years of professional software development experience in languages such as C++, Java, C#, Python & Bash
+* Great communication skills and a willingness to pair program, brainstorm, engage & collaborate with teammates in problem solving
+* Experience with running, operating, and maintaining production systems
+* Experience building infrastructure automation
+* Experience working with the Linux operating system
+* Experience with software design
 
 **"Nice-to-Have" Qualifications:**
-Experience working on a fully remote team
-Experience building developer tooling, including working directly with developer "customers" to design and create optimal user experiences
-Experience with Kubernetes or other container orchestration systems
-Experience building highly available systems at scale
-Security best practices, access controls & Proper storing of secrets
-Queueing and big data systems like Kafka, Spark
-Relational, Key-Value and OLAP Storage systems
-Interest in or experience with systems languages, particularly Go
-Interest and General awareness in Frontend
+* Experience working on a fully remote team
+* Experience building developer tooling, including working directly with developer "customers" to design and create optimal user experiences
+* Experience with Kubernetes or other container orchestration systems
+* Experience building highly available systems at scale
+* Security best practices, access controls & Proper storing of secrets
+* Queueing and big data systems like Kafka, Spark
+* Relational, Key-Value and OLAP Storage systems
+* Interest in or experience with systems languages, particularly Go
+* Interest and General awareness in Frontend
 
 **Who We Are:**
  
