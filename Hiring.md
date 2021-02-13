@@ -1,4 +1,4 @@
-# Currently Hiring
+## Currently Hiring
 
 **Senior Software Engineer, Platform**
 
