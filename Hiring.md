@@ -41,7 +41,9 @@ Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology compan
 
 ## Research & Experiments 
 
-Staff Engineering Roles - https://staffeng.com/ 
+Staff Engineering Roles
+
+* https://staffeng.com/ 
 
 "I was dissatisfied with traditional hiring. You get tons of CVs, can't possibly interview everyone so choose some with prestigious employers/education and relevant keywords."
 
