@@ -26,6 +26,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 [Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
   * [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
+  * [Idealized Design, Systems Thinking, and a Model for OutlierInnovation, by Dr. Russell Ackoff](https://www.youtube.com/watch?v=spm2HUxgI30)
   * [If Russ Ackoff had given a TED Talk...](https://www.youtube.com/watch?v=OqEeIG8aPPk)
   * [Systems Thinking Speech by Dr. Russell Ackoff](https://www.youtube.com/watch?v=EbLh7rZ3rhU)
 
