@@ -22,7 +22,7 @@ At regular intervals, the team reflects on how to become more effective, then tu
 
 Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architecture/202102ArchitecturePrinciples.pdf)
 
-## Ackoff
+## Systems
 
 [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
 
