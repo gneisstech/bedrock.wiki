@@ -1,8 +1,8 @@
 ## Currently Hiring
 
-**Senior Software Engineer, Platform Team**
+**Senior Software Engineer, Platform Engineering**
 
-**Principal Software Engineer, Platform Team**
+**Principal Software Engineer, Platform Engineering**
 
 Acuity Brands is looking for software engineers to join our Platform team. The team is responsible for enabling our engineering teams with the capability to ship changes frequently and confidently. On this team, you’ll collaborate across organizations to deliver the best possible developer experience for all engineers. Our ideal engineer is able to think holistically about applications, backend and infrastructure architecture, scalability, monitoring, and reliability.
  
