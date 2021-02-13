@@ -30,7 +30,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
   * [If Russ Ackoff had given a TED Talk...](https://www.youtube.com/watch?v=OqEeIG8aPPk)
   * [Systems Thinking Speech by Dr. Russell Ackoff](https://www.youtube.com/watch?v=EbLh7rZ3rhU)
 
-## Steering Changes - CRAWL, WALK & RUN journey
+## Steering Changes - CRAWL, WALK & RUN
 **Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
 
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
