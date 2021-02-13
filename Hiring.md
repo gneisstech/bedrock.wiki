@@ -41,4 +41,6 @@ Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology compan
 
 ## Research & Experiments 
 
-* https://twitter.com/RachCarrell/status/1360214437509038081
+"I was dissatisfied with traditional hiring. You get tons of CVs, can't possibly interview everyone so choose some with prestigious employers/education and relevant keywords."
+
+* THREAD - https://twitter.com/RachCarrell/status/1360214437509038081
