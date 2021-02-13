@@ -37,6 +37,17 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
   * [Systems Thinking Speech by Dr. Russell Ackoff](https://www.youtube.com/watch?v=EbLh7rZ3rhU)
 
 ## Steering Changes - CRAWL, WALK & RUN
+
+**Context**
+  * [GitHub](https://github.com/enterprise#github-one)
+  * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
+![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
+![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
+
+- Insights & Research
+  * Models:
+    * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
+
 **Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
 
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
@@ -50,14 +61,6 @@ Building on community learning from design & development to infrastructure & app
     * -> TODO
 
 (TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
-
-- **Progress** - Insights & Research
-  * Models:
-    * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
-  * [GitHub](https://github.com/enterprise#github-one)
-  * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
-![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
-![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
 ## Cloud
 
