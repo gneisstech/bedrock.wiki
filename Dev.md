@@ -75,6 +75,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 ## References
 
 * Developer Experience:
+  * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
   * [Backstage Open Source](https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/) 
 
 * Radar: 
