@@ -25,6 +25,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 ## Ackoff
 
 [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
+
 [Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
 
 ## Steering Changes
