@@ -10,6 +10,8 @@ Building on community learning from design & development to infrastructure & app
   * [If Russ Ackoff had given a TED Talk...](https://www.youtube.com/watch?v=OqEeIG8aPPk)
   * [Systems Thinking Speech by Dr. Russell Ackoff](https://www.youtube.com/watch?v=EbLh7rZ3rhU)
 
+[Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
+
 ## Principles
 
 Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
