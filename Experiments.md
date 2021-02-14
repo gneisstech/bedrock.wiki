@@ -2,9 +2,9 @@
   
 **1. GitLab:**
 
-* https://docs.gitlab.com/ee/README.html
-* https://docs.gitlab.com/ee/user/project/clusters/
-* https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
+* README - https://docs.gitlab.com/ee/README.html
+* Kubernetes - https://docs.gitlab.com/ee/user/project/clusters/
+* Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
 **2. GitHub & Azure DevOps:**
 
