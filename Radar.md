@@ -1,13 +1,13 @@
-### Developer Experience Products:
-  * GitHub - https://githubuniverse.com/ & https://github.com/features
-  * GitLab - https://about.gitlab.com/company/#about-us
-  * Sourcegraph - https://about.sourcegraph.com/about/
-  * Open Software Design:
-    * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+## Developer Experience Products
+
+* GitHub - https://githubuniverse.com/ & https://github.com/features
+* GitLab - https://about.gitlab.com/company/#about-us
+* Sourcegraph - https://about.sourcegraph.com/about/
+* Open Software Design:
+  * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
 
-
-### Things
+## Things
 
 1. Digital Twin
 
@@ -25,11 +25,11 @@
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
-### Data
+## Data
 
 * https://www.amundsen.io/
 
-### Cloud & Edge
+## Cloud & Edge
 
 - Linux Foundation - [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
   * https://stateoftheedge.com/
@@ -42,7 +42,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 - Kube
   * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
 
-### Telemetry
+## Telemetry
 
 * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
 * Specification - https://github.com/open-telemetry/opentelemetry-specification
