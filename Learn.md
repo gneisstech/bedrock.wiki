@@ -50,7 +50,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
 
-CI/CD - https://stackoverflow.blog/2021/01/19/fulfilling-the-promise-of-ci-cd/
+* https://stackoverflow.blog/2021/01/19/fulfilling-the-promise-of-ci-cd/
 
 **Models**
   * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
