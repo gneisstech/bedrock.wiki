@@ -4,7 +4,11 @@
 
 **Principal Software Engineer, Platform Engineering**
 
-Acuity Brands is looking for software engineers to join our Platform team. The team is responsible for enabling our engineering teams with the capability to ship changes frequently and confidently. On this team, you’ll collaborate across organizations to deliver the best possible developer experience for all engineers. Our ideal engineer is able to think holistically about applications, backend and infrastructure architecture, scalability, monitoring, and reliability.
+Acuity Brands is the leading industrial technology company in North America and Europe. We are in the midst of a technology transformation in our quest to become the most important industrial technology company in the world. You will have the opportunity to have an outsized impact on the company while working with a stellar leadership team with deep experience driving vale in companies ranging from startups to Fortune 1.
+
+The Platform team is responsible for enabling our engineering teams with the capability to ship changes frequently and confidently. This team is focused on building a cloud agnostic platform, though we are currently on Azure.
+
+On this team, you’ll collaborate across organizations to deliver the best possible developer experience for all engineers. You’ll work on problems that matter; defining what intelligent buildings are and will be in the future, bringing together building controls and cutting-edge technology with edge computing to solve problems for our customers. Our ideal engineer is able to think holistically about applications, backend and infrastructure architecture, scalability, monitoring, and reliability.
  
 **Responsibilities:**
 * Develop and maintain our core platform with a product mindset
