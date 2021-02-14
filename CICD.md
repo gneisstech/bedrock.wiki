@@ -30,3 +30,5 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 https://stackoverflow.blog/2021/01/19/fulfilling-the-promise-of-ci-cd/
 
 https://docs.gitlab.com/ee/topics/autodevops/
+
+https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
