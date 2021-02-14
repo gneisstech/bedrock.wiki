@@ -2,7 +2,8 @@
   
 **1. GitLab:**
 
-* https://docs.gitlab.com/ee/topics/autodevops/
+* https://docs.gitlab.com/ee/README.html
+* https://docs.gitlab.com/ee/user/project/clusters/
 * https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
 **2. GitHub & Azure DevOps:**
