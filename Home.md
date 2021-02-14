@@ -8,7 +8,6 @@
 2. Infrastructure as Code(IaC):
 * Kubernetes Apps
 * User Interface: Shell Command Line Interface
-  * [Backstage Developer Experience](https://backstage.io/demos)
 * :heart: : Open Source & Open Standards
 
 ## Developer Experience Templates
