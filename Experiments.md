@@ -6,8 +6,8 @@
 * Kubernetes - https://docs.gitlab.com/ee/user/project/clusters/
 * Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
-**2. GitHub & Azure DevOps:**
-
+**2. GitHub, Azure, and Visual Studio (presumably also VSCode):**
+* TODO 
 
 ## Hiring
 
