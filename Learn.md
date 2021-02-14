@@ -1,4 +1,4 @@
-Building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the hyperscalers in cloud-native applications and business capabilities.
+Building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
 
 # Architecture
 
@@ -54,8 +54,6 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
 
 Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.meetup.com/DevOps-Lisbon/events/271172214/)
-
-Building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
 
 - **Process** - Design & Decisions
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
