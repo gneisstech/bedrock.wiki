@@ -22,6 +22,7 @@ On this team, you’ll collaborate across organizations to deliver the best poss
 
 **Minimum Qualifications:**
 * 5+ years of professional software development experience in languages such as C++, Java, C#, Python & Bash
+* Experience with Kubernetes or other container orchestration systems
 * Experience with running, operating, and maintaining production systems
 * Experience building infrastructure automation
 * Experience working with the Linux operating system
@@ -31,7 +32,6 @@ On this team, you’ll collaborate across organizations to deliver the best poss
 **"Nice-to-Have" Qualifications:**
 * Experience working on a fully remote team
 * Experience building developer tooling, including working directly with developer "customers" to design and create optimal user experiences
-* Experience with Kubernetes or other container orchestration systems
 * Experience building highly available systems at scale
 * Security best practices, access controls & Proper storing of secrets
 * Queueing and big data systems like Kafka, Spark
