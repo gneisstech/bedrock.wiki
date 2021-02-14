@@ -9,7 +9,7 @@
 **2. GitHub, Azure, and VS(Studio & Code):**
 * TODO 
 
-## Hiring
+## IC Path
 
 * ["Staff Engineer"](https://staffeng.com/)
 
