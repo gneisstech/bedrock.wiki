@@ -12,6 +12,8 @@ Building on community learning from design & development to infrastructure & app
 
 [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
 
+  * https://ti.to/bredemeyer/softwarearchitecturebundlespring2021/with/software-architecture-workshop-bundle-limited-early-enrollment
+
 ## Principles
 
 Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
