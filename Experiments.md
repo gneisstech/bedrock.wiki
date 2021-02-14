@@ -7,7 +7,7 @@
 
 ## DevOps
   
-GitLab:
+**GitLab:**
 
 * https://docs.gitlab.com/ee/topics/autodevops/
 * https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
