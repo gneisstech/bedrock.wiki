@@ -1,8 +1,8 @@
 ## Currently Hiring
 
-**Senior Software Engineer, Platform Engineering**
+**Senior Software Engineer, Platform Team**
 
-**Principal Software Engineer, Platform Engineering**
+**Principal Software Engineer, Platform Team**
 
 Acuity Brands is the leading industrial technology company in North America and Europe. We are in the midst of a technology transformation in our quest to become the most important industrial technology company in the world. You will have the opportunity to have an outsized impact on the company while working with a stellar leadership team with deep experience driving vale in companies ranging from startups to Fortune 1.
 
