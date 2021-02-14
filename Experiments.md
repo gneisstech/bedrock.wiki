@@ -1,11 +1,11 @@
 ## DevOps
   
-**GitLab:**
+**1. GitLab:**
 
 * https://docs.gitlab.com/ee/topics/autodevops/
 * https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
-**GitHub & Azure DevOps:**
+**2. GitHub & Azure DevOps:**
 
 
 ## Hiring
