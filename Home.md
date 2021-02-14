@@ -1,5 +1,3 @@
-# Nice Platform 
-   
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
 1. Bring your own application: 
