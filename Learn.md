@@ -249,7 +249,11 @@ helm dependency update
 helm install -f backstage-mydomain.yaml --namespace demos --create-namespace backstage .
 ```
 
-For Reference https://backstage.io/docs/getting-started/deployment-helm 
+For Reference:
+
+* [Backstage Developer Experience](https://backstage.io/demos)
+
+* [Backstage Deployment](https://backstage.io/docs/getting-started/deployment-helm) 
 
 ## Build & Deploy Sample Charts
 
