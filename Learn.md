@@ -1,5 +1,13 @@
 # Architecture
 
+## System
+
+[Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
+  * [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
+  * [Idealized Design, Systems Thinking, and a Model for OutlierInnovation, by Dr. Russell Ackoff](https://www.youtube.com/watch?v=spm2HUxgI30)
+  * [If Russ Ackoff had given a TED Talk...](https://www.youtube.com/watch?v=OqEeIG8aPPk)
+  * [Systems Thinking Speech by Dr. Russell Ackoff](https://www.youtube.com/watch?v=EbLh7rZ3rhU)
+
 ## Principles
 
 Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
@@ -27,14 +35,6 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 ## Resilience
 
 [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md)
-
-## System
-
-[Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
-  * [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
-  * [Idealized Design, Systems Thinking, and a Model for OutlierInnovation, by Dr. Russell Ackoff](https://www.youtube.com/watch?v=spm2HUxgI30)
-  * [If Russ Ackoff had given a TED Talk...](https://www.youtube.com/watch?v=OqEeIG8aPPk)
-  * [Systems Thinking Speech by Dr. Russell Ackoff](https://www.youtube.com/watch?v=EbLh7rZ3rhU)
 
 ## Steering Changes - CRAWL, WALK & RUN
 
