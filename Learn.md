@@ -1,3 +1,5 @@
+Building on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the hyperscalers in cloud-native applications and business capabilities.
+
 # Architecture
 
 ## System
