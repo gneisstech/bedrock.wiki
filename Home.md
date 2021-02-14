@@ -1,6 +1,6 @@
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-1. Bring your own application: 
+1. Application: 
 
 * IoT - [Atrius](https://www.acuitybrands.com/brands/internet-of-things/atrius) (https://locuslabs.com/)
 * Manufacturing - [Acuity Lighting](https://www.acuitybrands.com/) 
