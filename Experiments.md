@@ -5,6 +5,9 @@
 * https://docs.gitlab.com/ee/topics/autodevops/
 * https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
+**GitHub & Azure DevOps:**
+
+
 ## Hiring
 
 "I was dissatisfied with traditional hiring. You get tons of CVs, can't possibly interview everyone so choose some with prestigious employers/education and relevant keywords."
