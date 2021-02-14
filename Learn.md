@@ -39,7 +39,6 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 ## Steering Changes - CRAWL, WALK & RUN
 
 **Context**
-  * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
   * [GitHub](https://github.com/enterprise#github-one)
