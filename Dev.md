@@ -6,7 +6,32 @@
   
 # 2. Open Standards
 
+* MQTT - 
+* BLE - 
+* ZIGBEE - 
+* BACNET - http://www.bacnet.org/
+* MODBUS - https://modbus.org/ 
+
 ## Entities
+  
+## Telemetry
+ 
+## Premises
+
+- Linux Foundation - [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
+  * https://stateoftheedge.com/
+    * https://wiki.lfedge.org/display/LE/LF+Edge
+    * https://github.com/lf-edge/edge-containers
+    * https://www.edgexfoundry.org/software/platform/
+
+  * [LF AI & Data](https://lfaidata.foundation/)
+  
+- Kube
+  * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
+
+# 3. Tech Docs
+
+## Radar
 
 ### Things
 
@@ -26,35 +51,14 @@
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
-* MQTT - 
-* BLE - 
-* ZIGBEE - 
-* BACNET - http://www.bacnet.org/
-* MODBUS - https://modbus.org/ 
-  
-## Telemetry
- 
-  * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
-  * Specification - https://github.com/open-telemetry/opentelemetry-specification
-
-## Premises
-
-- Linux Foundation - [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
-  * https://stateoftheedge.com/
-    * https://wiki.lfedge.org/display/LE/LF+Edge
-    * https://github.com/lf-edge/edge-containers
-    * https://www.edgexfoundry.org/software/platform/
-
-  * [LF AI & Data](https://lfaidata.foundation/)
-  
-- Kube
-  * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
-
-# 3. Tech Docs
-
-## Radar
+### Data
 
 * https://www.amundsen.io/
+
+### Telemetry
+
+* What is OpenTelemetry? - https://opentelemetry.lightstep.com/
+* Specification - https://github.com/open-telemetry/opentelemetry-specification
 
 ## Design 
 
