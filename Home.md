@@ -28,9 +28,9 @@ https://github.com/gneisstech/bedrock/wiki/Observability
 
 https://github.com/gneisstech/bedrock/wiki/Radar
 
-https://github.com/gneisstech/bedrock/wiki/Learn
-
 https://github.com/gneisstech/bedrock/wiki/Experiments
+
+https://github.com/gneisstech/bedrock/wiki/Learn
 
 https://github.com/gneisstech/bedrock/wiki/Hiring
 
