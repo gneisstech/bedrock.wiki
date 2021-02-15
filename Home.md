@@ -12,7 +12,7 @@
 
 ## Developer Experience Templates
 
-### 1. Application Development & Service Catalog - Build an ecosystem, not a wilderness
+### 1. Application Development - Build an ecosystem, not a wilderness
 
 * https://github.com/gneisstech/bedrock/wiki/Apps
 * https://github.com/gneisstech/bedrock/wiki/Dev
