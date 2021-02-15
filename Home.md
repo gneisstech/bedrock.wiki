@@ -30,6 +30,8 @@ https://github.com/gneisstech/bedrock/wiki/Radar
 
 https://github.com/gneisstech/bedrock/wiki/Learn
 
+https://github.com/gneisstech/bedrock/wiki/Hiring
+
 ### 4. Infrastructure - Manage your services, not clusters
 
 README: https://github.com/gneisstech/bedrock
