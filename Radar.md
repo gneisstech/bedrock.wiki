@@ -3,6 +3,10 @@
 * GitHub - https://githubuniverse.com/ & https://github.com/features
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph - https://about.sourcegraph.com/about/
+* Applications - https://kubevela.io/#/
+
+## Design
+
 * Open Software Design:
   * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
      -> [Upmo Dev](https://upmo.com/dev/)
