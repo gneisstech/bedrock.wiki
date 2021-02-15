@@ -34,4 +34,4 @@ README: https://github.com/gneisstech/bedrock
 
 ---
 
-https://github.com/gneisstech/bedrock/wiki/Hiring
+Contributors - https://github.com/gneisstech/bedrock/wiki/Hiring
