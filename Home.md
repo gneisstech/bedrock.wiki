@@ -14,28 +14,24 @@
 
 ### 1. Service Catalog - Build an ecosystem, not a wilderness
 
-Application:
+Application Development:
 
-https://github.com/gneisstech/bedrock/wiki/Apps
-
-https://github.com/gneisstech/bedrock/wiki/Dev
+* https://github.com/gneisstech/bedrock/wiki/Apps
+* https://github.com/gneisstech/bedrock/wiki/Dev
 
 ### 2. Software Templates - Standards can set you free
 
 DevOps:
 
-https://github.com/gneisstech/bedrock/wiki/CICD
-
-https://github.com/gneisstech/bedrock/wiki/Observability 
+* https://github.com/gneisstech/bedrock/wiki/CICD
+* https://github.com/gneisstech/bedrock/wiki/Observability 
 
 ### 3. Tech Docs - Easy to Write, Maintain, Find & Use
 
-https://github.com/gneisstech/bedrock/wiki/Radar
-
-https://github.com/gneisstech/bedrock/wiki/Experiments
-
-https://github.com/gneisstech/bedrock/wiki/Learn
-
+* https://github.com/gneisstech/bedrock/wiki/Radar
+* https://github.com/gneisstech/bedrock/wiki/Experiments
+* https://github.com/gneisstech/bedrock/wiki/Learn
+---
 https://github.com/gneisstech/bedrock/wiki/Hiring
 
 ### 4. Infrastructure - Manage your services, not clusters
