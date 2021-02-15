@@ -3,7 +3,7 @@
 * GitHub - https://githubuniverse.com/ & https://github.com/features
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph - https://about.sourcegraph.com/about/
-* Applications - https://kubevela.io/#/
+* Applications - https://kubevela.io/
 
 ## Design
 
