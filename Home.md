@@ -12,16 +12,12 @@
 
 ## Developer Experience Templates
 
-### 1. Service Catalog - Build an ecosystem, not a wilderness
-
-Application Development:
+### 1. Application Development, Service Catalog - Build an ecosystem, not a wilderness
 
 * https://github.com/gneisstech/bedrock/wiki/Apps
 * https://github.com/gneisstech/bedrock/wiki/Dev
 
-### 2. Software Templates - Standards can set you free
-
-DevOps:
+### 2. DevOps, Software Templates - Standards can set you free
 
 * https://github.com/gneisstech/bedrock/wiki/CICD
 * https://github.com/gneisstech/bedrock/wiki/Observability 
@@ -31,7 +27,9 @@ DevOps:
 * https://github.com/gneisstech/bedrock/wiki/Radar
 * https://github.com/gneisstech/bedrock/wiki/Experiments
 * https://github.com/gneisstech/bedrock/wiki/Learn
+
 ---
+
 https://github.com/gneisstech/bedrock/wiki/Hiring
 
 ### 4. Infrastructure - Manage your services, not clusters
