@@ -14,13 +14,17 @@
 
 ### 1. Service Catalog - Build an ecosystem, not a wilderness
 
+Application:
+
+https://github.com/gneisstech/bedrock/wiki/Apps
+
 https://github.com/gneisstech/bedrock/wiki/Dev
 
 ### 2. Software Templates - Standards can set you free
 
-https://github.com/gneisstech/bedrock/wiki/CICD
+DevOps:
 
-https://github.com/gneisstech/bedrock/wiki/Apps
+https://github.com/gneisstech/bedrock/wiki/CICD
 
 https://github.com/gneisstech/bedrock/wiki/Observability 
 
