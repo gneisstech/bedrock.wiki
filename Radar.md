@@ -3,8 +3,8 @@
 * GitHub - https://githubuniverse.com/ & https://github.com/features
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph - https://about.sourcegraph.com/about/
-* Applications - https://kubevela.io/
 * Backstage Open Source - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
+* Applications - https://kubevela.io/
 
 ## Design
 
