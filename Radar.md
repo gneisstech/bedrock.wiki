@@ -62,7 +62,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 - [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
-## 
+## Tooling for technology decisions
 
 * Developer Experience:
   * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
