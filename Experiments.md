@@ -1,10 +1,13 @@
-## DevOps
+## DevOps for Cloud Native Architecture
   
 **1. GitLab:**
 
 * README - https://docs.gitlab.com/ee/README.html
 * Kubernetes - https://docs.gitlab.com/ee/user/project/clusters/
 * Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
+
+**2. GitHub, Azure, and VS(Studio & Code):**
+* TODO 
 
 ## Contributors
 
@@ -13,9 +16,6 @@
 
 1. https://github.com/gneisstech/bedrock/wiki/Hiring
 2. https://github.com/sponsors
-
-**2. GitHub, Azure, and VS(Studio & Code):**
-* TODO 
 
 ## IC Path
 
