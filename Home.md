@@ -7,8 +7,8 @@
 
 2. Infrastructure-as-Code (IaC):
 * Kubernetes Apps
-* User Interface: Shell Command Line Interface
-* :heart: : Open Source & Open Standards
+* Shell Command Line Interface
+* :heart: Open Source & Open Standards
 
 ## Developer Experience Templates
 
@@ -34,4 +34,7 @@ README: https://github.com/gneisstech/bedrock
 
 ---
 
-Contributors - https://github.com/gneisstech/bedrock/wiki/Hiring
+Contributors:
+
+1. https://github.com/gneisstech/bedrock/wiki/Hiring
+2. https://github.com/sponsors
