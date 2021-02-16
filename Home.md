@@ -32,9 +32,3 @@
 
 README: https://github.com/gneisstech/bedrock
 
----
-
-Contributors:
-
-1. https://github.com/gneisstech/bedrock/wiki/Hiring
-2. https://github.com/sponsors
