@@ -33,4 +33,4 @@
 * README: https://github.com/gneisstech/bedrock
 * Infrastructure-as-Code (IaC) - other models
   * Watch this space https://www.cncf.io/blog/
-  * Name Things, bumped into https://github.com/microsoft/bedrock
+  * Bumped into after Naming https://github.com/microsoft/bedrock
