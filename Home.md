@@ -32,6 +32,6 @@
 
 README: https://github.com/gneisstech/bedrock
 
-### 5. IaC - Similar Projects
+IaC:
 
 * https://github.com/microsoft/bedrock
