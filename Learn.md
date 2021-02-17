@@ -87,6 +87,7 @@ https://github.com/lynnlangit/learning-cloud
 
 New eBook: Dapr for .NET Developers "Modern, distributed systems are in, and monolithic apps are out!" 
  
+https://docs.microsoft.com/en-us/dotnet/architecture/dapr-for-net-developers/
 1. State management 
 2. Service invocation
 3. Pub/sub
@@ -94,9 +95,8 @@ New eBook: Dapr for .NET Developers "Modern, distributed systems are in, and mon
 5. Observability
 6. Secrets
 7. Dapr .NET SDK
-
-* https://docs.microsoft.com/en-us/dotnet/architecture/dapr-for-net-developers/
  
+
 * Sketchnote: https://cloud-skills.dev
 * Article: https://aka.ms/visual-azure-acg
 * Module: https://docs.microsoft.com/en-us/learn/modules/intro-to-azure-fundamentals/
