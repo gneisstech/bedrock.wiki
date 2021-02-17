@@ -683,6 +683,7 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 --- 
 - Google - https://github.com/GoogleContainerTools
   * [Go](https://github.com/google/go-containerregistry)
+  * [ko](https://cloud.google.com/blog/topics/developers-practitioners/ship-your-go-applications-faster-cloud-run-ko)
 - Azure
   * [.NET] - https://www.dotnetcurry.com/aspnet-core/kubernetes-for-developers
   * [.NET] - https://dev.to/mcklmt/build-and-deploy-net-5-app-with-github-actions-1de
