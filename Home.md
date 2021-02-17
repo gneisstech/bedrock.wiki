@@ -32,5 +32,5 @@
 
 * README: https://github.com/gneisstech/bedrock
 * Keeping up to date
-  * Watch this space https://www.cncf.io/blog/
-  * Bumped into after Naming https://github.com/microsoft/bedrock
+  * Open Source - Watch this space https://www.cncf.io/blog/
+  * Providers - Bumped into after Naming https://github.com/microsoft/bedrock
