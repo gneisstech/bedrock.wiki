@@ -75,6 +75,12 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.me
 
 https://github.com/lynnlangit/learning-cloud
 
+### Azure
+
+Sketchnote: https://cloud-skills.dev
+Article: https://aka.ms/visual-azure-acg
+Module: https://docs.microsoft.com/en-us/learn/modules/intro-to-azure-fundamentals/
+
 ## Containers
 
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
