@@ -22,6 +22,6 @@
 
 * https://github.com/sponsors
 
-## IC Path
+## Careers
 
 * ["Staff Engineer"](https://staffeng.com/)
