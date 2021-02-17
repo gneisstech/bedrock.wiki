@@ -31,6 +31,6 @@
 ### 4. Infrastructure - Manage your services, not clusters
 
 * README: https://github.com/gneisstech/bedrock
-* Infrastructure-as-Code (IaC) - other models
+* Keeping up to date
   * Watch this space https://www.cncf.io/blog/
   * Bumped into after Naming https://github.com/microsoft/bedrock
