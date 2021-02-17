@@ -46,6 +46,10 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 [How to design a good API and why it matters](https://dl.acm.org/doi/10.1145/1176617.1176622)
 
+## Deployment
+
+[SemVer.org](https://semver.org/)
+
 ## Steering Changes - CRAWL, WALK & RUN
 
 “DORA 4” metrics are highly correlated with business performance. 1. deployment frequency, 2. lead time for changes, 3. time to restore service, and 4. change failure rate.
