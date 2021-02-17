@@ -32,6 +32,6 @@
 
 README: https://github.com/gneisstech/bedrock
 
-### 5. IaC - Open Source
+### 5. IaC - Similar Projects
 
 * https://github.com/microsoft/bedrock
