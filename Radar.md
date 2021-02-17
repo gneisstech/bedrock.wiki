@@ -36,6 +36,8 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 ## Cloud & Edge
 
+- https://www.cncf.io/blog/
+
 - Linux Foundation - [LF Edge](https://www.linuxfoundation.org/en/press-release/the-linux-foundation-launches-new-lf-edge-to-establish-a-unified-open-source-framework-for-the-edge/)
   * https://stateoftheedge.com/
     * https://wiki.lfedge.org/display/LE/LF+Edge
