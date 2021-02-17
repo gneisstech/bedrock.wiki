@@ -23,8 +23,6 @@
 
 ### Currently Hiring
 
-### Hiring
-
 **Senior Software Engineer, Platform Team**
 
 **Principal Software Engineer, Platform Team**
