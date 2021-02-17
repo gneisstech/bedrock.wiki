@@ -15,7 +15,10 @@
 * Thread, https://twitter.com/RachCarrell/status/1360214437509038081
 
 1. https://github.com/gneisstech/bedrock/wiki/Hiring
-2. https://github.com/sponsors
+
+### Sponsorship
+
+* https://github.com/sponsors
 
 ## IC Path
 
