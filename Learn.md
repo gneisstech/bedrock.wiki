@@ -682,7 +682,9 @@ Running https://github.com/gneisstech/bedrock/blob/main/recipes/deploy_environme
 
 --- 
 - Google 
+
 "ko is an open-source tool developed at Google that helps you build container images from Go programs and push them to container registries ... ko does its job without requiring you to write a Dockerfile or even install Docker itself on your machine."
+
   * [ko](https://cloud.google.com/blog/topics/developers-practitioners/ship-your-go-applications-faster-cloud-run-ko)
   * https://github.com/GoogleContainerTools
 - Azure
