@@ -32,6 +32,6 @@
 
 README: https://github.com/gneisstech/bedrock
 
-IaC:
+Infrastructure-as-Code (IaC) Projects:
 
-* https://github.com/microsoft/bedrock
+* Microsoft - https://github.com/microsoft/bedrock
