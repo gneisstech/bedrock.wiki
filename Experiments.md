@@ -1,6 +1,6 @@
-## DevOps for Cloud Native Architecture
+## DevOps
   
-**1. GitLab:**
+**1. GitLab - Cloud Native Architecture:**
 
 * README - https://docs.gitlab.com/ee/README.html
 * Kubernetes - https://docs.gitlab.com/ee/user/project/clusters/
