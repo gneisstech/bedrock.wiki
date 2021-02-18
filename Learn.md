@@ -54,8 +54,9 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 ## Tools
 
 1. Design - Zeplin, Adobe (Figma)
-2. https://www.notion.so/
-3. https://www.atlassian.com/ 
+2. SRE - https://www.datadoghq.com/ https://lightstep.com/ 
+3. https://www.notion.so/
+4. https://www.atlassian.com/ 
 
 ## Steering Changes - CRAWL, WALK & RUN
 
