@@ -70,6 +70,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
 
 * UML:
+  * https://docs.gitlab.com/ee/administration/integration/plantuml.html
   * https://github.com/plantuml-stdlib/C4-PlantUML
 
 * ADRs:
