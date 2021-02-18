@@ -78,6 +78,8 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * https://github.com/endjin/dotnet-adr
     * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
 
+* Naming our project (bumped into after) https://github.com/microsoft/bedrock
+
 * More Radars: 
   * https://github.com/zalando/tech-radar
   * https://storage.googleapis.com/wf-techradar-prod/index.html
