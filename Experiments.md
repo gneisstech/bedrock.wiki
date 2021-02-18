@@ -6,8 +6,8 @@
 * Infrastructure - https://docs.gitlab.com/ee/user/project/clusters/
 * CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
-**2. GitHub - Azure, and VS(Studio & Code):**
-* TODO 
+**2. TODO, GitHub - Azure, and VS(Studio & Code):**
+* Overview - https://github.com/features 
 
 ## Contributors
 "I was dissatisfied with traditional hiring. You get tons of CVs, can't possibly interview everyone so choose some with prestigious employers/education and relevant keywords."
