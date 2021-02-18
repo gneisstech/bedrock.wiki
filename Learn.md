@@ -48,8 +48,6 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 ## Deployment
 
-### Versions
-
 [SemVer.org](https://semver.org/)
 * https://twitter.com/ahmetb/status/1362114431514071044
 
