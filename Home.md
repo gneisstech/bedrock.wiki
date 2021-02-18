@@ -31,6 +31,4 @@
 ### 4. Infrastructure - Manage your services, not clusters
 
 * README: https://github.com/gneisstech/bedrock
-* Keeping up to date
-  * Watch this space https://github.com/gneisstech/bedrock/wiki/Radar
-  * Bumped into after Naming our project https://github.com/microsoft/bedrock
+
