@@ -8,6 +8,7 @@
 
 **2. TODO, GitHub - Azure, and VS(Studio & Code):**
 * Overview - https://github.com/features 
+* Enterprise - https://github.com/enterprise#github-one
 
 ## Contributors
 "I was dissatisfied with traditional hiring. You get tons of CVs, can't possibly interview everyone so choose some with prestigious employers/education and relevant keywords."
