@@ -18,7 +18,7 @@
 
 ### Resources
 
-* http://www.ofbizian.com/
+* https://monetize.substack.com/p/open-source-eras
 * https://www.oss.fund/
 
 ## Careers
