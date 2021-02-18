@@ -2,9 +2,9 @@
   
 **1. GitLab - Cloud Native Architecture:**
 
-* README - https://docs.gitlab.com/ee/README.html
-* Kubernetes - https://docs.gitlab.com/ee/user/project/clusters/
-* Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
+* Overview - https://docs.gitlab.com/ee/README.html
+* Infrastructure - https://docs.gitlab.com/ee/user/project/clusters/
+* CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
 **2. GitHub - Azure, and VS(Studio & Code):**
 * TODO 
