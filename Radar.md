@@ -82,6 +82,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 * Naming our project (bumped into after) https://github.com/microsoft/bedrock
 
 * More Radars: 
+  * https://upmo.com/dev/radar/
   * https://github.com/zalando/tech-radar
   * https://storage.googleapis.com/wf-techradar-prod/index.html
   * https://radar.cncf.io/
