@@ -12,9 +12,14 @@
 
 ## Contributors
 
-### Sponsorship
+### GitHub Sponsorship
 
 * https://github.com/sponsors
+
+### Resources
+
+* http://www.ofbizian.com/
+* https://www.oss.fund/
 
 ## Careers
 
