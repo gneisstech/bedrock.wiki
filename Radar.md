@@ -1,3 +1,9 @@
+## Design
+
+* Open Software Design:
+  * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
+
 ## Developer Experience Products
 
 * GitHub - https://githubuniverse.com/ & https://github.com/features
@@ -5,12 +11,6 @@
 * Sourcegraph - https://about.sourcegraph.com/about/
 * Backstage Open Source - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
 * Applications - https://kubevela.io/
-
-## Design
-
-* Open Software Design:
-  * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-     -> [Upmo Dev](https://upmo.com/dev/)
 
 ## Things
 
