@@ -51,6 +51,12 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 [SemVer.org](https://semver.org/)
 * https://twitter.com/ahmetb/status/1362114431514071044
 
+## Tools
+
+1. Design - Zeplin, Adobe (Figma)
+2. https://www.notion.so/
+3. https://www.atlassian.com/ 
+
 ## Steering Changes - CRAWL, WALK & RUN
 
 “DORA 4” metrics are highly correlated with business performance. 1. deployment frequency, 2. lead time for changes, 3. time to restore service, and 4. change failure rate.
