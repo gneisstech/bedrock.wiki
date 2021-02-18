@@ -18,6 +18,7 @@
 
 ### Resources
 
+* https://github.com/dirkriehle/coss-course
 * https://monetize.substack.com/p/open-source-eras
 * https://www.oss.fund/
 
