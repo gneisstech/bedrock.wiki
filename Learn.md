@@ -62,7 +62,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 6. Collaboration - https://miro.com/ | 
 
 ### Not Using
-1. https://www.notion.so/ | https://www.atlassian.com/ | https://www.figma.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | 
+1. https://www.notion.so/ | https://www.atlassian.com/ | https://www.figma.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | https://www.jetbrains.com/space/ | https://github.com/features
 
 ## Steering Changes - CRAWL, WALK & RUN
 
