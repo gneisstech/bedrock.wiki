@@ -50,7 +50,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 * [What is Continuous Delivery?](https://continuousdelivery.com/)
 
-* [SemVer.org](https://semver.org/)
+* [Semantic Versioning](https://semver.org/)
   * https://twitter.com/ahmetb/status/1362114431514071044
 
 ## Tools
