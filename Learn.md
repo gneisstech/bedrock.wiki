@@ -56,10 +56,9 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 ### Using
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
 2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
-3. https://www.smartsheet.com/ | https://www.productplan.com/ | 
+3. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
 4. SRE - https://www.datadoghq.com/ | 
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
-6. Collaboration - https://miro.com/ | 
 
 ### Not Using
 1. https://www.notion.so/ | https://www.atlassian.com/ | https://www.figma.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | https://www.jetbrains.com/space/ | https://github.com/features
