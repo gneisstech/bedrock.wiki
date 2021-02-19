@@ -13,9 +13,10 @@
 
 ## Contributors
 
-### GitHub Sponsorship
+### Sponsorship
 
 * https://github.com/sponsors
+* https://opencollective.com/
 
 ### Resources
 
