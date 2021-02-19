@@ -30,7 +30,7 @@
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
-* [Web](https://web.dev/generic-sensor/#gravity-sensor)
+* [Sensors for Web](https://web.dev/generic-sensor/)
 
 ## Data
 
