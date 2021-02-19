@@ -53,12 +53,13 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 ## Tools
 
-1. Design - https://zeplin.io/ | https://www.adobe.com/ | https://www.figma.com/ | 
-2. https://miro.com/ | 
-3. SRE - https://www.datadoghq.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | 
-4. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
-5. https://www.notion.so/ | 
-6. https://www.atlassian.com/ | 
+1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
+2. Design - https://zeplin.io/ | https://www.adobe.com/ | https://www.figma.com/ | 
+3. https://miro.com/ | 
+4. SRE - https://www.datadoghq.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | 
+5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
+6. https://www.notion.so/ | 
+7. https://www.atlassian.com/ | 
 
 ## Steering Changes - CRAWL, WALK & RUN
 
