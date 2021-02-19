@@ -46,10 +46,12 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 [How to design a good API and why it matters](https://dl.acm.org/doi/10.1145/1176617.1176622)
 
-## Deployment
+## Continuous Delivery
 
-[SemVer.org](https://semver.org/)
-* https://twitter.com/ahmetb/status/1362114431514071044
+* [What is Continuous Delivery?](https://continuousdelivery.com/)
+
+* [SemVer.org](https://semver.org/)
+  * https://twitter.com/ahmetb/status/1362114431514071044
 
 ## Tools
 
