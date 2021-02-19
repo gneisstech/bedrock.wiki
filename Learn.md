@@ -59,7 +59,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 3. https://www.smartsheet.com/ | https://www.productplan.com/ | 
 4. SRE - https://www.datadoghq.com/ | 
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
-6. https://miro.com/ | 
+6. Collaboration - https://miro.com/ | 
 
 ### Not Using
 1. https://www.notion.so/ | https://www.atlassian.com/ | https://www.figma.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | 
