@@ -60,8 +60,8 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 4. SRE - https://www.datadoghq.com/ | 
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
-### Not Using
-1. https://www.notion.so/ | https://www.atlassian.com/ | https://www.figma.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | https://www.jetbrains.com/space/ | https://github.com/features
+### Radar
+1. https://www.microsoft.com/en-us/microsoft-viva/overview | https://www.notion.so/ | https://www.atlassian.com/ | https://www.figma.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | https://www.jetbrains.com/space/ | https://github.com/features
 
 ## Steering Changes - CRAWL, WALK & RUN
 
