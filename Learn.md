@@ -50,6 +50,8 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 * [What is Continuous Delivery?](https://continuousdelivery.com/)
 
+* https://stackoverflow.blog/2021/01/19/fulfilling-the-promise-of-ci-cd/
+
 * [Semantic Versioning](https://semver.org/)
   * https://twitter.com/ahmetb/status/1362114431514071044
 
@@ -85,8 +87,6 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
     * https://gitlab.com/groups/gitlab-org/-/epics/4358
 
 * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
-
-* https://stackoverflow.blog/2021/01/19/fulfilling-the-promise-of-ci-cd/
 
 **Models**
   * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
