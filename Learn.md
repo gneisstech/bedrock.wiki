@@ -66,7 +66,11 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
 ### Radar
-1. https://www.microsoft.com/en-us/microsoft-viva/overview | https://www.notion.so/ | https://www.atlassian.com/ | https://www.figma.com/ | https://lightstep.com/ | https://www.honeycomb.io/ | https://www.jetbrains.com/space/ | https://github.com/features
+1. https://www.microsoft.com/en-us/microsoft-viva/overview | 
+2. https://www.notion.so/ | https://www.atlassian.com/ | 
+3. https://www.figma.com/ | 
+4. https://lightstep.com/ | https://www.honeycomb.io/ | 
+5. https://www.jetbrains.com/space/ | https://github.com/features
 
 ## Steering Changes - CRAWL, WALK & RUN
 
