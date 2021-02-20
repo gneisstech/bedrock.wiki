@@ -53,6 +53,8 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 * [Semantic Versioning](https://semver.org/)
   * https://twitter.com/ahmetb/status/1362114431514071044
 
+* [microservices-demo](https://octopus.com/blog/ultimate-guide-to-k8s-microservice-deployments)
+
 ## Tools
 
 ### Using
