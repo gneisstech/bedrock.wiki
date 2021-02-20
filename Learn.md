@@ -78,6 +78,8 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 ## Steering Changes - CRAWL, WALK & RUN
 
+* [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d)  
+
 “DORA 4” metrics are highly correlated with business performance. 1. deployment frequency, 2. lead time for changes, 3. time to restore service, and 4. change failure rate.
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
@@ -89,7 +91,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
 
 **Models**
-  * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
+* ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
 
 **Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
 
