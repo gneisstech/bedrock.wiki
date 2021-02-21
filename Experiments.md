@@ -7,7 +7,6 @@
 * CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 
 **2. TODO, Microsoft - GitHub, Azure, and VS(Studio & Code):**
-* Viva - https://www.microsoft.com/en-us/microsoft-viva/overview
 * Overview - https://github.com/features 
   * Enterprise - https://github.com/enterprise#github-one
 
