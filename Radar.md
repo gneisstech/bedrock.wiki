@@ -28,6 +28,7 @@
 * Google 
   * https://www.youtube.com/watch?v=Zz6jkLYkzSQ
   * https://github.com/google/digitalbuildings 
+  * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
 2. Device Twin
 
