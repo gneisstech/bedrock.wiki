@@ -25,6 +25,10 @@
   * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
   * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
 
+* Google 
+  * https://www.youtube.com/watch?v=Zz6jkLYkzSQ
+  * https://github.com/google/digitalbuildings 
+
 2. Device Twin
 
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
