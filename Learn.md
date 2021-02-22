@@ -57,6 +57,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 * microservices-demo
   * [Deployment](https://octopus.com/blog/ultimate-guide-to-k8s-microservice-deployments)
+  * [Observability](https://github.com/lightstep/hipster-shop)
 
 ## Tools
 
