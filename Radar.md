@@ -14,6 +14,8 @@
 
 ## Things
 
+[Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
+
 1. Digital Twin
 
 * Open Source
