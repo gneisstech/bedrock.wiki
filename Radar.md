@@ -85,7 +85,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 4. SRE - https://www.datadoghq.com/ | 
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
-### Radar
+### 
 1. https://www.microsoft.com/en-us/microsoft-viva/overview | 
 2. https://www.notion.so/ | https://www.atlassian.com/ | 
 3. https://www.figma.com/ | 
