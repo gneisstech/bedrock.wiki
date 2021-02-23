@@ -92,8 +92,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 4. https://lightstep.com/ | https://www.honeycomb.io/ | 
 5. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features
 
-
-## Tooling for technology decisions
+---
 
 * Developer Experience:
   * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
