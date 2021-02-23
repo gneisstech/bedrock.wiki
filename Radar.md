@@ -73,6 +73,26 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 - [Status Pages](https://marquez.co/statusfy?ref=aceforth)
 
+## Tools
+
+### Using
+1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
+* [Azure DevOps](https://dev.azure.com/)
+* [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
+* ...
+2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
+3. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
+4. SRE - https://www.datadoghq.com/ | 
+5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
+
+### Radar
+1. https://www.microsoft.com/en-us/microsoft-viva/overview | 
+2. https://www.notion.so/ | https://www.atlassian.com/ | 
+3. https://www.figma.com/ | 
+4. https://lightstep.com/ | https://www.honeycomb.io/ | 
+5. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features
+
+
 ## Tooling for technology decisions
 
 * Developer Experience:
