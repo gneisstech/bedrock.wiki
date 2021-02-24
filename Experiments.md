@@ -70,9 +70,5 @@ On this team, you’ll collaborate across organizations to deliver the best poss
  
 Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology company. We design, manufacture, and bring to market innovative products and services that make the world more brilliant, productive, and connected including building management systems, lighting, lighting controls, and location-aware applications. Based in Atlanta, Georgia, with operations across North America, Europe, and Asia, we are powered by approximately 11,000 dedicated and talented associates.
 
-### Resources
 
-"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
-* https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
-* ["Staff Engineer"](https://staffeng.com/)
 
