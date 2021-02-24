@@ -59,6 +59,12 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
   * [Deployment](https://octopus.com/blog/ultimate-guide-to-k8s-microservice-deployments)
   * [Observability](https://github.com/lightstep/hipster-shop)
 
+## People
+
+"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
+* https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
+* ["Staff Engineer"](https://staffeng.com/)
+
 ## Steering Changes - CRAWL, WALK & RUN
 
 * [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d)  
