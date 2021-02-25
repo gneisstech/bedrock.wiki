@@ -2,6 +2,12 @@ Build on community learning from design & development to infrastructure & applic
 
 # Architecture
 
+## Engineering
+
+"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
+* https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
+* ["Staff Engineer"](https://staffeng.com/)
+
 ## System
 
 [Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
@@ -58,12 +64,6 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 * Examples: microservices-demo
   * [Deployment](https://octopus.com/blog/ultimate-guide-to-k8s-microservice-deployments)
   * [Observability](https://github.com/lightstep/hipster-shop)
-
-## People
-
-"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
-* https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
-* ["Staff Engineer"](https://staffeng.com/)
 
 ## Steering Changes - CRAWL, WALK & RUN
 
