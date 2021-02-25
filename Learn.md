@@ -10,7 +10,7 @@ Build on community learning from design & development to infrastructure & applic
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
-Implementation:
+Implementations:
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
   * https://github.com/features/insights
 * [DORA metrics In GitLab](https://about.gitlab.com/releases/2021/01/22/gitlab-13-8-released/)
