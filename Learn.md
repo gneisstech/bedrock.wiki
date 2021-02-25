@@ -123,11 +123,13 @@ I had shared this a couple of folks previously. This is the framework we arrived
 
 ## Steering Changes - CRAWL, WALK & RUN
 
-**Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
-
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
 
 Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.meetup.com/DevOps-Lisbon/events/271172214/)
+
+## Technology Platform
+
+**Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
 
 - **Process** - Design & Decisions
   * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
