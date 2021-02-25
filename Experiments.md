@@ -25,6 +25,8 @@
 
 ## Careers
 
+"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
+
 ### Currently Hiring
 
 **Senior Software Engineer, Platform Team**
