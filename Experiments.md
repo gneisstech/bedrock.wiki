@@ -3,8 +3,8 @@
 **1. GitLab - Cloud Native Architecture:**
 
 * Overview - https://docs.gitlab.com/ee/README.html
-* Infrastructure - https://docs.gitlab.com/ee/user/project/clusters/
 * CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
+* Infrastructure - https://docs.gitlab.com/ee/user/project/clusters/
 
 **2. TODO, Microsoft - GitHub, Azure, and VS(Studio & Code):**
 * Overview - https://github.com/features 
