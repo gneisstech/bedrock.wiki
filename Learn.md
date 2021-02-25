@@ -43,6 +43,48 @@ At regular intervals, the team reflects on how to become more effective, then tu
 
 Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architecture/202102ArchitecturePrinciples.pdf)
 
+---
+
+[Sunday 11:29 AM] Raghavendra, Vijay
+
+I had shared this a couple of folks previously. This is the framework we arrived at in my previous life after debating what characteristics were/were not important in the people on the team. Helped us with hiring and calibration during talent assessment, annual eval, etc. 
+
+* **Get it Done**		
+  * Prioritizes - Understand criticality of work and able to decide where and when to focus
+  * Drives - Takes ownership. Ensures commitments are met
+  * Runs fast and anticipates - Acts with a sense of urgency. Able to see around corners
+
+* **Do it Right**
+	
+  * Adds Business Value - Understand business goals and ensures work adds right value
+  * Delivers with Quality and Agility
+	
+* **Elevate**
+		
+  * Challenges and Influences
+  * Builds Trust
+
+* **Always Innovate**
+		
+  * Offers Vision** - Articulates big picture 
+  * Takes Risks
+
+* **Lead**
+		
+  * Raises the bar
+  * Develops talent in others
+  * Innovates to accelerate
+
+* **People Leadership**
+
+  * Coaches and develops 
+  * Attracts and Hires top talent
+
+* **Inspires and Empowers**
+	
+  * Team Focused
+  * Org Focused
+
 ## Resilience
 
 [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md)
