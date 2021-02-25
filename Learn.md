@@ -12,7 +12,10 @@ Build on community learning from design & development to infrastructure & applic
 
 ## Engineering
 
-* [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d)  
+* [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d) 
+[Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
+
+* https://ti.to/bredemeyer/softwarearchitecturebundlespring2021/with/software-architecture-workshop-bundle-limited-early-enrollment 
 
 “DORA 4” metrics are highly correlated with **business performance**. 1. deployment frequency, 2. lead time for changes, 3. time to restore service, and 4. change failure rate.
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
