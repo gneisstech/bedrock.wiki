@@ -7,15 +7,17 @@
 
 **TODO**
 
+- [Redis](https://github.com/gneisstech/bedrock/issues/25)
+
 - [Cassandra](https://github.com/gneisstech/bedrock/issues/6)
 
 - [PostgreSQL](https://github.com/gneisstech/bedrock/issues/7)
 
 - [Kafka](https://github.com/gneisstech/bedrock/issues/9)
 
-- [Redis](https://github.com/gneisstech/bedrock/issues/25)
-
 - [Elastic](https://github.com/gneisstech/bedrock/issues/24)
+
+- Time Series
 
 # Registry
 
