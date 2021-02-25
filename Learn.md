@@ -66,7 +66,7 @@ I had shared this a couple of folks previously. This is the framework we arrived
 
 * **Always Innovate**
 		
-  * Offers Vision** - Articulates big picture 
+  * Offers Vision - Articulates big picture 
   * Takes Risks
 
 * **Lead**
