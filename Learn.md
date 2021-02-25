@@ -19,8 +19,8 @@ Implementations:
 
 **Models**
 * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
-* ["Staff Engineer"](https://staffeng.com/)
-* https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
+  * ["Staff Engineer"](https://staffeng.com/)
+  * https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
 
 ## System
 
