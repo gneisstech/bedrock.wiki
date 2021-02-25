@@ -2,6 +2,6 @@
 
 ## "Local"
 
-* https://seroter.com/2021/02/03/lets-compare-the-cloud-shells-offered-by-aws-microsoft-azure-and-google-cloud-platform/
-* https://github.com/localstack/localstack
+* Cloud Shells - https://seroter.com/2021/02/03/lets-compare-the-cloud-shells-offered-by-aws-microsoft-azure-and-google-cloud-platform/
+* AWS - https://github.com/localstack/localstack
  
