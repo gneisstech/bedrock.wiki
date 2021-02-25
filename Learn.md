@@ -45,7 +45,7 @@ Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architec
 
 ---
 
-[Sunday 11:29 AM] Raghavendra, Vijay
+[Raghavendra, Vijay](https://www.linkedin.com/in/vraghavendra/)
 
 I had shared this a couple of folks previously. This is the framework we arrived at in my previous life after debating what characteristics were/were not important in the people on the team. Helped us with hiring and calibration during talent assessment, annual eval, etc. 
 
