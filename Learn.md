@@ -17,11 +17,11 @@ Build on community learning from design & development to infrastructure & applic
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
   * https://ti.to/bredemeyer/softwarearchitecturebundlespring2021/with/software-architecture-workshop-bundle-limited-early-enrollment 
 
-“DORA 4” metrics are highly correlated with **business performance**. 1. deployment frequency, 2. lead time for changes, 3. time to restore service, and 4. change failure rate.
+* “DORA 4” metrics are highly correlated with **business performance**. 1. deployment frequency, 2. lead time for changes, 3. time to restore service, and 4. change failure rate.
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
-**Implementations:**
+**DORA Implementations:**
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
   * https://github.com/features/insights
 * [DORA metrics In GitLab](https://about.gitlab.com/releases/2021/01/22/gitlab-13-8-released/)
