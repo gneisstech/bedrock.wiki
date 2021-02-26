@@ -2,7 +2,7 @@
 
 ## DevOps
   
-**1. GitLab - Cloud Native Architecture:**
+**1. GitLab - A Cloud Native Architecture:**
 
 * Overview - https://docs.gitlab.com/ee/README.html
 * CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
