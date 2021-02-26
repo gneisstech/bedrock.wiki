@@ -1,3 +1,5 @@
+"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
+
 ## DevOps
   
 **1. GitLab - Cloud Native Architecture:**
@@ -24,8 +26,6 @@
 * https://www.oss.fund/
 
 ## Careers
-
-"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
 
 ### Currently Hiring
 
