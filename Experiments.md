@@ -1,17 +1,5 @@
 "Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
 
-## DevOps
-  
-**1. GitLab - A Cloud Native Architecture:**
-
-* Overview - https://docs.gitlab.com/ee/README.html
-* CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
-* Infrastructure - https://docs.gitlab.com/ee/user/project/clusters/
-
-**2. TODO, Microsoft - GitHub, Azure, and VS(Studio & Code):**
-* Overview - https://github.com/features 
-  * Enterprise - https://github.com/enterprise#github-one
-
 ## Contributors
 
 ### Sponsorship
