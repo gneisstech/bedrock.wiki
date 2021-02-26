@@ -27,8 +27,8 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 - [Azure container registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-helm-repos) can be used as a host for Helm chart repositories.
 - GitHub has added beta support for storing and managing public and private Helm Charts in the GitHub Container Registry to their roadmap for [Q2 2021](https://github.com/github/roadmap/projects/1).
 - Samples
-  * GitLab
+  * https://gitlab.com/
     * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
     * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
-  * Dagster - https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
+  * https://dagster.io/ - https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
  
