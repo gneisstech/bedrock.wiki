@@ -30,5 +30,6 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
   * https://gitlab.com/
     * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
     * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
-  * https://dagster.io/ - https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
+  * https://dagster.io/
+    * https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
  
