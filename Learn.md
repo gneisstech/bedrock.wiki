@@ -28,6 +28,7 @@ Build on community learning from design & development to infrastructure & applic
 **1. GitLab - A Cloud Native Architecture:**
 
 * Overview - https://docs.gitlab.com/ee/README.html
+* Security - https://about.gitlab.com/blog/2020/06/24/soc2-compliance/
 * CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
 * Infrastructure - https://docs.gitlab.com/ee/user/project/clusters/
 * [DORA metrics In GitLab](https://about.gitlab.com/releases/2021/01/22/gitlab-13-8-released/)
