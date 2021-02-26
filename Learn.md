@@ -21,14 +21,25 @@ Build on community learning from design & development to infrastructure & applic
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
 ![FOUR KEYS](https://cdn.thenewstack.io/media/2019/08/3ffd3515-screen-shot-2019-08-22-at-7.43.52-am.png)
 
-**DORA Implementations:**
-* [Development metrics In GitHub](https://github.com/enterprise#github-one)
-  * https://github.com/features/insights
+### DevOps
+
+* [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
+  
+**1. GitLab - A Cloud Native Architecture:**
+
+* Overview - https://docs.gitlab.com/ee/README.html
+* CI Pipelines - https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html
+* Infrastructure - https://docs.gitlab.com/ee/user/project/clusters/
 * [DORA metrics In GitLab](https://about.gitlab.com/releases/2021/01/22/gitlab-13-8-released/)
   * https://gitlab.com/groups/gitlab-org/-/epics/4358
-* [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
 
-**Models:**
+**2. TODO, Microsoft - GitHub, Azure, and VS(Studio & Code):**
+* Overview - https://github.com/features 
+  * Enterprise - https://github.com/enterprise#github-one
+* [Development metrics In GitHub](https://github.com/enterprise#github-one)
+  * https://github.com/features/insights
+
+### Models
 * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
   * ["Staff Engineer"](https://staffeng.com/)
   * https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
