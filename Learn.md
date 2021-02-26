@@ -118,6 +118,8 @@ I had shared this a couple of folks previously. This is the framework we arrived
 
 [How to design a good API and why it matters](https://dl.acm.org/doi/10.1145/1176617.1176622)
 
+https://cloud.google.com/blog/topics/developers-practitioners/database-cicd-database-spanner-liquibase
+
 ## Continuous Delivery
 
 * [What is Continuous Delivery?](https://continuousdelivery.com/)
