@@ -4,5 +4,10 @@
 
 * Cloud Shells - https://seroter.com/2021/02/03/lets-compare-the-cloud-shells-offered-by-aws-microsoft-azure-and-google-cloud-platform/
 * AWS - https://github.com/localstack/localstack
+* Dev container - https://code.visualstudio.com/learn/develop-cloud/containers
+
+Dev containers allows you to have a completely isolated and self-contained environment where all the dependencies you will need for a specific project are already installed and configured and won't clash with anything else you might have installed in your host machine.
+
+https://code.visualstudio.com/learn/develop-cloud/containers 
  
 ## https://notes.ceilfors.com/How_might_we_create_a_sandbox_for_a_cloud_application.html
