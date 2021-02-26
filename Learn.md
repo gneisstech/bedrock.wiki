@@ -26,7 +26,7 @@ Build on community learning from design & development to infrastructure & applic
 * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
   
 **1. Diagrams and Documentation**
-* https://structurizr.org/
+* https://structurizr.org/ - unique feature ... the decoupling of model authoring and diagram rendering.
 
 **2. GitLab - A Cloud Native Architecture:**
 
