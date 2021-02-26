@@ -12,6 +12,7 @@
 * https://github.com/dirkriehle/coss-course
 * https://monetize.substack.com/p/open-source-eras
 * https://www.oss.fund/
+* https://www.cognitect.com/blog/2020/12/15/sponsoring-open-source-developers
 
 ## Careers
 
