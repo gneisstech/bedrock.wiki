@@ -153,6 +153,8 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.me
 
 https://github.com/lynnlangit/learning-cloud
 
+https://tanzu.vmware.com/developer/
+
 ### Azure
 
 New eBook: Dapr for .NET Developers "Modern, distributed systems are in, and monolithic apps are out!" 
@@ -166,7 +168,6 @@ https://docs.microsoft.com/en-us/dotnet/architecture/dapr-for-net-developers/
 6. Secrets
 7. Dapr .NET SDK
  
-
 * Sketchnote: https://cloud-skills.dev
 * Article: https://aka.ms/visual-azure-acg
 * Module: https://docs.microsoft.com/en-us/learn/modules/intro-to-azure-fundamentals/
