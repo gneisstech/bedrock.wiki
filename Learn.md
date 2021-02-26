@@ -25,7 +25,10 @@ Build on community learning from design & development to infrastructure & applic
 
 * [DORA-Research](https://www.devops-research.com/research.html) | [DORA-4 Keys](https://github.com/GoogleCloudPlatform/fourkeys)
   
-**1. GitLab - A Cloud Native Architecture:**
+**1. Diagrams and Documentation**
+* https://structurizr.org/
+
+**2. GitLab - A Cloud Native Architecture:**
 
 * Overview - https://docs.gitlab.com/ee/README.html
 * Security - https://about.gitlab.com/blog/2020/06/24/soc2-compliance/
@@ -34,7 +37,7 @@ Build on community learning from design & development to infrastructure & applic
 * [DORA metrics In GitLab](https://about.gitlab.com/releases/2021/01/22/gitlab-13-8-released/)
   * https://gitlab.com/groups/gitlab-org/-/epics/4358
 
-**2. TODO, Microsoft - GitHub, Azure, and VS(Studio & Code):**
+**3. TODO, Microsoft - GitHub, Azure, and VS(Studio & Code):**
 * Overview - https://github.com/features 
   * Enterprise - https://github.com/enterprise#github-one
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
