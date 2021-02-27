@@ -416,22 +416,6 @@ https://cloud.google.com/blog/topics/developers-practitioners/database-cicd-data
 
 [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md)
 
-## Steering Changes - CRAWL, WALK & RUN
-
-![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
-
-Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.meetup.com/DevOps-Lisbon/events/271172214/)
-
-## Technology Platform
-
-**Application modernization** - developing & deploying containerized applications on Kubernetes & “Infrastructure as Code”. This provides ways of provisioning infrastructure resources in the cloud, and a technology stack for applications through code and automation. This is an enablement to standardize and automate software delivery process, as well as improve collaboration across several teams.
-
-- **Process** - Design & Decisions
-  * **Writing** Request for Comments (RFCs) & Architecture Decision Records (ADRs) 
-    * -> TODO
-
-(TODO: Link to blog posts on medium Sharing stories of **Platform** & Applications development & deployment)
-
 ## Cloud
 
 https://github.com/lynnlangit/learning-cloud
