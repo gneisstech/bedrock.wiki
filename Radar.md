@@ -1,9 +1,5 @@
 ## Design
 
-* Open Software Design:
-  * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-     -> [Upmo Dev](https://upmo.com/dev/)
-
 ## Developer Experience Products
 
 * GitHub - https://githubuniverse.com/ & https://github.com/features
@@ -11,6 +7,9 @@
 * Sourcegraph, **universal code search** - https://about.sourcegraph.com/about/
 * Backstage, An open platform for building **developer portals** - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
 * Make shipping **applications** more enjoyable - https://kubevela.io/
+* **Open Software Design:**
+  * Suggest reading full thread [from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+     -> [Upmo Dev](https://upmo.com/dev/)
 
 ## Things
 
