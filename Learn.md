@@ -5,7 +5,6 @@ Build on community learning from design & development to infrastructure & applic
 ## System
 
 [Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
-  * [![Russell L Ackoff From Mechanistic to Systemic thinking](http://img.youtube.com/vi/KOxbO0EI4MA/0.jpg)](ttps://www.youtube.com/watch?v=yGN5DBpW93g "Russell L Ackoff From Mechanistic to Systemic thinking")
   * [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
   * [Idealized Design, Systems Thinking, and a Model for OutlierInnovation, by Dr. Russell Ackoff](https://www.youtube.com/watch?v=spm2HUxgI30)
   * [If Russ Ackoff had given a TED Talk...](https://www.youtube.com/watch?v=OqEeIG8aPPk)
