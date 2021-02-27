@@ -3,14 +3,14 @@
 ## Install Dependencies
 
 ```
+docker pull gneisstech/bedrock_tools:latest 
+```
+
+```
 az login
 az account show
 az account set --subscription <>
 ```   
-
-```
-docker pull gneisstech/bedrock_tools:latest 
-```
 
 ```
 TODO
