@@ -2,10 +2,12 @@
 
 **TODO:**
 
-opentelemetry - https://github.com/gneisstech/bedrock/issues/20 
-
-https://github.com/gneisstech/bedrock/issues/18 
+Open Telemetry - https://github.com/gneisstech/bedrock/issues/20 
 
 ## .NET
 
 https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
+
+Open Source: 
+
+https://github.com/gneisstech/bedrock/issues/18 
