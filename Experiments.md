@@ -14,9 +14,7 @@
 * https://www.oss.fund/
 * https://www.cognitect.com/blog/2020/12/15/sponsoring-open-source-developers
 
-## Careers
-
-### Currently Hiring
+## Currently Hiring
 
 **Senior Software Engineer, Platform Team**
 
