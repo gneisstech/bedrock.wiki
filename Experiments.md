@@ -1,21 +1,5 @@
 "Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
 
-## Contributors
-
-https://twitter.com/ParisInBmore/status/1365472931757760512
-
-### Sponsorship
-
-* https://github.com/sponsors
-* https://opencollective.com/
-
-### Resources
-
-* https://github.com/dirkriehle/coss-course
-* https://monetize.substack.com/p/open-source-eras
-* https://www.oss.fund/
-* https://www.cognitect.com/blog/2020/12/15/sponsoring-open-source-developers
-
 ## Currently Hiring
 
 **Senior Software Engineer, Platform Team**
@@ -61,5 +45,19 @@ On this team, you’ll collaborate across organizations to deliver the best poss
  
 Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology company. We design, manufacture, and bring to market innovative products and services that make the world more brilliant, productive, and connected including building management systems, lighting, lighting controls, and location-aware applications. Based in Atlanta, Georgia, with operations across North America, Europe, and Asia, we are powered by approximately 11,000 dedicated and talented associates.
 
+## Contributors
 
+https://twitter.com/ParisInBmore/status/1365472931757760512
+
+### Sponsorship
+
+* https://github.com/sponsors
+* https://opencollective.com/
+
+### Resources
+
+* https://github.com/dirkriehle/coss-course
+* https://monetize.substack.com/p/open-source-eras
+* https://www.oss.fund/
+* https://www.cognitect.com/blog/2020/12/15/sponsoring-open-source-developers
 
