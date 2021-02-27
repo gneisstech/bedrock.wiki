@@ -43,13 +43,10 @@ Build on community learning from design & development to infrastructure & applic
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
   * https://github.com/features/insights
 
-### Sponsorship
+### Open Source
 
 * https://github.com/sponsors
 * https://opencollective.com/
-
-### Resources
-
 * https://twitter.com/ParisInBmore/status/1365472931757760512
 * https://github.com/dirkriehle/coss-course
 * https://monetize.substack.com/p/open-source-eras
