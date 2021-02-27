@@ -1,10 +1,4 @@
-A technology radar is an opinionated guide to a set of emerging technologies. The popular format originated at [Thoughtworks](https://www.thoughtworks.com/radar) and has been adopted by dozens of companies including Spotify, Zalando, AOE, Porsche and Intuit.
-
-* Public Tech Radars: 
-  * https://upmo.com/dev/radar/
-  * https://github.com/zalando/tech-radar
-  * https://storage.googleapis.com/wf-techradar-prod/index.html
-  * https://radar.cncf.io/
+A technology radar is an opinionated guide to a set of emerging technologies. The popular format originated at [Thoughtworks](https://www.thoughtworks.com/radar) and has been adopted by dozens of companies including Spotify, Zalando, AOE, Porsche and Intuit. 
 
 The key idea is to place solutions at one of three levels:
 
@@ -15,6 +9,12 @@ TRIAL — Technologies that we have seen work with success in project work to so
 ASSESS — Technologies that are promising and have clear potential value-add for us; technologies worth to invest some research and prototyping efforts in to see if it has impact. ASSESS technologies have higher risks; they are often brand new and highly unproven in our organisation. You will find some engineers that have knowledge in the technology and promote it, you may even find teams that have started a prototyping effort.
 
 HOLD — Technologies not recommended to be used for new projects. Technologies that we think are not (yet) worth to (further) invest in. HOLD technologies should not be used for new projects, but usually can be continued for existing projects.
+
+* Public Tech Radars: 
+  * https://upmo.com/dev/radar/
+  * https://github.com/zalando/tech-radar
+  * https://storage.googleapis.com/wf-techradar-prod/index.html
+  * https://radar.cncf.io/
 
 ## Developer Experience Products
 
