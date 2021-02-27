@@ -2,6 +2,25 @@
 
 ## Install Dependencies
 
+# Azure
+
+## Easy-way
+
+```
+az login
+az account show
+az account set --subscription <>
+```   
+
+```
+docker pull gneisstech/bedrock_tools:latest 
+docker run gneisstech/bedrock_tools:latest
+```
+
+```
+TODO
+```         
+
 ## Deploy Sample Applications
 
 ### 1. Online Boutique - Sample cloud-native application with 10 microservices monorepo showcasing Kubernetes, Istio, gRPC & Observability 
@@ -253,25 +272,6 @@ $ cp -r ../http-https-echo/ci .
 ```
 $ ./ci/recipes/bless_development_artifacts.sh 
 ```
-
-# Azure
-
-## Easy-way
-
-```
-az login
-az account show
-az account set --subscription <>
-```   
-
-```
-docker pull gneisstech/bedrock_tools:latest 
-docker run gneisstech/bedrock_tools:latest
-```
-
-```
-TODO
-```         
 
 # Architecture
 
