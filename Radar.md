@@ -2,7 +2,7 @@ A technology radar is an opinionated guide to a set of emerging technologies. Th
 
 The key idea is to place solutions at one of three levels:
 
-**ADOPT** - 
+**Adopt** - 
 **TRIAL** -
 **ASSESS** - 
 
