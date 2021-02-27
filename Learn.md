@@ -1,7 +1,5 @@
 # Bedrock
 
-## Install Dependencies
-
 ```
 docker pull gneisstech/bedrock_tools:latest 
 ```
