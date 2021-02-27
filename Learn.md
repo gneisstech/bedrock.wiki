@@ -14,7 +14,6 @@ Build on community learning from design & development to infrastructure & applic
 
 * [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d)
 
-### Models
 * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
   * ["Staff Engineer"](https://staffeng.com/)
   * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
