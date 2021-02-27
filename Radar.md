@@ -1,5 +1,3 @@
-## Design
-
 ## Developer Experience Products
 
 * GitHub - https://githubuniverse.com/ & https://github.com/features
