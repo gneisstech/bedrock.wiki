@@ -17,20 +17,22 @@
 * https://github.com/gneisstech/bedrock/wiki/Apps
 * https://github.com/gneisstech/bedrock/wiki/Dev
 
+***
+
 ### 2. Software Templates - Standards can set you free
 
 * https://github.com/gneisstech/bedrock/wiki/CICD
 * https://github.com/gneisstech/bedrock/wiki/Observability 
 
+***
+
 ### 3. Tech Docs - Easy to Write, Maintain, Find & Use
 
 * https://github.com/gneisstech/bedrock/wiki/Learn
 * https://github.com/gneisstech/bedrock/wiki/Radar
-
+* https://github.com/gneisstech/bedrock/wiki/Contributors
 
 ***
-
-* https://github.com/gneisstech/bedrock/wiki/Contributors
 
 ### 4. Infrastructure - Manage your services, not clusters
 
