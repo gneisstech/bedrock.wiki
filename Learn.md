@@ -2,10 +2,6 @@
 
 ## Install Dependencies
 
-# Azure
-
-## Easy-way
-
 ```
 az login
 az account show
