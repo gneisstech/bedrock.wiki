@@ -9,7 +9,7 @@
 * GitHub - https://githubuniverse.com/ & https://github.com/features
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph, **universal code search** - https://about.sourcegraph.com/about/
-* An open platform for building **developer portals** - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
+* Backstage, An open platform for building **developer portals** - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
 * Make shipping **applications** more enjoyable - https://kubevela.io/
 
 ## Things
