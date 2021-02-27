@@ -87,6 +87,12 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 ---
 
+* More Radars: 
+  * https://upmo.com/dev/radar/
+  * https://github.com/zalando/tech-radar
+  * https://storage.googleapis.com/wf-techradar-prod/index.html
+  * https://radar.cncf.io/
+
 * Developer Experience:
   * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
 
@@ -101,9 +107,3 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
     * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
 
 * Naming our project (bumped into after) https://github.com/microsoft/bedrock
-
-* More Radars: 
-  * https://upmo.com/dev/radar/
-  * https://github.com/zalando/tech-radar
-  * https://storage.googleapis.com/wf-techradar-prod/index.html
-  * https://radar.cncf.io/
