@@ -1,6 +1,6 @@
 A technology radar is an opinionated guide to a set of emerging technologies. The popular format originated at [Thoughtworks](https://www.thoughtworks.com/radar) and has been adopted by dozens of companies including Spotify, Zalando, AOE, Porsche and Intuit.
 
-* Public Radars: 
+* Public Tech Radars: 
   * https://upmo.com/dev/radar/
   * https://github.com/zalando/tech-radar
   * https://storage.googleapis.com/wf-techradar-prod/index.html
