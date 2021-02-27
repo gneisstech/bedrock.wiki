@@ -1,5 +1,11 @@
 A technology radar is an opinionated guide to a set of emerging technologies. The popular format originated at [Thoughtworks](https://www.thoughtworks.com/radar) and has been adopted by dozens of companies including Spotify, Zalando, AOE, Porsche and Intuit.
 
+* Public Radars: 
+  * https://upmo.com/dev/radar/
+  * https://github.com/zalando/tech-radar
+  * https://storage.googleapis.com/wf-techradar-prod/index.html
+  * https://radar.cncf.io/
+
 The key idea is to place solutions at one of three levels:
 
 ADOPT — Technologies we have high confidence in to serve our purpose, also in large scale. Technologies with a usage culture in our Zalando production environment, low risk and recommended to be widely used.
@@ -98,12 +104,6 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 5. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features
 
 ---
-
-* More Radars: 
-  * https://upmo.com/dev/radar/
-  * https://github.com/zalando/tech-radar
-  * https://storage.googleapis.com/wf-techradar-prod/index.html
-  * https://radar.cncf.io/
 
 * Developer Experience:
   * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
