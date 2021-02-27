@@ -12,10 +12,17 @@ Build on community learning from design & development to infrastructure & applic
 
 ## Engineering
 
-* [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d) 
+* [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d)
 
-* [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
+### Models
+* ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
+  * ["Staff Engineer"](https://staffeng.com/)
+  * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
   * https://ti.to/bredemeyer/softwarearchitecturebundlespring2021/with/software-architecture-workshop-bundle-limited-early-enrollment 
+
+"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
+
+  * https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people 
 
 * “DORA 4” metrics are highly correlated with **business performance**. 1. deployment frequency, 2. lead time for changes, 3. time to restore service, and 4. change failure rate.
 ![FOUR KEYS](https://github.com/GoogleCloudPlatform/fourkeys/blob/main/images/dora-chart.png)
@@ -43,21 +50,6 @@ Build on community learning from design & development to infrastructure & applic
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
   * https://github.com/features/insights
 
-### Open Source
-
-* https://github.com/sponsors
-* https://opencollective.com/
-* https://twitter.com/ParisInBmore/status/1365472931757760512
-* https://github.com/dirkriehle/coss-course
-* https://monetize.substack.com/p/open-source-eras
-* https://www.oss.fund/
-* https://www.cognitect.com/blog/2020/12/15/sponsoring-open-source-developers
-
-### Models
-* ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
-  * ["Staff Engineer"](https://staffeng.com/)
-  * https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people
-
 ## Principles
 
 Source: [Architecture Principles (draft)](https://ruthmalan.com/ByTopic/architecture/202102ArchitecturePrinciples.pdf)
@@ -83,8 +75,6 @@ The best architectures, requirements, and designs emerge from self-organizing te
 At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
 ---
-
-"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
 
 [Vijay Raghavendra](https://www.linkedin.com/in/vraghavendra/)
 
@@ -126,9 +116,15 @@ I had shared this a couple of folks previously. This is the framework we arrived
   * Team Focused
   * Org Focused
 
-## Resilience
+## Open Source
 
-[Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md)
+* https://github.com/sponsors
+* https://opencollective.com/
+* https://twitter.com/ParisInBmore/status/1365472931757760512
+* https://github.com/dirkriehle/coss-course
+* https://monetize.substack.com/p/open-source-eras
+* https://www.oss.fund/
+* https://www.cognitect.com/blog/2020/12/15/sponsoring-open-source-developers
 
 ## API
 
@@ -148,6 +144,10 @@ https://cloud.google.com/blog/topics/developers-practitioners/database-cicd-data
 * Examples: microservices-demo
   * [Deployment](https://octopus.com/blog/ultimate-guide-to-k8s-microservice-deployments)
   * [Observability](https://github.com/lightstep/hipster-shop)
+
+## Resilience
+
+[Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md)
 
 ## Steering Changes - CRAWL, WALK & RUN
 
