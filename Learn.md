@@ -43,6 +43,19 @@ Build on community learning from design & development to infrastructure & applic
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
   * https://github.com/features/insights
 
+### Sponsorship
+
+* https://github.com/sponsors
+* https://opencollective.com/
+
+### Resources
+
+* https://twitter.com/ParisInBmore/status/1365472931757760512
+* https://github.com/dirkriehle/coss-course
+* https://monetize.substack.com/p/open-source-eras
+* https://www.oss.fund/
+* https://www.cognitect.com/blog/2020/12/15/sponsoring-open-source-developers
+
 ### Models
 * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
   * ["Staff Engineer"](https://staffeng.com/)
