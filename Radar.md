@@ -7,6 +7,7 @@
 * Make shipping **applications** more enjoyable - https://kubevela.io/
 * **Open Software Design** - [Upmo Dev](https://upmo.com/dev/)
 -> Suggest reading [full thread from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+* Data - https://www.amundsen.io/
 
 ## Things
 
@@ -34,10 +35,6 @@
 Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 * [Sensors for Web](https://web.dev/generic-sensor/)
-
-## Data
-
-* https://www.amundsen.io/
 
 ## Cloud & Edge
 
