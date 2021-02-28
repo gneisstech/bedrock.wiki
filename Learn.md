@@ -1,19 +1,3 @@
-# Bedrock
-
-```
-docker pull gneisstech/bedrock_tools:latest 
-```
-
-```
-az login
-az account show
-az account set --subscription <>
-```   
-
-```
-TODO
-```         
-
 # Architecture
 
 Build on community learning from design & development to infrastructure & application modernization, leveraging open source, commodity utility technologies & investment made by the [Hyperscalers](https://leadingedgeforum.com/insights/constructing-cloud-native-business-capabilities-if-you-think-cloud-is-only-about-it-infrastructure-you-seriously-need-to-think-again/) in cloud-native applications and business capabilities.
