@@ -103,19 +103,3 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 4. https://lightstep.com/ | https://www.honeycomb.io/ | 
 5. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features
 
----
-
-* Developer Experience:
-  * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
-
-* UML:
-  * https://docs.gitlab.com/ee/administration/integration/plantuml.html
-  * https://github.com/plantuml-stdlib/C4-PlantUML
-
-* ADRs:
-  * [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-  * [Templates](https://github.com/npryce/adr-tools)
-  * https://github.com/endjin/dotnet-adr
-    * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
-
-* Naming our project (bumped into after) https://github.com/microsoft/bedrock
