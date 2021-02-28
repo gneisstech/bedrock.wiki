@@ -65,10 +65,11 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.me
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
   * https://github.com/features/insights
 
-### Security - "shifting left on security"
+### Security - "shifting left"
+
+* https://cloud.google.com/solutions/shifting-left-on-security 
 
 Microsoft added queries to its open-source project CodeQL to search for the code used in the **SolarWindsHack** in your own code.
-
 * https://github.com/github/codeql/pull/5083
 
 ## Principles
