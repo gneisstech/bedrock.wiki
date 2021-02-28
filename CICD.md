@@ -34,7 +34,7 @@ Samples Charts:
   * https://dagster.io/
     * https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
  
-# Bedrock
+# Bedrock Cluster
 
 ```
 docker pull gneisstech/bedrock_tools:latest 
