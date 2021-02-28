@@ -36,9 +36,9 @@ Samples Charts:
  
 ## Deploy Sample Applications
 
-### 1. Online Boutique - Sample cloud-native application with 10 microservices monorepo showcasing Kubernetes, Istio, gRPC & Observability 
+### 1. Online Boutique - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC & Observability 
 
-* Clone sample repository
+* Clone sample repository (monorepo)
 
 ```
 git clone https://github.com/GoogleCloudPlatform/microservices-demo.git  
