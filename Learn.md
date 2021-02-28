@@ -35,7 +35,7 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.me
   * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
   * https://ti.to/bredemeyer/softwarearchitecturebundlespring2021/with/software-architecture-workshop-bundle-limited-early-enrollment 
 
-"Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
+> "Whatever "experience" you think you need probably doesn't matter as much as that person's ability to learn whatever comes next. Invest in smart folks. The rest works out"
 
   * https://acloudguru.com/blog/business/why-you-should-invest-in-undervalued-people 
 
