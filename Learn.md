@@ -65,12 +65,15 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.me
 * [Development metrics In GitHub](https://github.com/enterprise#github-one)
   * https://github.com/features/insights
 
-### Security - "shifting left"
+### Security
 
-* https://cloud.google.com/solutions/shifting-left-on-security 
+* zero-trust security model
+  * https://www.bleepingcomputer.com/news/security/nsa-microsoft-promote-a-zero-trust-approach-to-cybersecurity/
 
-Microsoft added queries to its open-source project CodeQL to search for the code used in the **SolarWindsHack** in your own code.
-* https://github.com/github/codeql/pull/5083
+* "Shifting Left"
+  * https://cloud.google.com/solutions/shifting-left-on-security
+> Microsoft added queries to its open-source project CodeQL to search for the code used in the **SolarWindsHack** in your own code.
+  * https://github.com/github/codeql/pull/5083
 
 ## Principles
 
