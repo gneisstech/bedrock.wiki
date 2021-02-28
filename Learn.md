@@ -359,3 +359,18 @@ See helm [upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command document
   * https://blog.heptio.com/core-kubernetes-jazz-improv-over-orchestration-a7903ea92ca
   * https://www.mgasch.com/2021/01/listwatch-prologue/
   * https://www.mgasch.com/2018/08/k8sevents/
+  
+  * Developer Experience:
+    * [Maximizing Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)
+
+  * UML:
+    * https://docs.gitlab.com/ee/administration/integration/plantuml.html
+    * https://github.com/plantuml-stdlib/C4-PlantUML
+
+  * ADRs:
+    * [Original Article](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+    * [Templates](https://github.com/npryce/adr-tools)
+    * https://github.com/endjin/dotnet-adr
+      * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
+
+  * Naming our project (bumped into after) https://github.com/microsoft/bedrock
