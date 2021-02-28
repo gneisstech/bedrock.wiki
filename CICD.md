@@ -34,6 +34,18 @@ Samples Charts:
   * https://dagster.io/
     * https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
  
+# Bedrock
+
+```
+docker pull gneisstech/bedrock_tools:latest 
+```
+
+```
+az login
+az account show
+az account set --subscription <>
+```   
+
 ## Deploy Sample Applications
 
 ### 1. Online Boutique - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC & Observability 
