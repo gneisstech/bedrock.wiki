@@ -40,11 +40,13 @@ Samples Charts:
 docker pull gneisstech/bedrock_tools:latest 
 ```
 
+* Sign in to Azure & set subscription
+
 ```
 az login
-az account show
-az account set --subscription <>
-```   
+az account set --subscription <My Subscription>
+az account list -o table
+```
 
 ## Deploy Sample Applications
 
@@ -55,14 +57,6 @@ az account set --subscription <>
 ```
 git clone https://github.com/GoogleCloudPlatform/microservices-demo.git  
 cd microservices-demo 
-```
-
-* Sign in to Azure & set subscription
-
-```
-az login
-az account set --subscription <My Subscription>
-az account list -o table
 ```
 
 * Kubernetes
