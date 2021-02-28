@@ -48,6 +48,13 @@ az account set --subscription <My Subscription>
 az account list -o table
 ```
 
+* Deploy 
+
+```
+**TODO**
+```
+
+
 ## Deploy Sample Applications
 
 ### 1. Online Boutique - Sample cloud-native application with 10 microservices showcasing Kubernetes, Istio, gRPC & Observability 
