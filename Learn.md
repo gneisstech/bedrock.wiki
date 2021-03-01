@@ -6,7 +6,7 @@ Build on community learning from design & development to infrastructure & applic
 
 ![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
 
-Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.meetup.com/DevOps-Lisbon/events/271172214/)
+Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
 ## Technology Platform
 
