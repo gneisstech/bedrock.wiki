@@ -25,7 +25,7 @@ The key idea is to place solutions at one of three levels:
 * Make shipping **applications** more enjoyable - https://kubevela.io/
 * **Open Software Design** - [Upmo Dev](https://upmo.com/dev/)
 -> Suggest reading [full thread from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-* Data - https://www.amundsen.io/
+* **Data**, a lot of going in this space - https://www.amundsen.io/
 
 ## Things
 
