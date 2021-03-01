@@ -20,9 +20,9 @@ The key idea is to place solutions at one of three levels:
 
 * GitHub - https://githubuniverse.com/ & https://github.com/features
 * GitLab - https://about.gitlab.com/company/#about-us
-* Sourcegraph, **universal code search** - https://about.sourcegraph.com/about/
+* Sourcegraph, universal **code search** - https://about.sourcegraph.com/about/
 * Backstage, An open platform for building **developer portals** - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
-* Make shipping **applications** more enjoyable - https://kubevela.io/
+* Make shipping **Applications** more enjoyable - https://kubevela.io/
 * **Open Software Design** - [Upmo Dev](https://upmo.com/dev/)
 -> Suggest reading [full thread from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
 * **Data**, a lot of going on - https://www.amundsen.io/ ; https://dagster.io/ ; </>
