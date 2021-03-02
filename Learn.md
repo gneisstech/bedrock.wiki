@@ -28,7 +28,7 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.in
 
 ## Engineering
 
-* [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-de966cdf7c0d)
+* [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-part-2-4b384c74dc19)
 
 * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
   * ["Staff Engineer"](https://staffeng.com/)
