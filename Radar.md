@@ -27,7 +27,7 @@ The key idea is to place solutions at one of three levels:
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph, universal **code search** - https://about.sourcegraph.com/about/
 
-## Things
+## IoT
 
 [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
 
