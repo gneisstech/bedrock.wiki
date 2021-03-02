@@ -165,6 +165,7 @@ https://cloud.google.com/blog/topics/developers-practitioners/database-cicd-data
 
 * [Semantic Versioning](https://semver.org/)
   * https://twitter.com/ahmetb/status/1362114431514071044
+  * https://twitter.com/hynek/status/1366680550564634634
 
 * Examples: microservices-demo
   * [Deployment](https://octopus.com/blog/ultimate-guide-to-k8s-microservice-deployments)
