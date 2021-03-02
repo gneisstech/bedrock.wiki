@@ -2,13 +2,21 @@ A technology radar is an opinionated guide to a set of emerging technologies. Th
 
 The key idea is to place solutions at one of three levels:
 
-**ADOPT** — Technologies we have high confidence in to serve our purpose, also in large scale. Technologies with a usage culture in production environment, low risk and recommended to be widely used.
+**ADOPT** — We feel strongly that the industry should be adopting these items. We use them when appropriate in our projects. 
 
-**TRIAL** — Technologies that we have seen work with success in project work to solve a real problem; first serious usage experience that confirm benefits and can uncover limitations. TRIAL technologies are slightly more risky; some engineers in our organization walked this path and will share knowledge and experiences.
+Technologies we have high confidence in to serve our purpose, also in large scale. Technologies with a usage culture in production environment, low risk and recommended to be widely used.
 
-**ASSESS** — Technologies that are promising and have clear potential value-add for us; technologies worth to invest some research and prototyping efforts in to see if it has impact. ASSESS technologies have higher risks; they are often brand new and highly unproven in our organization. You will find some engineers that have knowledge in the technology and promote it, you may even find teams that have started a prototyping effort.
+**TRIAL** —  Worth pursuing. It’s important to understand how to build up this capability. Enterprises can try this technology on a project that can handle the risk. 
 
-**HOLD** — Technologies not recommended to be used for new projects. Technologies that we think are not (yet) worth to (further) invest in. HOLD technologies should not be used for new projects, but usually can be continued for existing projects.
+Technologies that we have seen work with success in project work to solve a real problem; first serious usage experience that confirm benefits and can uncover limitations. TRIAL technologies are slightly more risky; some engineers in our organization walked this path and will share knowledge and experiences.
+
+**ASSESS** — Worth exploring with the goal of understanding how it will affect your enterprise. 
+
+Technologies that are promising and have clear potential value-add for us; technologies worth to invest some research and prototyping efforts in to see if it has impact. ASSESS technologies have higher risks; they are often brand new and highly unproven in our organization. You will find some engineers that have knowledge in the technology and promote it, you may even find teams that have started a prototyping effort.
+
+**HOLD** — Proceed with caution. 
+
+Technologies not recommended to be used for new projects. Technologies that we think are not (yet) worth to (further) invest in. HOLD technologies should not be used for new projects, but usually can be continued for existing projects.
 
 * Public Tech Radars: 
   * https://upmo.com/dev/radar/
