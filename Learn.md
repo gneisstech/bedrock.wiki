@@ -31,6 +31,7 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.in
 * [What in the World Is World-Class Engineering?](https://jdcarlston.medium.com/what-in-the-world-is-world-class-engineering-part-2-4b384c74dc19)
 
 * ["For understanding the specific proficiencies involved in creating a good Delivering to Optimizing agile team."](http://arlobelshee.github.io/AgileEngineeringFluency/?)
+  * https://engineering.atspotify.com/about/
   * ["Staff Engineer"](https://staffeng.com/)
   * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
   * https://ti.to/bredemeyer/softwarearchitecturebundlespring2021/with/software-architecture-workshop-bundle-limited-early-enrollment 
