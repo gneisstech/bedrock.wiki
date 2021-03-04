@@ -166,6 +166,7 @@ https://cloud.google.com/blog/topics/developers-practitioners/database-cicd-data
 * https://stackoverflow.blog/2021/01/19/fulfilling-the-promise-of-ci-cd/
 
 * [Semantic Versioning](https://semver.org/)
+  * https://www.youtube.com/watch?v=rEgevIkqp2o
   * https://twitter.com/ahmetb/status/1362114431514071044
   * https://twitter.com/hynek/status/1366680550564634634
 
