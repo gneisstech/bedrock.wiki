@@ -1,3 +1,5 @@
+Researching https://github.com/sponsors
+
 ## Currently Hiring
 
 **Senior Software Engineer, Platform Team**
