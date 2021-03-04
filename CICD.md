@@ -5,13 +5,6 @@
 
 - [neuvector](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/neuvector-helm)
 
-**Samples Charts:**
-  * https://gitlab.com/
-    * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
-    * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
-  * https://dagster.io/
-    * https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
-
 **TODO:**
 
 - [Redis](https://github.com/gneisstech/bedrock/issues/25)
@@ -24,7 +17,14 @@
 
 - [Elastic](https://github.com/gneisstech/bedrock/issues/24)
 
-- Time Series
+- Time Series DB
+
+**Samples Charts:**
+  * https://gitlab.com/
+    * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
+    * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
+  * https://dagster.io/
+    * https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
 
 # Registry
 
