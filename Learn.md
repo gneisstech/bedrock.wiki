@@ -69,6 +69,7 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.in
 
 * zero-trust security model
   * https://www.bleepingcomputer.com/news/security/nsa-microsoft-promote-a-zero-trust-approach-to-cybersecurity/
+  * https://cloud.google.com/blog/products/identity-security/introducing-beyondcorp-enterprise
 
 * "Shifting Left"
   * https://cloud.google.com/solutions/shifting-left-on-security
