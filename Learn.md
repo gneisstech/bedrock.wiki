@@ -204,6 +204,7 @@ https://docs.microsoft.com/en-us/dotnet/architecture/dapr-for-net-developers/
 1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 2. .NET - https://devblogs.microsoft.com/dotnet/staying-safe-with-dotnet-containers/
 3. [Open Repository for Container Tools](https://github.com/containers)
+4. [Lifecycle of a container on Cloud Run](https://cloud.google.com/blog/topics/developers-practitioners/lifecycle-container-cloud-run)
 
 ## Pipelines
 
