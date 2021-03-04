@@ -1,4 +1,4 @@
-Researching https://github.com/sponsors
+Researching GitHub https://github.com/sponsors & other platforms 
 
 ## Currently Hiring
 
