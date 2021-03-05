@@ -98,7 +98,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
 * [Azure DevOps](https://dev.azure.com/)
 * [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
-* Naming our project (bumped into after) 
+* Naming our project, discovered after ... 
     * https://github.com/microsoft/bedrock
     * https://github.com/microsoft/spektate
     * https://github.com/microsoft/bedrock-cli
