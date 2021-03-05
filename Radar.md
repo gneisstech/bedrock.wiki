@@ -98,7 +98,11 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
 * [Azure DevOps](https://dev.azure.com/)
 * [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
-* ...
+* Naming our project (bumped into after) 
+    * https://github.com/microsoft/bedrock
+    * https://github.com/microsoft/spektate
+    * https://github.com/microsoft/bedrock-cli
+
 2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
 3. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
 4. SRE - https://www.datadoghq.com/ | 
