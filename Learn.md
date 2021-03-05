@@ -381,4 +381,7 @@ See helm [upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command document
     * https://github.com/endjin/dotnet-adr
       * https://github.com/endjin/dotnet-adr/tree/master/Solutions/Endjin.Adr.Templates
 
-  * Naming our project (bumped into after) https://github.com/microsoft/bedrock
+  * Naming project (bumped into after) 
+    * https://github.com/microsoft/bedrock
+    * https://github.com/microsoft/spektate
+    * https://github.com/microsoft/bedrock-cli
