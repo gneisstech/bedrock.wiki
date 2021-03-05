@@ -104,7 +104,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
 ### 
-1. Naming our project, discovered after ... 
+1. Bedrock - Naming our project, discovered after ... 
     * https://github.com/microsoft/bedrock
     * https://github.com/microsoft/spektate
     * https://github.com/microsoft/bedrock-cli
