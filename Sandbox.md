@@ -1,5 +1,3 @@
-## https://notes.ceilfors.com/How_might_we_create_a_sandbox_for_a_cloud_application.html
-
 ## Environments
 
 * Cloud Shells - https://seroter.com/2021/02/03/lets-compare-the-cloud-shells-offered-by-aws-microsoft-azure-and-google-cloud-platform/
@@ -11,3 +9,7 @@ Dev containers allows you to have a completely isolated and self-contained envir
 ## SRE
 
 * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
+
+## References
+
+* https://notes.ceilfors.com/How_might_we_create_a_sandbox_for_a_cloud_application.html
