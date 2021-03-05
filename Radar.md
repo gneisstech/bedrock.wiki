@@ -102,6 +102,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
     * https://github.com/microsoft/bedrock
     * https://github.com/microsoft/spektate
     * https://github.com/microsoft/bedrock-cli
+    * https://github.com/magicaks
 
 2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
 3. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
