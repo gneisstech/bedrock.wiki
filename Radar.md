@@ -24,17 +24,6 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://storage.googleapis.com/wf-techradar-prod/index.html
   * https://radar.cncf.io/
 
-## Developer Experience Products
-
-* Make shipping **Applications** more enjoyable - https://kubevela.io/
-* **Open Software Design** - [Upmo Dev](https://upmo.com/dev/)
--> Suggest reading [full thread from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
-* **Data**, a lot of going on - https://www.amundsen.io/ ; https://dagster.io/ ; </>
-* Backstage, An open platform for building **developer portals** - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
-* GitHub - https://githubuniverse.com/ & https://github.com/features
-* GitLab - https://about.gitlab.com/company/#about-us
-* Sourcegraph, universal **code search** - https://about.sourcegraph.com/about/
-
 ## IoT
 
 [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
@@ -91,6 +80,17 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 - [Template](https://sre.google/sre-book/example-postmortem/)
 
 - [Status Pages](https://marquez.co/statusfy?ref=aceforth)
+
+## Developer Experience Products
+
+* Make shipping **Applications** more enjoyable - https://kubevela.io/
+* **Open Software Design** - [Upmo Dev](https://upmo.com/dev/)
+-> Suggest reading [full thread from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
+* **Data**, a lot of going on - https://www.amundsen.io/ ; https://dagster.io/ ; </>
+* Backstage, An open platform for building **developer portals** - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
+* GitHub - https://githubuniverse.com/ & https://github.com/features
+* GitLab - https://about.gitlab.com/company/#about-us
+* Sourcegraph, universal **code search** - https://about.sourcegraph.com/about/
 
 ## Tools
 
