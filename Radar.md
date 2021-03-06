@@ -54,6 +54,14 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 * [Sensors for Web](https://web.dev/generic-sensor/)
 
+5. Standards
+* 5G - https://en.wikipedia.org/wiki/5G
+* BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
+* ZIGBEE - https://zigbeealliance.org/
+* BACNET - http://www.bacnet.org/
+* MODBUS - https://modbus.org/ 
+* MQTT - https://mqtt.org/
+
 ## Cloud & Edge
 
 - https://www.cncf.io/blog/
