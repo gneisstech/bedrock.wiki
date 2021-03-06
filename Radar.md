@@ -70,10 +70,9 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
 * Specification - https://github.com/open-telemetry/opentelemetry-specification
-* Monolith - </>
 * Microservices - https://github.com/lightstep/hipster-shop#see-telemetry-data-in-lightstep
 
-## Operations
+## SRE
 
 - [Public Post-mortems](https://github.com/danluu/post-mortems)
 
