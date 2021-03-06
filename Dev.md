@@ -6,9 +6,9 @@
   
 # 2. Open Standards
 
-* MQTT - 
-* BLE - 
-* ZIGBEE - 
+* MQTT - https://mqtt.org/
+* BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
+* ZIGBEE - https://zigbeealliance.org/
 * BACNET - http://www.bacnet.org/
 * MODBUS - https://modbus.org/ 
 
