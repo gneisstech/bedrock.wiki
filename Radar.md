@@ -29,7 +29,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 1. "Buildings"
 
 * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
-* [Smart Building - Google](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
+* [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
 
 2. Digital Twin
 
