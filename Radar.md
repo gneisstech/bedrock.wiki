@@ -27,7 +27,9 @@ Technologies not recommended to be used for new projects. Technologies that we t
 ## IoT
 
 1. "Buildings"
+
 * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
+* [Smart Building - Google](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
 
 2. Digital Twin
 
@@ -41,7 +43,6 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
 
 * Google 
-  * https://www.youtube.com/watch?v=Zz6jkLYkzSQ
   * https://github.com/google/digitalbuildings 
   * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
