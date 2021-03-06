@@ -26,7 +26,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## IoT
 
-1. Digital Buildings
+1. "Buildings"
 * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
 
 2. Digital Twin
