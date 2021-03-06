@@ -105,14 +105,9 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 ### ASSESS
 
 1. [Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
-2. Bedrock - Naming our project, discovered after ... 
-    * https://github.com/microsoft/bedrock
-    * https://github.com/microsoft/spektate
-    * https://github.com/microsoft/bedrock-cli
-    * https://github.com/magicaks
-3. https://www.microsoft.com/en-us/microsoft-viva/overview | 
-4. https://www.notion.so/ | https://www.atlassian.com/ | 
-5. https://www.figma.com/ | 
-6. https://lightstep.com/ | https://www.honeycomb.io/ | 
-7. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features
+2. https://www.microsoft.com/en-us/microsoft-viva/overview | 
+3. https://www.notion.so/ | https://www.atlassian.com/ | 
+4. https://www.figma.com/ | 
+5. https://lightstep.com/ | https://www.honeycomb.io/ | 
+6. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features
 
