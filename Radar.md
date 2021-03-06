@@ -26,9 +26,10 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## IoT
 
-[Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
+1. Digital Buildings
+* [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
 
-1. Digital Twin
+2. Digital Twin
 
 * Open Source
   * https://project-haystack.org/
@@ -44,10 +45,12 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://github.com/google/digitalbuildings 
   * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
-2. Device Twin
+3. Device Twin
 
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+
+4. Sensors
 
 * [Sensors for Web](https://web.dev/generic-sensor/)
 
