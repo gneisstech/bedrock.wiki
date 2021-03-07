@@ -31,7 +31,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
 * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
 
-2. Digital Twin
+2. Data
 
 * Open Source
   * https://project-haystack.org/
@@ -46,22 +46,23 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://github.com/google/digitalbuildings 
   * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
-3. Device Twin
+* Device Twin
 
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
-4. Sensors
+* Sensors
 
-* [Sensors for Web](https://web.dev/generic-sensor/)
+  * [Sensors for Web](https://web.dev/generic-sensor/)
 
-5. Standards
-* 5G - https://en.wikipedia.org/wiki/5G
-* BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
-* ZIGBEE - https://zigbeealliance.org/
-* BACNET - http://www.bacnet.org/
-* MODBUS - https://modbus.org/ 
-* MQTT - https://mqtt.org/
+* Standards
+
+  * 5G - https://en.wikipedia.org/wiki/5G
+  * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
+  * ZIGBEE - https://zigbeealliance.org/
+  * BACNET - http://www.bacnet.org/
+  * MODBUS - https://modbus.org/ 
+  * MQTT - https://mqtt.org/
 
 ## Cloud & Edge
 
