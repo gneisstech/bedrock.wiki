@@ -117,7 +117,7 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 
 ### ASSESS
 
-1. [Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
+1. [Platform Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
 2. https://www.microsoft.com/en-us/microsoft-viva/overview | 
 3. https://www.notion.so/ | https://www.atlassian.com/ | 
 4. https://www.figma.com/ | 
