@@ -37,8 +37,14 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * Open Source
     * https://brickschema.org/
     * https://rise.cs.berkeley.edu/projects/xbos/ 
-    * ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+    * ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
+      * 5G - https://en.wikipedia.org/wiki/5G
+      * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
+      * ZIGBEE - https://zigbeealliance.org/
+      * BACNET - http://www.bacnet.org/
+      * MODBUS - https://modbus.org/ 
+      * MQTT - https://mqtt.org/
     * [Sensors for Web](https://web.dev/generic-sensor/)
 
   * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
@@ -48,15 +54,6 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * Google 
     * https://github.com/google/digitalbuildings 
     * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
-
-* Standards
-
-  * 5G - https://en.wikipedia.org/wiki/5G
-  * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
-  * ZIGBEE - https://zigbeealliance.org/
-  * BACNET - http://www.bacnet.org/
-  * MODBUS - https://modbus.org/ 
-  * MQTT - https://mqtt.org/
 
 ## Cloud & Edge
 
