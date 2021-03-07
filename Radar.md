@@ -122,5 +122,5 @@ Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
 3. https://www.notion.so/ | https://www.atlassian.com/ | 
 4. https://www.figma.com/ | 
 5. https://lightstep.com/ | https://www.honeycomb.io/ | 
-6. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features
+6. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features | https://about.gitlab.com/releases/gitlab-com/#container-scanning-engine-clair
 
