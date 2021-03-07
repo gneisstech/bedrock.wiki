@@ -38,17 +38,15 @@ Technologies not recommended to be used for new projects. Technologies that we t
     * https://brickschema.org/
     * https://rise.cs.berkeley.edu/projects/xbos/ 
     * ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
+[Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
       * 5G - https://en.wikipedia.org/wiki/5G
       * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
       * ZIGBEE - https://zigbeealliance.org/
       * BACNET - http://www.bacnet.org/
       * MODBUS - https://modbus.org/ 
       * MQTT - https://mqtt.org/
-
-[Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+      * Sensors for Web - https://web.dev/generic-sensor/
     
-    * [Sensors for Web](https://web.dev/generic-sensor/)
-
   * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
     * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
     * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
