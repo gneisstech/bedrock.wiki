@@ -7,8 +7,6 @@
 
 2. Infrastructure:
 * Kubernetes Apps
-* Shell Command Line Interface
-* :heart: Open Source & Open Standards
 
 ## Developer Experience Templates
 
