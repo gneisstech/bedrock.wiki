@@ -3,7 +3,7 @@
 1. Applications: 
 
 * IoT - [Atrius](https://www.acuitybrands.com/brands/internet-of-things/atrius) (https://locuslabs.com/)
-* [Acuity Lighting](https://www.acuitybrands.com/) 
+* [Lighting](https://www.acuitybrands.com/) 
 
 2. Infrastructure:
 * Kubernetes Apps
