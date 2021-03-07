@@ -44,7 +44,9 @@ Technologies not recommended to be used for new projects. Technologies that we t
       * BACNET - http://www.bacnet.org/
       * MODBUS - https://modbus.org/ 
       * MQTT - https://mqtt.org/
-Open Source: [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+
+[Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+    
     * [Sensors for Web](https://web.dev/generic-sensor/)
 
   * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
