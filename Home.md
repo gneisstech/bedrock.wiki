@@ -12,7 +12,6 @@
 
 ### 1. Application Development - Build an ecosystem, not a wilderness
 
-* https://github.com/gneisstech/bedrock/wiki/Apps
 * https://github.com/gneisstech/bedrock/wiki/Dev
 
 ***
