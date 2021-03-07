@@ -37,7 +37,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * Open Source
     * https://brickschema.org/
     * https://rise.cs.berkeley.edu/projects/xbos/ 
-    * ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
+![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
       * 5G - https://en.wikipedia.org/wiki/5G
       * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
