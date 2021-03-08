@@ -26,7 +26,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## IoT
 
-1. Smart X
+1. Smart foo
 
 * "Earth"
   * https://www.overstory.ai/ | https://www.amazon.science/latest-news/creating-a-digital-twin-of-the-earth-with-computer-vision 
