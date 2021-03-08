@@ -26,14 +26,14 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## IoT
 
-Smart X - Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way. 
+1. Smart X
 
-1. "Buildings"
+* "Buildings"
+  * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
+  * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
+* 
 
-* [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
-* [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
-
-2. Data
+2. Data - Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way. 
 * https://brickschema.org/
 * https://rise.cs.berkeley.edu/projects/xbos/ 
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
