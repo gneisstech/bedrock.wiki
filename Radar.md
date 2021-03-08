@@ -38,6 +38,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 2. Data - Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way. 
 * https://brickschema.org/
 * https://rise.cs.berkeley.edu/projects/xbos/ 
+* https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 * [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * 5G - https://en.wikipedia.org/wiki/5G
