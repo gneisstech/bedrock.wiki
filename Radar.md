@@ -86,7 +86,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## Developer Experience Products
 
-* Make shipping **Applications** more enjoyable - https://kubevela.io/
+* **Application centric** approach- https://kubevela.io/
 * **Open Software Design** - [Upmo Dev](https://upmo.com/dev/)
 -> Suggest reading [full thread from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
 * **Data**, a lot of going on - https://www.amundsen.io/ ; https://dagster.io/ ; </>
