@@ -45,7 +45,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
         * BACNET - http://www.bacnet.org/
         * MODBUS - https://modbus.org/ 
         * MQTT - https://mqtt.org/
-        * Sensors for Web - https://web.dev/generic-sensor/
+      * Sensors for Web - https://web.dev/generic-sensor/
     
   * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
     * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
