@@ -104,7 +104,8 @@ Let's start w/ metadata ...
 
 ## Tools
 
-### Currently Using
+### ADOPTED
+
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
 * [Azure DevOps](https://dev.azure.com/)
 * [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
