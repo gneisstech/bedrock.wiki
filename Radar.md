@@ -46,13 +46,13 @@ Smart X - Digital twins represent **connected devices** like tools, cars, machin
   * MQTT - https://mqtt.org/
 * Sensors for Web - https://web.dev/generic-sensor/
     
-  * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
-    * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
-    * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
+* Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
+  * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
+  * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
 
-  * Google 
-    * https://github.com/google/digitalbuildings 
-    * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
+* Google 
+  * https://github.com/google/digitalbuildings 
+  * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
 ## Cloud & Edge
 
