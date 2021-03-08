@@ -114,7 +114,7 @@ Let's start w/ metadata ...
 4. SRE - https://www.datadoghq.com/ | 
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
-### ASSESS
+### ASSESSING
 
 1. [Platform Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
 2. https://www.microsoft.com/en-us/microsoft-viva/overview | 
