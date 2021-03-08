@@ -2,7 +2,7 @@
 
 1. Applications: 
 
-* [IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) (https://locuslabs.com/)
+* [IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
 * [Lighting](https://www.acuitybrands.com/) 
 
 2. Infrastructure:
