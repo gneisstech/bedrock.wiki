@@ -35,7 +35,10 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
 * ...
 
-2. Data - Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way. 
+2. Data - Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
+
+Let's start w/ metadata ...
+ 
 * https://brickschema.org/
 * https://rise.cs.berkeley.edu/projects/xbos/ 
 * https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
