@@ -26,25 +26,25 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## IoT
 
+Smart X - Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way. 
+
 1. "Buildings"
 
 * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
 * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
 
 2. Data
-
-* Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way. 
-  * https://brickschema.org/
-  * https://rise.cs.berkeley.edu/projects/xbos/ 
+* https://brickschema.org/
+* https://rise.cs.berkeley.edu/projects/xbos/ 
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
-  * [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
-    * 5G - https://en.wikipedia.org/wiki/5G
-    * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
-    * ZIGBEE - https://zigbeealliance.org/
-    * BACNET - http://www.bacnet.org/
-    * MODBUS - https://modbus.org/ 
-    * MQTT - https://mqtt.org/
-  * Sensors for Web - https://web.dev/generic-sensor/
+* [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
+  * 5G - https://en.wikipedia.org/wiki/5G
+  * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
+  * ZIGBEE - https://zigbeealliance.org/
+  * BACNET - http://www.bacnet.org/
+  * MODBUS - https://modbus.org/ 
+  * MQTT - https://mqtt.org/
+* Sensors for Web - https://web.dev/generic-sensor/
     
   * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
     * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
