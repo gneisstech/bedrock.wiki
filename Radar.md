@@ -109,13 +109,13 @@ Let's start w/ metadata ...
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
 * [Azure DevOps](https://dev.azure.com/)
 * [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
+2. SRE - https://www.datadoghq.com/ | 
 
 ### TRIAL
 
 1. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
 2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
-3. SRE - https://www.datadoghq.com/ | 
-4. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
+3. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
 ### ASSESS
 
