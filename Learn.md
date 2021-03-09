@@ -203,10 +203,12 @@ https://docs.microsoft.com/en-us/dotnet/architecture/dapr-for-net-developers/
 
 ## Containers
 
-1. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
+1. Easily build container images 
+* [Jib](https://github.com/GoogleContainerTools/jib) / [Jib CLI](https://github.com/GoogleContainerTools/jib/tree/master/jib-cli)
 2. .NET - https://devblogs.microsoft.com/dotnet/staying-safe-with-dotnet-containers/
 3. [Open Repository for Container Tools](https://github.com/containers)
 4. [Lifecycle of a container on Cloud Run](https://cloud.google.com/blog/topics/developers-practitioners/lifecycle-container-cloud-run)
+5. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 
 ## Pipelines
 
