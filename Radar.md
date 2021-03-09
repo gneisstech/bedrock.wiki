@@ -18,6 +18,29 @@ Technologies that are promising and have clear potential value-add for us; techn
 
 Technologies not recommended to be used for new projects. Technologies that we think are not (yet) worth to (further) invest in. HOLD technologies should not be used for new projects, but usually can be continued for existing projects.
 
+### ADOPT
+
+1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
+* [Azure DevOps](https://dev.azure.com/)
+* [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
+2. SRE - https://www.datadoghq.com/ | 
+
+### TRIAL
+
+1. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
+2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
+3. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
+
+### ASSESS
+
+1. [Platform Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
+2. https://www.microsoft.com/en-us/microsoft-viva/overview | 
+3. https://www.notion.so/ | https://www.atlassian.com/ | 
+4. https://www.figma.com/ | 
+5. https://lightstep.com/ | https://www.honeycomb.io/ | 
+6. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features | https://about.gitlab.com/releases/gitlab-com/#container-scanning-engine-clair
+
+
 * Public Tech Radars: 
   * https://upmo.com/dev/radar/
   * https://github.com/zalando/tech-radar
@@ -102,27 +125,4 @@ Let's start w/ metadata ...
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph, universal **code search** - https://about.sourcegraph.com/about/
 
-## Tools
-
-### ADOPT
-
-1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
-* [Azure DevOps](https://dev.azure.com/)
-* [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
-2. SRE - https://www.datadoghq.com/ | 
-
-### TRIAL
-
-1. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
-2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
-3. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
-
-### ASSESS
-
-1. [Platform Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
-2. https://www.microsoft.com/en-us/microsoft-viva/overview | 
-3. https://www.notion.so/ | https://www.atlassian.com/ | 
-4. https://www.figma.com/ | 
-5. https://lightstep.com/ | https://www.honeycomb.io/ | 
-6. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features | https://about.gitlab.com/releases/gitlab-com/#container-scanning-engine-clair
 
