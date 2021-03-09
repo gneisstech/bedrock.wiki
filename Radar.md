@@ -26,10 +26,10 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## IoT
 
-1. Smart Foo
+1. Smart "Planet"
 
-* "Planet"
   * https://www.overstory.ai/ | https://www.amazon.science/latest-news/creating-a-digital-twin-of-the-earth-with-computer-vision 
+
 * "Buildings"
   * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
   * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
