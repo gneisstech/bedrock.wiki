@@ -209,6 +209,7 @@ https://docs.microsoft.com/en-us/dotnet/architecture/dapr-for-net-developers/
 3. [Open Repository for Container Tools](https://github.com/containers)
 4. [Lifecycle of a container on Cloud Run](https://cloud.google.com/blog/topics/developers-practitioners/lifecycle-container-cloud-run)
 5. [Dockerfile](https://docs.docker.com/engine/reference/builder/)
+6. [containers-from-scratch](https://github.com/lizrice/containers-from-scratch/blob/master/main.go)  
 
 ## Pipelines
 
@@ -298,10 +299,6 @@ $ helm upgrade --install
 ```
 
 See helm [upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documentation.
-
-# Containers
-
-- [containers-from-scratch](https://github.com/lizrice/containers-from-scratch/blob/master/main.go)  
 
 # Kubernetes Users Stories
 
