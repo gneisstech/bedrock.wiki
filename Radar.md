@@ -104,17 +104,21 @@ Let's start w/ metadata ...
 
 ## Tools
 
-### ADOPTED
+### ADOPT
 
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
 * [Azure DevOps](https://dev.azure.com/)
 * [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
+
+### TRIAL
+
+1. Collaboration - https://miro.com/ | https://www.smartsheet.com/ |
 2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
-3. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
+3. Collaboration - https://www.productplan.com/ | 
 4. SRE - https://www.datadoghq.com/ | 
 5. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
-### ASSESSING
+### ASSESS
 
 1. [Platform Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
 2. https://www.microsoft.com/en-us/microsoft-viva/overview | 
