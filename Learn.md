@@ -20,6 +20,7 @@ Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.in
 
 ## System
 
+![Ackoff's Best](https://github.com/ankumar/Architecture/blob/main/images/Ackoff's%20Best.png)
 [Ackoff's Best: His Classic Writings on Management](https://www.amazon.com/gp/product/0471316342/)
   * [Russell L Ackoff From Mechanistic to Systemic thinking](https://www.youtube.com/watch?v=yGN5DBpW93g)
   * [Idealized Design, Systems Thinking, and a Model for OutlierInnovation, by Dr. Russell Ackoff](https://www.youtube.com/watch?v=spm2HUxgI30)
