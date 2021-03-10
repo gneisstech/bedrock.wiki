@@ -1,4 +1,4 @@
-Researching GitHub https://github.com/sponsors & other platforms 
+Researching GitHub https://github.com/sponsors & other platforms https://opencollective.com/discover 
 
 ## Currently Hiring
 
