@@ -8,6 +8,8 @@
 2. Infrastructure:
 * Kubernetes Apps
 
+We :heart: https://backstage.io/ 
+
 ## Developer Experience Templates
 
 ### 1. Application Development - Build an ecosystem, not a wilderness
