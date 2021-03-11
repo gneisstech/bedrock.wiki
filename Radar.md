@@ -50,9 +50,11 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## IoT
 
-1. Smart "Planet"
+1. Use-Cases
 
-  * Forest - https://www.overstory.ai/ | https://www.amazon.science/latest-news/creating-a-digital-twin-of-the-earth-with-computer-vision 
+* "Planet"
+
+  * https://www.overstory.ai/ | https://www.amazon.science/latest-news/creating-a-digital-twin-of-the-earth-with-computer-vision 
 
 * "Buildings"
   * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
