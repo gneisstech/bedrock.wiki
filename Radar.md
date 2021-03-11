@@ -21,8 +21,6 @@ Technologies not recommended to be used for new projects. Technologies that we t
 ### ADOPT
 
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
-* [Azure DevOps](https://dev.azure.com/)
-* [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/)
 2. SRE - https://www.datadoghq.com/ | 
 
 ### TRIAL
