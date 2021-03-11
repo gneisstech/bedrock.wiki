@@ -10,7 +10,7 @@
   
 ## Telemetry
  
-## Premises
+## Controls
 
 # 3. Tech Docs
 
