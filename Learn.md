@@ -204,6 +204,8 @@ https://docs.microsoft.com/en-us/dotnet/architecture/dapr-for-net-developers/
 
 ## Containers
 
+"Containers" - [has come to be a deeply overloaded term, and I see it causing confusion nearly every day](https://twitter.com/MarcJBrooker/status/1222217458028707841)
+
 1. Easily build container images 
 * [Jib](https://github.com/GoogleContainerTools/jib) / [Jib CLI](https://github.com/GoogleContainerTools/jib/tree/master/jib-cli)
 2. .NET - https://devblogs.microsoft.com/dotnet/staying-safe-with-dotnet-containers/
