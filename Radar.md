@@ -40,6 +40,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 5. https://lightstep.com/ | https://www.honeycomb.io/ | 
 6. https://octopus.com/ | https://www.jetbrains.com/space/ | https://github.com/features | https://about.gitlab.com/releases/gitlab-com/#container-scanning-engine-clair
 
+----
 
 * Public Tech Radars: 
   * https://upmo.com/dev/radar/
