@@ -8,7 +8,7 @@
 2. Infrastructure:
 * Kubernetes Apps
 
-We :heart: https://backstage.io/ 
+:heart: https://backstage.io/ 
 
 ## Developer Experience Templates
 
