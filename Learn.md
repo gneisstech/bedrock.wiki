@@ -4,7 +4,8 @@ Build on community learning from design & development to infrastructure & applic
 
 ## Steering Changes - CRAWL, WALK & RUN
 
-![APIs](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
+![](https://github.com/ankumar/Architecture/blob/main/images/APIs.jpeg)
+<p align="center"> <b> "APIs have replaced the central database in an enterprise's business operations." </b> </p>
 
 Source: [Mary Poppendieck on Six Decades of Software Engineering](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
