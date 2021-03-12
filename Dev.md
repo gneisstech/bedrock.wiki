@@ -12,12 +12,10 @@ Build an ecosystem, not a wilderness
   
 # 2. Open Standards
 
-## Entities
+## Core Domain
   
 ## Telemetry
  
-## Controls
-
 # 3. Docs
 
 ## Design 
