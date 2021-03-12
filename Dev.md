@@ -66,10 +66,13 @@ C#:
 
 ### 2. RFC - Infrastructure/Platform
 
-RFC - Domain Registrar vendors and policies
-RFC - DNS Zone management vendors and policies
-RFC - DevOps Process Universal Developer/Engineer access
-RFC - Open Source Queueing & Databases
+* RFC - Domain Registrar vendors and policies
+
+* RFC - DNS Zone management vendors and policies
+
+* RFC - DevOps Process Universal Developer/Engineer access
+
+* RFC - Open Source Queueing & Databases
 1. Kafka
 2. Redis
 3. Cassandra
