@@ -66,9 +66,14 @@ Build an ecosystem, not a wilderness
  
 SDK's, Libraries & Frameworks:
 
-JavaScript:
-Java: https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
-C#:
+1. JavaScript/TypeScript/CSS:
+2. Python:
+3. Java: https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
+4. C#:
+5. Shell:
+6. Go:
+
+Ruby?
 
 ### 2. RFC - Infrastructure/Platform
 
