@@ -17,7 +17,7 @@ Build an ecosystem, not a wilderness
   
 ## Supporting Domain
 
-Telemetry
+1. Telemetry
  
 # 3. Docs
 
