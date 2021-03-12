@@ -1,8 +1,14 @@
-# 1. Catalog - Build an ecosystem, not a wilderness
+# 1. Catalog
 
-## Service - Auth
+Build an ecosystem, not a wilderness
 
-## Data - Dataset
+## Service
+
+1. Auth
+
+## Data
+
+1. Dataset
   
 # 2. Open Standards
 
@@ -12,7 +18,7 @@
  
 ## Controls
 
-# 3. Tech Docs
+# 3. Docs
 
 ## Design 
 
