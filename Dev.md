@@ -25,6 +25,7 @@
 ### RFC - Languages, SDK's, Libraries & Frameworks
 
 [Programming Language Rankings: June 2020](https://redmonk.com/sogrady/2020/07/27/language-rankings-6-20/)
+
 1 JavaScript
 2 Python
 3 Java
@@ -60,6 +61,7 @@ https://octoverse.github.com/
 10 Ruby
  
 SDK's, Libraries & Frameworks:
+
 JavaScript:
 Java: https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
 C#:
