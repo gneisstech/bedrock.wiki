@@ -22,7 +22,7 @@
 
 ## ADRs
 
-### RFC - Languages, SDK's, Libraries & Frameworks
+### 1. RFC - Languages, SDK's, Libraries & Frameworks
 
 [Programming Language Rankings: June 2020](https://redmonk.com/sogrady/2020/07/27/language-rankings-6-20/)
 
@@ -65,3 +65,11 @@ SDK's, Libraries & Frameworks:
 JavaScript:
 Java: https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
 C#:
+
+### 2. RFC - Open Source Queueing & Databases
+
+1. Kafka
+2. Redis
+3. Cassandra
+4. PostgreSQL
+5. Time Series
