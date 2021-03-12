@@ -6,7 +6,6 @@
 * [Lighting](https://www.acuitybrands.com/) 
 
 2. Infrastructure:
-* Kubernetes Apps
 ## :heart: https://backstage.io/ - Developer Experience Templates
 
 ### 1. Application Development - Build an ecosystem, not a wilderness
