@@ -1,7 +1,5 @@
 # 1. Catalog
 
-Build an ecosystem, not a wilderness
-
 ## Services
 
 1. Auth
