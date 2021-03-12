@@ -22,4 +22,8 @@
 
 ## ADRs
 
+### RFC - Languages, SDK's, Libraries & Frameworks
 
+[Programming Language Rankings: June 2020](https://redmonk.com/sogrady/2020/07/27/language-rankings-6-20/)
+
+https://octoverse.github.com/ 
