@@ -20,7 +20,7 @@
 
 ### 2. Tactical
 
-## ADRs
+## Architecture Decision Records (ADRs)
 
 ### 1. RFC - Languages, SDK's, Libraries & Frameworks
 
