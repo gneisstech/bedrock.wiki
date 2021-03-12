@@ -78,6 +78,7 @@ Let's start w/ metadata ...
 * Sensors for Web - https://web.dev/generic-sensor/
     
 * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
+  * https://techcommunity.microsoft.com/t5/internet-of-things/realestatecore-a-smart-building-ontology-for-digital-twins-is/ba-p/1914794
   * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
   * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
 
