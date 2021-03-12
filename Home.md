@@ -6,7 +6,7 @@
 * [Lighting](https://www.acuitybrands.com/) 
 
 2. Infrastructure:
-## :heart: https://backstage.io/ - Developer Experience Templates
+## Developer Experience Templates - :heart: https://backstage.io/ 
 
 ### 1. Application Development - Build an ecosystem, not a wilderness
 
