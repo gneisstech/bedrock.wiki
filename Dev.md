@@ -64,8 +64,12 @@ JavaScript:
 Java: https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
 C#:
 
-### 2. RFC - Open Source Queueing & Databases
+### 2. RFC - Infrastructure/Platform
 
+RFC - Domain Registrar vendors and policies
+RFC - DNS Zone management vendors and policies
+RFC - DevOps Process Universal Developer/Engineer access
+RFC - Open Source Queueing & Databases
 1. Kafka
 2. Redis
 3. Cassandra
