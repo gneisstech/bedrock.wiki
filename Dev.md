@@ -2,13 +2,14 @@
 
 Build an ecosystem, not a wilderness
 
-## Service
+## Services
 
 1. Auth
 
-## Data
+## Dataset
 
-1. Dataset
+1. IoT
+2. Pricing
   
 # 2. Open Standards
 
