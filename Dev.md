@@ -14,7 +14,9 @@ Build an ecosystem, not a wilderness
 
 ## Core Domain
   
-## Telemetry
+## Supporting Domain
+
+Telemetry
  
 # 3. Docs
 
