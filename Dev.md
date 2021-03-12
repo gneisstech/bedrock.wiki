@@ -22,11 +22,7 @@ Telemetry
 
 ## Design 
 
-### 1. Strategic
-
-### 2. Tactical
-
-## Architecture Decision Records (ADRs)
+### Architecture Decision Records (ADRs)
 
 ### 1. RFC - Languages, SDK's, Libraries & Frameworks
 
