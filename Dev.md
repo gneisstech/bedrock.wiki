@@ -13,7 +13,7 @@
 
 ## Core Domains
 
-1. New Energy economy - Lighting, Heating & Cooling
+1. New Energy economy, “efficiency”? - Lighting, Heating & Cooling
 2. 
   
 ## Supporting Domains
