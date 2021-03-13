@@ -6,8 +6,9 @@
 
 ## Dataset
 
-1. IoT
-2. Pricing
+1. Customer
+2. IoT
+3. Pricing
   
 # 2. Open Standards
 
