@@ -1,10 +1,10 @@
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-## Products
+### Products
 
-### [IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+#### [IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
 
-### [Lighting](https://www.acuitybrands.com/) 
+#### [Lighting](https://www.acuitybrands.com/) 
 
 ## Platform/Infrastructure :heart: https://backstage.io/ 
 
@@ -31,4 +31,3 @@
 ### 4. Infrastructure - Manage your services, not clusters
 
 * https://github.com/gneisstech/bedrock
-
