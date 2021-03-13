@@ -12,6 +12,9 @@
 # 2. Open Standards
 
 ## Core Domain
+
+1. Energy - Lighting, Heating & cooling
+2. 
   
 ## Supporting Domain
 
