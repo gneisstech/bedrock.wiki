@@ -30,5 +30,5 @@
 
 ### 4. Infrastructure - Manage your services, not clusters
 
-* README: https://github.com/gneisstech/bedrock
+* https://github.com/gneisstech/bedrock
 
