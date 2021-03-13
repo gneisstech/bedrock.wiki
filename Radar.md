@@ -18,16 +18,16 @@ Technologies that are promising and have clear potential value-add for us; techn
 
 Technologies not recommended to be used for new projects. Technologies that we think are not (yet) worth to (further) invest in. HOLD technologies should not be used for new projects, but usually can be continued for existing projects.
 
-### ADOPT
+### We use them when appropriate in our projects. 
 
 1. Microsoft - https://www.microsoft.com/ | https://azure.microsoft.com/ | 
-2. SRE - https://www.datadoghq.com/ | 
 
 ### TRIAL
 
-1. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
-2. Design - https://zeplin.io/ | https://www.adobe.com/ | 
-3. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
+1. SRE - https://www.datadoghq.com/ | 
+2. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
+3. Design - https://zeplin.io/ | https://www.adobe.com/ | 
+4. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
 ### ASSESS
 
