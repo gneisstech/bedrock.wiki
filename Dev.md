@@ -11,12 +11,12 @@
   
 # 2. Open Standards
 
-## Core Domain
+## Core Domains
 
-1. Energy - Lighting, Heating & cooling
+1. Energy - Lighting, Heating & Cooling
 2. 
   
-## Supporting Domain
+## Supporting Domains
 
 1. Telemetry
  
