@@ -1,11 +1,11 @@
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-1. Applications: 
+1. Products: 
 
 * [IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
 * [Lighting](https://www.acuitybrands.com/) 
 
-2. Infrastructure:
+2. Platform/Infrastructure:
 ## Developer Experience Templates - :heart: https://backstage.io/ 
 
 ### 1. Application Development - Build an ecosystem, not a wilderness
