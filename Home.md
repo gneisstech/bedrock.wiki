@@ -1,8 +1,10 @@
 ![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
 
-### [IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+## Use Cases
 
-### [Lighting](https://www.acuitybrands.com/) 
+### [1. IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+
+### [2. Lighting](https://www.acuitybrands.com/) 
 
 ***
 
