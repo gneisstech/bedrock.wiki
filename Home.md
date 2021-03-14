@@ -5,7 +5,3 @@
 ### [1. IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
 
 ### [2. Lighting](https://www.acuitybrands.com/) 
-
-***
-
-* ROADMAP - https://github.com/gneisstech/bedrock/issues/33
