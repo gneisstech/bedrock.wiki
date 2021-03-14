@@ -15,7 +15,7 @@
 ## Core Domains
 
 1. Energy: Lighting/Heating/Cooling - “efficiency”? 
-2. Location: Navigator/Assets
+2. Location: Navigator/Assets - SDK
   
 ## Supporting Domains
 
