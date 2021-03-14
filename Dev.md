@@ -14,8 +14,8 @@
 
 ## Core Domains
 
-1. New Energy economy, Lighting/Heating/Cooling - “efficiency”? 
-2. 
+1. Energy: Lighting/Heating/Cooling - “efficiency”? 
+2. Location: Navigator/Assets
   
 ## Supporting Domains
 
