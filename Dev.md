@@ -15,8 +15,8 @@
 ## Core Domains
 
 1. Energy: Lighting/Heating/Cooling - “efficiency”? 
-2. Location: Navigator/Assets - SDK
-3. Data: 
+2. Location: Navigator/Assets/ - SDK
+3. Data: Mapping/Ontology/ - API, SDK & Analytics
   
 ## Supporting Domains
 
