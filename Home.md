@@ -8,7 +8,4 @@
 
 ***
 
-## Platform/Infrastructure 
-
-* README - https://github.com/gneisstech/bedrock
 * ROADMAP - https://github.com/gneisstech/bedrock/issues/33
