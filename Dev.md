@@ -16,6 +16,7 @@
 
 1. Energy: Lighting/Heating/Cooling - “efficiency”? 
 2. Location: Navigator/Assets - SDK
+3. Data: 
   
 ## Supporting Domains
 
