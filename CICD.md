@@ -8,7 +8,7 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
   * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
   * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
  
-## Bedrock Charts
+## Charts
 
 - [umbrella](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/br-deployment-umbrella)
 
