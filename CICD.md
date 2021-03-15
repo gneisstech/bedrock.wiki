@@ -1,4 +1,7 @@
-# Bedrock Charts
+# Helm
+
+## Bedrock Charts
+
 - [umbrella](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/br-deployment-umbrella)
 
 - [datadog](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/datadog)
@@ -19,7 +22,7 @@
 
 - Time Series DB
 
-## Samples Charts:
+## Samples Charts
 
 * https://gitlab.com/
   * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
