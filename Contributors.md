@@ -1,5 +1,6 @@
-Researching GitHub https://github.com/sponsors & other platforms 
+We encourage Interview Candidates to checkout [Issues](https://github.com/gneisstech/bedrock/issues)
 
+Exploring GitHub https://github.com/sponsors & other platforms
 * https://www.turing.com/
 * https://opencollective.com/discover 
 
