@@ -1,6 +1,4 @@
-Coding Interview - We encourage Candidates to checkout [Issues](https://github.com/gneisstech/bedrock/issues), also exploring GitHub https://github.com/sponsors & other platforms
-* https://www.turing.com/
-* https://opencollective.com/discover 
+Coding Interview - We encourage Candidates to checkout [Issues](https://github.com/gneisstech/bedrock/issues)
 
 ## Currently Hiring
 
@@ -49,6 +47,10 @@ Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology compan
 
 
 ***
+
+## Exploring GitHub https://github.com/sponsors & other platforms
+* https://www.turing.com/
+* https://opencollective.com/discover 
 
 
 
