@@ -1,6 +1,4 @@
-We encourage Interview Candidates to checkout [Issues](https://github.com/gneisstech/bedrock/issues)
-
-Exploring GitHub https://github.com/sponsors & other platforms
+Coding Interview - We encourage Candidates to checkout [Issues](https://github.com/gneisstech/bedrock/issues), also exploring GitHub https://github.com/sponsors & other platforms
 * https://www.turing.com/
 * https://opencollective.com/discover 
 
