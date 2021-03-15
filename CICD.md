@@ -19,12 +19,14 @@
 
 - Time Series DB
 
-**Samples Charts:**
-  * https://gitlab.com/
-    * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
-    * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
-  * https://dagster.io/
-    * https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
+## Samples Charts:
+
+* https://gitlab.com/
+  * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
+  * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
+
+* https://dagster.io/
+  * https://github.com/dagster-io/dagster/tree/master/helm/dagster/templates
 
 # Registry
 
