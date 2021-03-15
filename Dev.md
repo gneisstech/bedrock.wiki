@@ -1,6 +1,6 @@
 # 1. Catalog
 
-## Services
+## APIs
 
 1. Auth
 
