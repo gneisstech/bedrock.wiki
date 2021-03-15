@@ -45,10 +45,9 @@ On this team, you’ll collaborate across organizations to deliver the best poss
  
 Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology company. We design, manufacture, and bring to market innovative products and services that make the world more brilliant, productive, and connected including building management systems, lighting, lighting controls, and location-aware applications. Based in Atlanta, Georgia, with operations across North America, Europe, and Asia, we are powered by approximately 11,000 dedicated and talented associates.
 
-
 ***
 
-## Exploring GitHub https://github.com/sponsors & other platforms
+### Exploring GitHub https://github.com/sponsors & other platforms
 * https://www.turing.com/
 * https://opencollective.com/discover 
 
