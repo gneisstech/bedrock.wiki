@@ -87,6 +87,14 @@ Let's start w/ metadata ...
   * https://github.com/google/digitalbuildings 
   * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
+* Carnegie Mellon University (CMU) Software Engineering Institute (SEI) key emerging technologies 2020 https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=650822
+1. Advanced computing
+2. The Smarter edge
+3. Digital twins
+4. AI
+5. Extended reality
+6. Data privacy, trust, ethics
+
 * Curated Digital Twin Knowledge Repository - https://digitaltwin.io/
 
 ## Cloud & Edge
