@@ -69,6 +69,8 @@ Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology compan
 
 ***
 
+## Community
+
 ### Exploring GitHub https://github.com/sponsors & other platforms
 * https://www.turing.com/
 * https://opencollective.com/discover 
