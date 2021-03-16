@@ -1,4 +1,4 @@
-![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.png)
+![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)
 
 ## Use Cases
 
