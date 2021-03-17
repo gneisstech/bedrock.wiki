@@ -46,7 +46,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://storage.googleapis.com/wf-techradar-prod/index.html
   * https://radar.cncf.io/
 
-## IoT
+## Data
 
 1. Use-Cases
 
