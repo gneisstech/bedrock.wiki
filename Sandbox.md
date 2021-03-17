@@ -21,8 +21,7 @@ Digital twins represent **connected devices** like tools, cars, machines, sensor
   * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
   * [Smart Retail - How Walmart Leverages IoT to Keep Your Ice Cream Frozen](https://corporate.walmart.com/newsroom/2021/01/14/how-walmart-leverages-iot-to-keep-your-ice-cream-frozen)
 
-### DevOps - Like https://dev.to/jgoux/preview-environments-per-pull-request-using-aws-cdk-and-github-actions-bfi
-### Dev environments - Like https://www.gitpod.io/
+
 
 
 
