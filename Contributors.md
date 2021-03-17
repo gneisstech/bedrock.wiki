@@ -15,8 +15,8 @@ Coding Interview - We encourage Candidates to checkout [Issues](https://github.c
 * Elastic - https://github.com/gneisstech/bedrock/issues/24 
 * PostgreSQL - https://github.com/gneisstech/bedrock/issues/7 
 3. Observability:
-* https://github.com/gneisstech/bedrock/issues/20
-* https://github.com/gneisstech/bedrock/issues/18 
+* Open Telemetry - https://github.com/gneisstech/bedrock/issues/20
+* Open Source alternative to services like Datadog, ... - https://github.com/gneisstech/bedrock/issues/18 
 4. CICD:
 * https://github.com/gneisstech/bedrock/issues/5 
 * https://github.com/gneisstech/bedrock/issues/4 
