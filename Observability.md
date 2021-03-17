@@ -14,7 +14,8 @@ https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
 
 ## SRE 
 
-* https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 * Status pages
-  * https://status.[dev.azure | gitlab | gitpod | aws.amazon | cloud.google ].com  
+  * status.[dev.azure | gitlab | gitpod | aws.amazon | cloud.google ].com  
+
+* https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 
