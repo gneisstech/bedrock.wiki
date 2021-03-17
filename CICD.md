@@ -1,3 +1,8 @@
+# Environments
+
+DevOps - Like https://dev.to/jgoux/preview-environments-per-pull-request-using-aws-cdk-and-github-actions-bfi
+Dev environments - Like https://www.gitpod.io/
+
 # Registry
 
 With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
