@@ -1,3 +1,9 @@
+## Use Cases
+
+### [1. IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+
+### [2. Lighting](https://www.acuitybrands.com/) 
+
 ## Cloud Applications
 
 * IoT - </>
