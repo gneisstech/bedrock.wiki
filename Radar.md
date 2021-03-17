@@ -48,21 +48,6 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ## Data
 
-1. Use-Cases
-
-* [IoT devices, cloud platforms, Machine Learning & Office API's](https://www.youtube.com/watch?v=u5oTz1e5qqE) 
-
-* "Planet"
-
-  * https://www.overstory.ai/ | https://www.amazon.science/latest-news/creating-a-digital-twin-of-the-earth-with-computer-vision 
-
-* "Buildings"
-  * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
-  * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
-  * [Smart Retail - How Walmart Leverages IoT to Keep Your Ice Cream Frozen](https://corporate.walmart.com/newsroom/2021/01/14/how-walmart-leverages-iot-to-keep-your-ice-cream-frozen)
-
-2. Data - Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
-
 Let's start w/ metadata ...
  
 * https://brickschema.org/
