@@ -11,7 +11,7 @@ Open Source - https://github.com/gneisstech/bedrock/issues/18
 ## SRE 
 
 * Status pages
-  * status.[dev.azure | gitlab | gitpod | aws.amazon | cloud.google ].com  
+  * status.[ dev.azure | gitlab | gitpod | aws.amazon | cloud.google ].com  
 
 * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 
