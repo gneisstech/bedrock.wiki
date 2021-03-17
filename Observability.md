@@ -7,7 +7,8 @@
 * Status pages
   * status.[ dev.azure | gitlab | gitpod | aws.amazon | cloud.google ].com  
 
-* https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
+* Cloud
+  * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 
 ## Languages, SDK's, Libraries & Frameworks
 
