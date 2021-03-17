@@ -1,7 +1,6 @@
 # Environments
 
-DevOps - Like https://dev.to/jgoux/preview-environments-per-pull-request-using-aws-cdk-and-github-actions-bfi
-Dev environments - Like https://www.gitpod.io/
+Dev Like https://dev.to/jgoux/preview-environments-per-pull-request-using-aws-cdk-and-github-actions-bfi | https://www.gitpod.io/ ?
 
 # Registry
 
