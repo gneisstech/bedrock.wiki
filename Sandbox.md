@@ -1,5 +1,3 @@
-## Use Cases
-
 ## Cloud Applications
 
 ### IoT
