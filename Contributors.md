@@ -1,27 +1,3 @@
-Coding Interview - We encourage Candidates to checkout [Issues](https://github.com/gneisstech/bedrock/issues)
-
-1. Cluster:
-* https://github.com/gneisstech/bedrock/issues/17  
-* https://github.com/gneisstech/bedrock/issues/34 
-* https://github.com/gneisstech/bedrock/issues/13
-* https://github.com/gneisstech/bedrock/issues/12 
-* https://github.com/gneisstech/bedrock/issues/3 
-2. Queueing & Databases:
-* Kafka - https://github.com/gneisstech/bedrock/issues/9 
-* MQTT - https://github.com/gneisstech/bedrock/issues/11 
-* Redis - https://github.com/gneisstech/bedrock/issues/25 
-* Cassandra - https://github.com/gneisstech/bedrock/issues/6
-* Backstage - https://github.com/gneisstech/bedrock/issues/32 
-* Elastic - https://github.com/gneisstech/bedrock/issues/24 
-* PostgreSQL - https://github.com/gneisstech/bedrock/issues/7 
-3. Observability:
-* Open Telemetry - https://github.com/gneisstech/bedrock/issues/20
-* Open Source alternative to services like Datadog, ... - https://github.com/gneisstech/bedrock/issues/18 
-4. CICD:
-* https://github.com/gneisstech/bedrock/issues/5 
-* https://github.com/gneisstech/bedrock/issues/4 
-* https://github.com/gneisstech/bedrock/issues/2 
-
 ## Currently Hiring
 
 **Senior Software Engineer, Platform Team**
@@ -66,6 +42,30 @@ On this team, you’ll collaborate across organizations to deliver the best poss
 **Who We Are:**
  
 Acuity Brands, Inc. (NYSE: AYI) is a market-leading industrial technology company. We design, manufacture, and bring to market innovative products and services that make the world more brilliant, productive, and connected including building management systems, lighting, lighting controls, and location-aware applications. Based in Atlanta, Georgia, with operations across North America, Europe, and Asia, we are powered by approximately 11,000 dedicated and talented associates.
+
+Coding Interview - We invite to checkout [Issues](https://github.com/gneisstech/bedrock/issues)
+
+1. Cluster:
+* https://github.com/gneisstech/bedrock/issues/17  
+* https://github.com/gneisstech/bedrock/issues/34 
+* https://github.com/gneisstech/bedrock/issues/13
+* https://github.com/gneisstech/bedrock/issues/12 
+* https://github.com/gneisstech/bedrock/issues/3 
+2. Queueing & Databases:
+* Kafka - https://github.com/gneisstech/bedrock/issues/9 
+* MQTT - https://github.com/gneisstech/bedrock/issues/11 
+* Redis - https://github.com/gneisstech/bedrock/issues/25 
+* Cassandra - https://github.com/gneisstech/bedrock/issues/6
+* Backstage - https://github.com/gneisstech/bedrock/issues/32 
+* Elastic - https://github.com/gneisstech/bedrock/issues/24 
+* PostgreSQL - https://github.com/gneisstech/bedrock/issues/7 
+3. Observability:
+* Open Telemetry - https://github.com/gneisstech/bedrock/issues/20
+* Open Source alternative to services like Datadog, ... - https://github.com/gneisstech/bedrock/issues/18 
+4. CICD:
+* https://github.com/gneisstech/bedrock/issues/5 
+* https://github.com/gneisstech/bedrock/issues/4 
+* https://github.com/gneisstech/bedrock/issues/2 
 
 ## Community
 
