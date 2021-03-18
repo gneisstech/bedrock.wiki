@@ -10,7 +10,9 @@
 
 Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
 
-* [IoT devices, cloud platforms, Machine Learning & Office API's](https://www.youtube.com/watch?v=u5oTz1e5qqE) 
+* "Personal"
+
+  * [IoT devices, cloud platforms, Machine Learning & Office API's](https://www.youtube.com/watch?v=u5oTz1e5qqE) 
 
 * "Planet"
 
