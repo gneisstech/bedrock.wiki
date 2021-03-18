@@ -21,9 +21,9 @@ Digital twins represent **connected devices** like tools, cars, machines, sensor
 
 ### Acuity
 
-* [1. IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+* [IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
 
-* [2. Lighting](https://www.acuitybrands.com/) 
+* [Lighting](https://www.acuitybrands.com/) 
 
 
 
