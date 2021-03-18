@@ -10,7 +10,7 @@
 * Cloud
   * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 
-## Languages, SDK's, Libraries & Frameworks
+## OpenTelemetry - Languages, SDK's, Libraries & Frameworks
 
 ### .NET
 
