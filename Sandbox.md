@@ -19,9 +19,11 @@ Digital twins represent **connected devices** like tools, cars, machines, sensor
 
   * https://www.overstory.ai/ | https://www.amazon.science/latest-news/creating-a-digital-twin-of-the-earth-with-computer-vision 
 
-### [1. IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+### Acuity
 
-### [2. Lighting](https://www.acuitybrands.com/) 
+* [1. IoT](https://www.acuitybrands.com/brands/internet-of-things/atrius) 
+
+* [2. Lighting](https://www.acuitybrands.com/) 
 
 
 
