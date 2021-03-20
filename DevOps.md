@@ -143,3 +143,24 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
 - [Elastic](https://github.com/gneisstech/bedrock/issues/24)
 
 - Time Series DB
+
+“Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs”. Kalman, 1960. Source: https://twitter.com/adrianco
+
+[Observability — A 3-Year Retrospective](https://thenewstack.io/observability-a-3-year-retrospective/)
+
+# 5. Observability
+
+## SRE 
+
+* Status pages
+  * status.[ dev.azure | gitlab | gitpod | aws.amazon | cloud.google ].com  
+
+* Cloud
+  * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
+
+## OpenTelemetry - Languages, SDK's, Libraries & Frameworks
+
+### .NET
+
+https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
+
