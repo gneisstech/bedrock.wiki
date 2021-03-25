@@ -67,7 +67,7 @@ Coding Interview - We invite to checkout [Issues](https://github.com/gneisstech/
 * https://github.com/gneisstech/bedrock/issues/4 
 * https://github.com/gneisstech/bedrock/issues/2 
 
-## Community
+## Build Community
 
 ### Exploring GitHub https://github.com/sponsors & other platforms
 * https://www.turing.com/
